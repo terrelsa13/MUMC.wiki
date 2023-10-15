@@ -8,15 +8,11 @@
 
 
 <details>
-
 <summary>
 
 [Home](https://github.com/terrelsa13/MUMC/wiki/Home)
-
 </summary>
 
 [Description](https://github.com/terrelsa13/MUMC/wiki/Home#description)
-
 [How Does It Work](https://github.com/terrelsa13/MUMC/wiki/Home#how-does-it-work)
-
 </details>
