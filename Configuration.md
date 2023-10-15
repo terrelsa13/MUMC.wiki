@@ -82,7 +82,7 @@
       * path
       * network_path
       * lib_enabled
-  * ## api_controls
+  * ## [api_controls](https://github.com/terrelsa13/MUMC/wiki/admin_settings---api_controls)
     * attempts
     * item_limit
   * ## cache
