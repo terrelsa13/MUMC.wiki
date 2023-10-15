@@ -2,11 +2,11 @@
 # basic_settings
 * ## filter_statements
   * ### media_items
-    * #### played
+    * played
       * condition_days
       * count_equality
       * count
-    * #### created
+    * created
       * condition_days
       * count_equality
       * count
@@ -14,7 +14,7 @@
 # advanced_settings
   * ## filter_statements
     * ### media_items
-      * #### query_filter
+      * query_filter
         * favorited
         * whitetagged
         * blacktagged
@@ -22,7 +22,7 @@
         * blacklisted
   * ## behaviroal_statements
     * ### media_items
-      * #### conditional_behavior
+      * conditional_behavior
         * action
         * user_conditional
         * played_conditional
@@ -49,7 +49,7 @@
       * ## media_items
   * ## console_controls
     * ### headers/footers/warnings/media_items
-      * #### script/user/summary/delete/keep/post_processing
+      * script/user/summary/delete/keep/post_processing
         * show
         * formatting
           * font
@@ -71,17 +71,17 @@
     * ### user_id
     * ### user_name
     * ### whitelist
-      * #### lib_id
-      * #### collection_type
-      * #### path
-      * #### network_path
-      * #### lib_enabled
+      * lib_id
+      * collection_type
+      * path
+      * network_path
+      * lib_enabled
     * ### blacklist
-      * #### lib_id
-      * #### collection_type
-      * #### path
-      * #### network_path
-      * #### lib_enabled
+      * lib_id
+      * collection_type
+      * path
+      * network_path
+      * lib_enabled
   * ## api_control
     * ### attempts
     * ### item_limit
