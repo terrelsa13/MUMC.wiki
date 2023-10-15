@@ -3,41 +3,41 @@
 * ## filter_statements
   * ### media_items
     * #### played
-      * ##### condition_days
-      * ##### count_equality
-      * ##### count
+      * condition_days
+      * count_equality
+      * count
     * #### created
-      * ##### condition_days
-      * ##### count_equality
-      * ##### count
-      * ##### behavioral_control
+      * condition_days
+      * count_equality
+      * count
+      * behavioral_control
 # advanced_settings
   * ## filter_statements
     * ### media_items
       * #### query_filter
-        * ##### favorited
-        * ##### whitetagged
-        * ##### blacktagged
-        * ##### whitelisted
-        * ##### blacklisted
+        * favorited
+        * whitetagged
+        * blacktagged
+        * whitelisted
+        * blacklisted
   * ## behaviroal_statements
     * ### media_items
       * #### conditional_behavior
-        * ##### action
-        * ##### user_conditional
-        * ##### played_conditional
-        * ##### action_control
-        * ##### extra
-          * ###### genre
-          * ###### library_genre
-          * ###### season_genre
-          * ###### series_genre
-          * ###### studio_genre
-          * ###### studio_network
-          * ###### studio_network_genre
-          * ###### album_genre
-          * ###### track_artist
-          * ###### album_artist
+        * action
+        * user_conditional
+        * played_conditional
+        * action_control
+        * extra
+          * genre
+          * library_genre
+          * season_genre
+          * series_genre
+          * studio_genre
+          * studio_network
+          * studio_network_genre
+          * album_genre
+          * track_artist
+          * album_artist
   * ## whitetags
   * ## blacktags
   * ## episode_control
@@ -50,12 +50,12 @@
   * ## console_controls
     * ### headers/footers/warnings/media_items
       * #### script/user/summary/delete/keep/post_processing
-        * ##### show
-        * ##### formatting
-          * ###### font
+        * show
+        * formatting
+          * font
             * color
             * style
-          * ###### background
+          * background
             * color
   * ## UPDATE_CONFIG
   * ## REMOVE_FILES
