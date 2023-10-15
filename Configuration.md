@@ -45,8 +45,8 @@
     * minimum_played_episodes
     * minimum_episodes_behavior
   * ## trakt_fix
-    * ## set_missing_last_played_date
-      * ## media_items
+    * set_missing_last_played_date
+      * media_items
   * ## console_controls
     * headers/footers/warnings/media_items
       * script/user/summary/delete/keep/post_processing
