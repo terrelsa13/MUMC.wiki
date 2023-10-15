@@ -1,6 +1,6 @@
 # version
 # basic_settings
-* ## filter_statements
+* ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/basic_settings---filter_statements)
   * media_items
     * played
       * condition_days
@@ -12,7 +12,7 @@
       * count
       * behavioral_control
 # advanced_settings
-  * ## filter_statements
+  * ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---filter_statements)
     * media_items
       * query_filter
         * favorited
@@ -20,7 +20,7 @@
         * blacktagged
         * whitelisted
         * blacklisted
-  * ## behaviroal_statements
+  * ## [behaviroal_statements](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---behaviroal_statements)
     * media_items
       * conditional_behavior
         * action
@@ -38,16 +38,16 @@
           * album_genre
           * track_artist
           * album_artist
-  * ## whitetags
-  * ## blacktags
-  * ## episode_control
+  * ## [whitetags](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---whitetags)
+  * ## [blacktags](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---blacktags)
+  * ## [episode_control](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---episode_control)
     * minimum_episodes
     * minimum_played_episodes
     * minimum_episodes_behavior
-  * ## trakt_fix
+  * ## [trakt_fix](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---trakt_fix)
     * set_missing_last_played_date
       * media_items
-  * ## console_controls
+  * ## [console_controls](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---console_controls)
     * headers/footers/warnings/media_items
       * script/user/summary/delete/keep/post_processing
         * show
@@ -57,17 +57,17 @@
             * style
           * background
             * color
-  * ## UPDATE_CONFIG
-  * ## REMOVE_FILES
+  * ## [UPDATE_CONFIG](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---update_config)
+  * ## [REMOVE_FILES](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---remove_files)
 # admin_settings
-  * ## server
+  * ## [server](https://github.com/terrelsa13/MUMC/wiki/admin_settings---server)
     * brand
     * url
     * auth_key
-  * ## behavior
+  * ## [behavior](https://github.com/terrelsa13/MUMC/wiki/admin_settings---behavior)
     * list
     * matching
-  * ## users
+  * ## [users](https://github.com/terrelsa13/MUMC/wiki/admin_settings---users)
     * user_id
     * user_name
     * whitelist
@@ -85,7 +85,7 @@
   * ## [api_controls](https://github.com/terrelsa13/MUMC/wiki/admin_settings---api_controls)
     * attempts
     * item_limit
-  * ## cache
+  * ## [cache](https://github.com/terrelsa13/MUMC/wiki/admin_settings---cache)
     * size
     * fallback_behavior
     * last_accessed_time
