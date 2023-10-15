@@ -4,4 +4,4 @@
   * ## How Does It Work
     It works by using:
     * [Filter statements](https://github.com/terrelsa13/MUMC/wiki/06.-Configuration-Terminology#filter_statements) to query Emby/Jellyfin for potential [media_items](https://github.com/terrelsa13/MUMC/wiki/06.-Configuration-Terminology#media_item) ready to be deleted.
-    * [Behavioral statements](https://github.com/terrelsa13/MUMC/wiki/06.-Configuration-Terminology#behavioral_statements) to determine which of those media items will be deleted.
+    * [Behavioral statements](https://github.com/terrelsa13/MUMC/wiki/06.-Configuration-Terminology#behavioral_statements) to determine which of those media items will be deleted or kept.
