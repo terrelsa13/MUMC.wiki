@@ -53,77 +53,77 @@
         * ##### show
         * ##### formatting
           * ###### font
-            * ####### color
-            * ####### style
+            * color
+            * style
           * ###### background
-            * ####### color
+            * color
       * #### user
         * ##### show
         * ##### formatting
           * ###### font
-            * ####### color
-            * ####### style
+            * color
+            * style
           * ###### background
-            * ####### color
+            * color
       * #### summary
         * ##### show
         * ##### formatting
           * ###### font
-            * ####### color
-            * ####### style
+            * color
+            * style
           * ###### background
-            * ####### color
+            * color
     * ### footers
       * #### script
         * ##### show
         * ##### formatting
           * ###### font
-            * ####### color
-            * ####### style
+            * color
+            * style
           * ###### background
-            * ####### color
+            * color
     * ### warnings
       * #### script
         * ##### show
         * ##### formatting
           * ###### font
-            * ####### color
-            * ####### style
+            * color
+            * style
           * ###### background
-            * ####### color
+            * color
     * ### media_item
       * #### delete
         * ##### show
         * ##### formatting
           * ###### font
-            * ####### color
-            * ####### style
+            * color
+            * style
           * ###### background
-            * ####### color
+            * color
       * #### keep
         * ##### show
         * ##### formatting
           * ###### font
-            * ####### color
-            * ####### style
+            * color
+            * style
           * ###### background
-            * ####### color
+            * color
       * #### post_processing
         * ##### show
         * ##### formatting
           * ###### font
-            * ####### color
-            * ####### style
+            * color
+            * style
           * ###### background
-            * ####### color
+            * color
       * #### summary
         * ##### show
         * ##### formatting
           * ###### font
-            * ####### color
-            * ####### style
+            * color
+            * style
           * ###### background
-            * ####### color
+            * color
   * ## UPDATE_CONFIG
   * ## REMOVE_FILES
 # admin_settings
