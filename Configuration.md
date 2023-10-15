@@ -48,75 +48,8 @@
     * ## set_missing_last_played_date
       * ## media_item
   * ## console_controls
-    * ### headers
-      * #### script
-        * ##### show
-        * ##### formatting
-          * ###### font
-            * color
-            * style
-          * ###### background
-            * color
-      * #### user
-        * ##### show
-        * ##### formatting
-          * ###### font
-            * color
-            * style
-          * ###### background
-            * color
-      * #### summary
-        * ##### show
-        * ##### formatting
-          * ###### font
-            * color
-            * style
-          * ###### background
-            * color
-    * ### footers
-      * #### script
-        * ##### show
-        * ##### formatting
-          * ###### font
-            * color
-            * style
-          * ###### background
-            * color
-    * ### warnings
-      * #### script
-        * ##### show
-        * ##### formatting
-          * ###### font
-            * color
-            * style
-          * ###### background
-            * color
-    * ### media_item
-      * #### delete
-        * ##### show
-        * ##### formatting
-          * ###### font
-            * color
-            * style
-          * ###### background
-            * color
-      * #### keep
-        * ##### show
-        * ##### formatting
-          * ###### font
-            * color
-            * style
-          * ###### background
-            * color
-      * #### post_processing
-        * ##### show
-        * ##### formatting
-          * ###### font
-            * color
-            * style
-          * ###### background
-            * color
-      * #### summary
+    * ### headers/footers/warning/media_items
+      * #### script/user/summary/delete/keep/post_processing
         * ##### show
         * ##### formatting
           * ###### font
