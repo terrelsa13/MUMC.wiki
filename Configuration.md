@@ -82,7 +82,7 @@
       * path
       * network_path
       * lib_enabled
-  * ## api_control
+  * ## api_controls
     * attempts
     * item_limit
   * ## cache
