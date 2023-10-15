@@ -1,7 +1,7 @@
 # version
 # basic_settings
 * ## filter_statements
-  * ### media_item
+  * ### media_items
     * #### played
       * ##### condition_days
       * ##### count_equality
@@ -13,7 +13,7 @@
       * ##### behavioral_control
 # advanced_settings
   * ## filter_statements
-    * ### media_item
+    * ### media_items
       * #### query_filter
         * ##### favorited
         * ##### whitetagged
@@ -21,7 +21,7 @@
         * ##### whitelisted
         * ##### blacklisted
   * ## behaviroal_statements
-    * ### media_item
+    * ### media_items
       * #### conditional_behavior
         * ##### action
         * ##### user_conditional
@@ -46,9 +46,9 @@
     * ### minimum_episodes_behavior
   * ## trakt_fix
     * ## set_missing_last_played_date
-      * ## media_item
+      * ## media_items
   * ## console_controls
-    * ### headers/footers/warning/media_items
+    * ### headers/footers/warnings/media_items
       * #### script/user/summary/delete/keep/post_processing
         * ##### show
         * ##### formatting
