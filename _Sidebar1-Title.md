@@ -3,5 +3,5 @@
 * [Files](https://github.com/terrelsa13/MUMC/wiki/03.-Files)
 * [First Run](https://github.com/terrelsa13/MUMC/wiki/04.-First-Run)
 * [Scheduled Run](https://github.com/terrelsa13/MUMC/wiki/05.-Scheduled-Run)
-* [Basic Configuration Terminology](https://github.com/terrelsa13/MUMC/wiki/06.-Basic-Configuration-Terminology)
+* [Configuration Terminology](https://github.com/terrelsa13/MUMC/wiki/06.-Configuration-Terminology)
 * [Configuration](https://github.com/terrelsa13/MUMC/wiki/07.-Configuration)
