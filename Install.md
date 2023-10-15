@@ -30,7 +30,10 @@
     cd /opt && sudo git clone https://github.com/terrelsa13/MUMC.git
     ```
     2. The MUMC directory should now exist as ```/opt/MUMC``` and its contents will currently belong to the ```root``` user
-    3. Change the MUMC directory's```user:group``` to the current user's by typing the following command: ```sudo chown -R $USER:$(id -gn $USER) /opt/MUMC```
+    3. Change the MUMC directory's ```user:group``` to the current user's by typing the following command in the terminal:
+    ```
+    sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
+    ```
   * ### Installing MUMC Dependencies
     1. MUMC requires two Python3 packages:
        1. ```python_dateutil``
