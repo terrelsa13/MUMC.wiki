@@ -45,4 +45,4 @@
     * [users](https://github.com/terrelsa13/MUMC/wiki/admin_settings---users)
     * [api_controls](https://github.com/terrelsa13/MUMC/wiki/admin_settings---api_controls)
     * [cache](https://github.com/terrelsa13/MUMC/wiki/admin_settings---cache)
-  * [DEBUG](https://github.com/terrelsa13/MUMC/wiki/Configuration#DEBUG)
+  * [DEBUG](https://github.com/terrelsa13/MUMC/wiki/DEBUG)
