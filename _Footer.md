@@ -1,1 +1,1 @@
-[Latest Release](https://github.com/terrelsa13/MUMC/releases#latest)
+[Latest Release](https://github.com/terrelsa13/MUMC/releases#latest) | something else | more stuff | probably another thing
