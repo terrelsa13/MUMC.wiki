@@ -1,5 +1,5 @@
-# version
-# basic_settings
+# [version](https://github.com/terrelsa13/MUMC/wiki/version)
+# [basic_settings](https://github.com/terrelsa13/MUMC/wiki/basic_settings)
 * ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/basic_settings---filter_statements)
   * media_items
     * played
@@ -11,7 +11,7 @@
       * count_equality
       * count
       * behavioral_control
-# advanced_settings
+# [advanced_settings](https://github.com/terrelsa13/MUMC/wiki/advanced_settings)
   * ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---filter_statements)
     * media_items
       * query_filter
@@ -59,7 +59,7 @@
             * color
   * ## [UPDATE_CONFIG](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---update_config)
   * ## [REMOVE_FILES](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---remove_files)
-# admin_settings
+# [admin_settings](https://github.com/terrelsa13/MUMC/wiki/admin_settings)
   * ## [server](https://github.com/terrelsa13/MUMC/wiki/admin_settings---server)
     * brand
     * url
@@ -89,4 +89,4 @@
     * size
     * fallback_behavior
     * last_accessed_time
-# DEBUG
+# [DEBUG](https://github.com/terrelsa13/MUMC/wiki/DEBUG)
