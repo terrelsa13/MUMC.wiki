@@ -7,7 +7,9 @@
 * [Configuration](https://github.com/terrelsa13/MUMC/wiki/Configuration)
 
 
-<details><summary>[Home](https://github.com/terrelsa13/MUMC/wiki/Home)</summary>
+<details>
+
+<summary>[Home](https://github.com/terrelsa13/MUMC/wiki/Home)</summary>
 
 [Description](https://github.com/terrelsa13/MUMC/wiki/Home#description)
 
