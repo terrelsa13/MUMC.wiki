@@ -35,6 +35,7 @@
     * [whitetags](https://github.com/terrelsa13/MUMC/wiki/Configuration#whitetags)
     * [blacktags](https://github.com/terrelsa13/MUMC/wiki/Configuration#blacktags)
     * [episode_control](https://github.com/terrelsa13/MUMC/wiki/Configuration#episode_control)
+    * [trakt_fix](https://github.com/terrelsa13/MUMC/wiki/Configuration#trakt_fix)
     * [UPDATE_CONFIG](https://github.com/terrelsa13/MUMC/wiki/Configuration#UPDATE_CONFIG)
     * [REMOVE_FILES](https://github.com/terrelsa13/MUMC/wiki/Configuration#REMOVE_FILES)
   * [admin_settings](https://github.com/terrelsa13/MUMC/wiki/Configuration#admin_settings)
