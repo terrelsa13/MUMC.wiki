@@ -36,7 +36,7 @@
     ```
   * ### Installing MUMC Dependencies
     1. MUMC requires two Python3 packages:
-       1. ```python_dateutil``
+       1. ```python_dateutil```
        2. ```PyYAML```
     2. These can be installed by using the requirements.txt in the ```/opt/MUMC``` directory
     3. In a terminal window type the following command: 
