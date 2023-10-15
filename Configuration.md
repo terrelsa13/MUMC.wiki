@@ -20,7 +20,7 @@
         * blacktagged
         * whitelisted
         * blacklisted
-  * ## [behaviroal_statements](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---behaviroal_statements)
+  * ## [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---behavioral_statements)
     * media_items
       * conditional_behavior
         * action
