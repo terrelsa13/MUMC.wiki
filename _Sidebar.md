@@ -9,7 +9,11 @@
 
 <details>
 
-<summary>[Home](https://github.com/terrelsa13/MUMC/wiki/Home)</summary>
+<summary>
+
+[Home](https://github.com/terrelsa13/MUMC/wiki/Home)
+
+</summary>
 
 [Description](https://github.com/terrelsa13/MUMC/wiki/Home#description)
 
