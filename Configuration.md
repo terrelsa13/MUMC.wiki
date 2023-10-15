@@ -1,7 +1,7 @@
 # version
 # basic_settings
 * ## filter_statements
-  * ### media_items
+  * media_items
     * played
       * condition_days
       * count_equality
@@ -13,7 +13,7 @@
       * behavioral_control
 # advanced_settings
   * ## filter_statements
-    * ### media_items
+    * media_items
       * query_filter
         * favorited
         * whitetagged
@@ -21,7 +21,7 @@
         * whitelisted
         * blacklisted
   * ## behaviroal_statements
-    * ### media_items
+    * media_items
       * conditional_behavior
         * action
         * user_conditional
@@ -41,14 +41,14 @@
   * ## whitetags
   * ## blacktags
   * ## episode_control
-    * ### minimum_episodes
-    * ### minimum_played_episodes
-    * ### minimum_episodes_behavior
+    * minimum_episodes
+    * minimum_played_episodes
+    * minimum_episodes_behavior
   * ## trakt_fix
     * ## set_missing_last_played_date
       * ## media_items
   * ## console_controls
-    * ### headers/footers/warnings/media_items
+    * headers/footers/warnings/media_items
       * script/user/summary/delete/keep/post_processing
         * show
         * formatting
@@ -61,32 +61,32 @@
   * ## REMOVE_FILES
 # admin_settings
   * ## server
-    * ### brand
-    * ### url
-    * ### auth_key
+    * brand
+    * url
+    * auth_key
   * ## behavior
-    * ### list
-    * ### matching
+    * list
+    * matching
   * ## users
-    * ### user_id
-    * ### user_name
-    * ### whitelist
+    * user_id
+    * user_name
+    * whitelist
       * lib_id
       * collection_type
       * path
       * network_path
       * lib_enabled
-    * ### blacklist
+    * blacklist
       * lib_id
       * collection_type
       * path
       * network_path
       * lib_enabled
   * ## api_control
-    * ### attempts
-    * ### item_limit
+    * attempts
+    * item_limit
   * ## cache
-    * ### size
-    * ### fallback_behavior
-    * ### last_accessed_time
+    * size
+    * fallback_behavior
+    * last_accessed_time
 # DEBUG
