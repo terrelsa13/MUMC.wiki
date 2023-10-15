@@ -1,8 +1,8 @@
 .[Home](https://github.com/terrelsa13/MUMC/wiki/Home)
 [%collapsible]
 ====
-. link:./[Description](https://github.com/terrelsa13/MUMC/wiki/Home#description)
-. link:./[How Does It Work](https://github.com/terrelsa13/MUMC/wiki/Home#how-does-it-work)
+. link:./description[Description]
+. link:./how-does-it-work[How Does It Work]
 ====
 .[Install](https://github.com/terrelsa13/MUMC/wiki/Install)
 .[Files](https://github.com/terrelsa13/MUMC/wiki/Files)
@@ -10,3 +10,5 @@
 .[Scheduled Run](https://github.com/terrelsa13/MUMC/wiki/Scheduled-Run)
 .[Configuration Terminology](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology)
 .[Configuration](https://github.com/terrelsa13/MUMC/wiki/Configuration)
+. link:./[Description](https://github.com/terrelsa13/MUMC/wiki/Home#description)
+. link:./[How Does It Work](https://github.com/terrelsa13/MUMC/wiki/Home#how-does-it-work)
