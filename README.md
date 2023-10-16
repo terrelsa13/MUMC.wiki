@@ -1,10 +1,3 @@
-# What Files Are Included?
-## mumc.py
-```mumc.py```, is the main file. Without it you would still be looking for ways to automatically delete the media items you no longer want hanging around. :D
-# Configuration
-## mumc_config.yaml
-```mumc_config.yaml```, also referred to as the _configuration file_, is created the first time the script runs. Once it has been cretaed it will be what you edit to configure MUMC to delete the media items you want it to delete and keep the media items you want to keep.
-
 ## Step 1: What is a Filter Statement? What is a Behavioral Statement?
 
 * A Filter Statement is a simple way to tell the script how to find media items taking up your disk space.
