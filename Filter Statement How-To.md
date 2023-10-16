@@ -106,45 +106,45 @@ For _created_ filter_statements, **ALWAYS** use a high ```condition_days``` valu
 
 * Find movies with a played count **>=** **0**.
   - ...
-  - movie_played_count_equality='>='
-  - movie_played_count=0
+  - count_equality='>='
+  - count=0
 
 ## Example Filter Statements.
 
 #### Filter Statement to find movies played 90 or more days ago.
 
 * Find movies played at least **90** days ago with a played count **>=** **1**.
-  - movie_played_days=90
-  - movie_played_count_equality='>='
-  - movie_played_count=1
+  - condition_days: 90
+  - count_equality: '>='
+  - count: 1
 
 #### Filter Statement to find episodes played less than twice, 30 or more days ago.
 
 * Find episodes played at least **30** days ago with a played count **<** **2**.
-  - episode_played_days=30
-  - episode_played_count_equality='<'
-  - episode_played_count=2
+  - condition_days: 30
+  - count_equality: '<'
+  - count: 2
 
 #### Filter Statement to find "old" played and unplayed movies.
 
 * Find movies created at least **365** days ago with a played count **>=** **0**.
-  - movie_created_days=365
-  - movie_created_played_count_equality='>='
-  - movie_created_played_count=0
+  - condition_days: 365
+  - count_equality: '>='
+  - count: 0
 
 #### Filter Statement to find "old" unplayed episodes.
 
 * Find episodes created at least **365** days ago with a played count **==** **0**.
-  - episode_created_days=365
-  - episode_created_played_count_equality='=='
-  - episode_created_played_count=0
+  - condition_days: 365
+  - count_equality: '=='
+  - count: 0
 
 #### Filter Statement to find "old" played episodes.
 
 * Find episodes created at least **365** days ago with a played count **not ==** **0**.
-  - episode_created_days=365
-  - episode_created_played_count_equality='not =='
-  - episode_created_played_count=0
+  - condition_days: 365
+  - count_equality: 'not =='
+  - count: 0
 
 ### Using Both Played And Created Filter Statements Together:
 #### Filter Statement to find movies played exactly once, 60 or more days ago.
@@ -152,11 +152,11 @@ For _created_ filter_statements, **ALWAYS** use a high ```condition_days``` valu
 #### Filter Statement to find unplayed movies created 180 or more days ago.
 
 * Find movies played at least **60** days ago with a played count **==** **1**.
-  - movie_played_days=60
-  - movie_played_count_equality='=='
-  - movie_played_count=1
+  - condition_days: 60
+  - count_equality: '=='
+  - count: 1
 
 * Find movies created at least **180** days ago with a played count **==** **0**.
-  - movie_created_days=180
-  - movie_created_played_count_equality='=='
-  - movie_created_played_count=0
+  - condition_days: 180
+  - count_equality: '=='
+  - count: 0
