@@ -911,12 +911,6 @@ DEBUG=0
 # First Run (Other Methods)
 * Consult your favorite search engine
 
-# Schedule To Run Using Crontab (Debian, Ubuntu, and Linux Mint)
-* Below cron entry runs ```mumc.py``` everyday at 00:00hrs (aka 12:00am)
-   - $```0 0 * * * /usr/local/bin/python3.11 /opt/mumc/mumc.py```
-* Below cron entry runs ```mumc.py``` every Monday at 01:23hrs (aka 1:23)am and saves the output to a file called mumc.log in the /var/log/ directory
-   - $```23 1 * * 1 /usr/local/bin/python3.11 /opt/mumc/mumc.py > /var/log/mumc.log 2>&1```
-
 # Schedule To Run (Windows)
 * Consult your favorite search engine for a Windows task scheduler
 
