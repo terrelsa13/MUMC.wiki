@@ -30,7 +30,7 @@ Starting with generic Filter Statements:
 
 * Find episodes played at least **55** days ago with a played count **not <=** **0**.
   - condition_days: 55
-  - count_equality: '<='
+  - count_equality: 'not <='
   - count: 0
 
 * Find audio tracks played at least **123** days ago with a played count **==** **4**.
