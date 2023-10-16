@@ -904,48 +904,6 @@ DEBUG=0
 * PyYAML **must be installed**
 * Emby/Jellyfin need to have OS level permissions on Linux machines to delete media items: [Read This Post](https://github.com/terrelsa13/MUMC/issues/28#issue-1293649223)
 
-# First Run (Debian, Ubuntu, and Linux Mint)
-* Install Python version mentioned in the 'Requirements' section above
-  - If this version of Python is not already installed do NOT overwrite the defaul OS Python version
-  - Instead use the link below to create an alternate install of Python
-    - [Python 3.7 example](https://tecadmin.net/install-python-3-7-on-ubuntu-linuxmint/) (These instructions will apply to any version of Python.)
-* Verify your Python verison
-   - $```python3.11 -V```
-* Next install the python-dateutil and PyYAML modules with the following commands:
-   - $```sudo apt-get upgrade -y```
-   - $```sudo apt-get install python3-pip -y```
-   - $```pip3 install -U pip```
-   - $```pip install -r /path/to/mumc/requirements.txt``
-* Make the script executable
-   - $```chmod +x /path/to/mumc.py```
-* Run the script
-   - $```/path/to/python3.x /path/to/mumc/mumc.py```
-* First time the script is run, it will walk through creating the mumc_config.py file
-
-# First Run (Windows)
-* Download the latest [MUMC.zip](https://github.com/terrelsa13/MUMC/releases/latest)
-* Move the MUMC.zip to your user's directory (below path assumes your username is Zoomies)
-  - ```C:\Users\Zoomies```
-* Extract MUMC.zip
-  - There should now be a MUMC folder
-  - ```C:\Users\Zoomies\MUMC```
-* Next go to https://www.python.org/ and install the python version shown in the [Requirements section](https://github.com/terrelsa13/MUMC#requirements)
-* After python is installed; open a command window
-  - Select: The Start Menu
-  - Type: ```cmd```
-  - Press: ```Enter``` key
-* Using the command window, install the python-dateutil module
-  - Type: ```pip install -r C:\Users\Zoomies\MUMC\requirements.txt```
-* After the python-dateutil and PyYAML modules are installed keep the command window open
-* Change current working directory of the command window to the ```C:\Users\Zoomies\MUMC``` folder using the command below
-  - Type: ```cd C:\Users\Zoomies\MUMC```
-* Now run the script in the command window using the command below
-  - Type: ```python mumc.py```
-  - Follow the script prompts
-    - First time the script is run, it will walk through creating the ```mumc_config.py``` file in ```C:\Users\Zoomies\MUMC``` folder
-* After the ```mumc_config.yaml``` file is created it can be edited in a text editor (e.g. Notepad, Notepad++, Visual Studio, UltraEdit, etc...)
-* Once ```mumc_config.yaml``` is configured as desired, run the script again using the same command from above
-  - Type: ```python mumc.py```
 
 # First Run Docker Container
 * WIP

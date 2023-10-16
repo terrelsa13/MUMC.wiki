@@ -148,7 +148,7 @@ For _created_ filter_statements, **ALWAYS** use a high ```condition_days``` valu
 
 ### Using Both Played And Created Filter Statements Together:
 #### Filter Statement to find movies played exactly once, 60 or more days ago.
-#### Combined with...
+Combined with...
 #### Filter Statement to find unplayed movies created 180 or more days ago.
 
 * Find movies played at least **60** days ago with a played count **==** **1**.

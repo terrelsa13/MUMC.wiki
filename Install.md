@@ -44,11 +44,33 @@
     cd /opt/MUMC && pip3 install -r requirements.txt
     ```
 ## Windows
-  * ### Check Python Version:
-  * ### Install Alternate Python Version:
-  * ### Check Python3-pip Version:
+  * ### Install Latest Python Version:
+    1. Download the lastest version from the (Python website)[https://realpython.com/installing-python/].
+    2. Run the installer.
+       1.**Unselect** 'Add python.exe to PATH'.
+    3. Take note of where this version of Python will be installed.
+       1. On Windows10 the install path is: ```C:\Users\[your_user_name]\AppData\Local\Programs\Python\Python3.x```
+    3. Select 'Install Now'
+    4. Step through any remaining steps until the install is complete.
   * ### Install git
+    1. Follow the (Git Guides instructions)[https://github.com/git-guides/install-git#install-git-on-windows] for installing ```git``` on Windows.
   * ### Clone MUMC Repo
+    1. Navigate to ```cd C:\Users```
+    2. Hold shift and right click the folder with your username.
+    3. In the menu select 'Open PowerShell window here'
+    4. In the PowerShell window type the following command:
+    ```
+    git clone https://github.com/terrelsa13/MUMC.git
+    ```
+    5. Once the clone is completed, navigate to ```C:\Users\Zoomies\MUMC``` (_Zoomies_ is the username. Your username will likely be different.)
   * ### Installing MUMC Dependencies
+    1. MUMC requires two Python3 packages:
+       1. ```python_dateutil```
+       2. ```PyYAML```
+    2. These can be installed by using the ```requirements.txt``` in the ```C:\Users\Zoomies\MUMC``` directory
+    3. In a terminal window type the following command: 
+    ```
+    cd C:\Users\Zoomies\MUMC; pip3 install -r requirements.txt
+    ```
 ## Docker
   * ### tbd
