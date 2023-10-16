@@ -1,7 +1,7 @@
 ## Linux
   * ### Check Python Version:
     1. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
-    2. Find the installed python3 version by typing the following commnad in the terminal window:
+    2. Find the installed python3 version by typing the following command in the terminal window:
     ```
     python3.8 -V
     ```
