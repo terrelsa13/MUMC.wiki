@@ -25,11 +25,11 @@
 * Each [conditional_behavior](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#conditional_behavior) has a [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#behavioral_statement).
 ## conditional_behavior
 * There are five types of ```conditional_behaviors``` for each [media_type](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#media_type):
-  1. ```favoriting```
-  2. ```whitetagging```
-  3. ```blacktagging```
-  4. ```whitelisting```
-  5. ```blacklisting```
+  1. ```favorite```
+  2. ```whitetag```
+  3. ```blacktag```
+  4. ```whitelist```
+  5. ```blacklist```
 * The ```conditional_behaviors``` have a priority as shown above; where ```favorite``` is the highest priority and ```blacklist``` is the lowest priority.
 ## admin_user
 * The ```admin_user``` is needed to request an authentication key from the media server.
