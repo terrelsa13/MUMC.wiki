@@ -1,4 +1,4 @@
-## Step 2: The basics of building a generic Filter Statement.
+## The basics of building a generic Filter Statement.
 
 Generic Filter Statement Parts (each media type has their own Filter Statement Parts):
 * **Part #1** - Condition Days
@@ -19,7 +19,7 @@ Starting with generic Filter Statements:
     - Part #2 - **<**
     - Part #3 - **2**
       - Find media items _created_ at least **3650** days ago with a played count **<** **2**.
-## Step 3: Building Filter Statements for specific media types.
+## Building Filter Statements for specific media types.
 
 * Find movies played at least **22** days ago with a played count **>=** **1**.
   - played_filter_movie=[22,'>=',1]
@@ -47,7 +47,7 @@ Starting with generic Filter Statements:
 
 There are many possible combinations!
 
-## Step 4: The dangers of ill-thought-out Filter Statements.
+## The dangers of ill-thought-out Filter Statements.
 
 You are **SOLEY RESPONSIBLE** if you misconfigure your Filter Statement and delete large portions of your library. I recommend staying in dry-run mode until you are certain things are working exactly as you want them to.
 #### !!!DANGEROUS Filter Examples Below BEWARE!!!
@@ -72,7 +72,7 @@ Doing this WILL delete MOST if not ALL of your library.
 
 You get the point right?
 
-## Step 5: A couple things to remember when building Filter Statements.
+## A couple things to remember when building Filter Statements.
 
 Filter Statements implying negative played counts will be evaluted as ```*_played_count=0``` (i.e. unplayed media items).
 
@@ -98,7 +98,7 @@ _Played_ Filter Statements overlapping zero and postive numbered played counts w
   - movie_played_count_comparison='>='
   - movie_played_count=0
 
-## Step 6: Example Filter Statements.
+## Example Filter Statements.
 
 #### Filter Statement to delete movies played 90 or more days ago.
 
