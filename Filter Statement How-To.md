@@ -85,7 +85,7 @@ For _created_ filter_statements, **ALWAYS** use a high ```condition_days``` valu
 
 ## A couple things to remember when building Filter Statements.
 
-Filter Statements implying only negative ```count``` will be evaluted as ```count: 0``` (i.e. unplayed media items).
+#### Filter Statements implying only negative ```count``` will be evaluted as ```count: 0``` (i.e. unplayed media items).
 
 * Find episodes with a played count **<** **0**:
   - ...
@@ -97,7 +97,7 @@ Filter Statements implying only negative ```count``` will be evaluted as ```coun
   - count_equality: 'not >='
   - count: 0
 
-_Played_ Filter Statements overlapping zero and postive ```count``` will only delete the media items with postive numbered played counts (i.e. the played media items).
+#### _Played_ Filter Statements overlapping zero and postive ```count``` will only delete the media items with postive numbered played counts (i.e. the played media items).
 
 * Find episodes with a played count **<=** **1**.
   - ...
