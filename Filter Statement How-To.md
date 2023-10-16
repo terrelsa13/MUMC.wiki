@@ -50,7 +50,7 @@ Starting with generic Filter Statements:
 
 * Find audio tracks created at least **5678** days ago with a played count **not >=** **11**.
   - condition_days: 5678
-  - count_equality: '>='
+  - count_equality: 'not >='
   - count: 11
 
 There are many possible combinations!
@@ -58,9 +58,9 @@ There are many possible combinations!
 ## The dangers of ill-thought-out Filter Statements.
 
 You are **SOLEY RESPONSIBLE** if you misconfigure your Filter Statement and delete large portions of your library.
-I recommend staying in dry-run mode until you are certain things are working exactly as you want them to.
+It is recommended to staying in dry-run mode until you are certain things are working exactly as you want them to.
 #### !!!DANGEROUS Filter Examples Below BEWARE!!!
-What you **_NEVER_** want to do is to set the ```condition_days`` for a 'created' filter_statememt to a low value.
+What you **_NEVER_** want to do is to set the ```condition_days``` for a 'created' filter_statememt to a low value.
 Doing this WILL delete MOST if not ALL of your library.
 ##### Never do this unless you are 1000% confident it is doing exactly what you expect:
 * Find movies created at least **0** days ago...
@@ -83,32 +83,26 @@ You will always want to use a high number value.
 
 ## A couple things to remember when building Filter Statements.
 
-Filter Statements implying negative played counts will be evaluted as ```count: 0``` (i.e. unplayed media items).
+Filter Statements implying only negative played counts will be evaluted as ```count: 0``` (i.e. unplayed media items).
 
-With...
+* Find episodes with a played count **<** **0**.
 * count_equality: '<'
 * count: 0
-  - ...
-  - episode_played_count_comparison='<'
-  - episode_played_count=0
 
-With...
+* Find moviess with a played count **not >=** **0**.
 * count_equality: 'not >='
 * count: 0
-  - ...
-  - movie_created_played_count_comparison='not >='
-  - movie_created_played_count=0
 
 _Played_ Filter Statements overlapping zero and postive numbered played counts will only delete the media items with postive numbered played counts (i.e. the played media items).
 
 * Find episodes played at least # days ago with a played count **<=** **1**.
   - ...
-  - count_equality -'<='
+  - count_equality: '<='
   - count: 1
 
 * Find movies played at least # days ago with a played count **>=** **0**.
   - ...
-  - movie_played_count_comparison='>='
+  - movie_played_count_equality='>='
   - movie_played_count=0
 
 ## Example Filter Statements.
@@ -117,35 +111,35 @@ _Played_ Filter Statements overlapping zero and postive numbered played counts w
 
 * Find movies played at least **90** days ago with a played count **>=** **1**.
   - movie_played_days=90
-  - movie_played_count_comparison='>='
+  - movie_played_count_equality='>='
   - movie_played_count=1
 
 #### Filter Statement to find episodes played less than twice, 30 or more days ago.
 
 * Find episodes played at least **30** days ago with a played count **<** **2**.
   - episode_played_days=30
-  - episode_played_count_comparison='<'
+  - episode_played_count_equality='<'
   - episode_played_count=2
 
 #### Filter Statement to find "old" played and unplayed movies.
 
 * Find movies created at least **365** days ago with a played count **>=** **0**.
   - movie_created_days=365
-  - movie_created_played_count_comparison='>='
+  - movie_created_played_count_equality='>='
   - movie_created_played_count=0
 
 #### Filter Statement to find "old" unplayed episodes.
 
 * Find episodes created at least **365** days ago with a played count **==** **0**.
   - episode_created_days=365
-  - episode_created_played_count_comparison='=='
+  - episode_created_played_count_equality='=='
   - episode_created_played_count=0
 
 #### Filter Statement to find "old" played episodes.
 
 * Find episodes created at least **365** days ago with a played count **not ==** **0**.
   - episode_created_days=365
-  - episode_created_played_count_comparison='not =='
+  - episode_created_played_count_equality='not =='
   - episode_created_played_count=0
 
 ### Using Both Played And Created Filter Statements Together:
@@ -155,10 +149,10 @@ _Played_ Filter Statements overlapping zero and postive numbered played counts w
 
 * Find movies played at least **60** days ago with a played count **==** **1**.
   - movie_played_days=60
-  - movie_played_count_comparison='=='
+  - movie_played_count_equality='=='
   - movie_played_count=1
 
 * Find movies created at least **180** days ago with a played count **==** **0**.
   - movie_created_days=180
-  - movie_created_played_count_comparison='=='
+  - movie_created_played_count_equality='=='
   - movie_created_played_count=0
