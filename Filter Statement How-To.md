@@ -4,7 +4,7 @@ Generic Filter Statement Parts (each [media_type]() has their own Filter Stateme
 * **Part #1** - condition_days
 * **Part #2** - count_equality
 * **Part #3** - count
-* **Part #4** - behavioral_control _only applies to created filer statements; more information can be found [here]()_
+* **Part #4** - behavioral_control _only applies to created filter statements; more information can be found [here]()_
 
 Starting with generic Filter Statements:
 * Find media_items Played/Created at least **Part #1** days ago with a played count **Part #2** **Part #3**.
@@ -58,10 +58,12 @@ There are many possible combinations!
 ## The dangers of ill-thought-out Filter Statements.
 
 You are **SOLEY RESPONSIBLE** if you misconfigure your Filter Statement and delete large portions of your library.
-It is recommended to staying in dry-run mode until you are certain things are working exactly as you want them to.
+It is recommended to keep ```REMOVE_FILES: false``` until you are certain the script is configured exactly as you want it to be.
+
 #### !!!DANGEROUS Filter Examples Below BEWARE!!!
 What you **_NEVER_** want to do is to set the ```condition_days``` for a 'created' filter_statememt to a low value.
 Doing this WILL delete MOST if not ALL of your library.
+
 ##### Never do this unless you are 1000% confident it is doing exactly what you expect:
 * Find movies created at least **0** days ago...
   - condition_days: 0
@@ -79,7 +81,7 @@ Doing this WILL delete MOST if not ALL of your library.
   - condition_days: 3
   - ...
 
-You will always want to use a high number value.
+For _created_ filter_statements, **ALWAYS** use a high ```condition_days``` value.
 
 ## A couple things to remember when building Filter Statements.
 
