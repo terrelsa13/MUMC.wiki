@@ -87,10 +87,12 @@ For _created_ filter_statements, **ALWAYS** use a high ```condition_days``` valu
 
 Filter Statements implying only negative played counts will be evaluted as ```count: 0``` (i.e. unplayed media items).
 
+Example:
 * Find episodes with a played count **<** **0**.
 * count_equality: '<'
 * count: 0
 
+Example:
 * Find moviess with a played count **not >=** **0**.
 * count_equality: 'not >='
 * count: 0
