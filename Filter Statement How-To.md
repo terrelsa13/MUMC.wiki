@@ -85,26 +85,26 @@ For _created_ filter_statements, **ALWAYS** use a high ```condition_days``` valu
 
 ## A couple things to remember when building Filter Statements.
 
-Filter Statements implying only negative played counts will be evaluted as ```count: 0``` (i.e. unplayed media items).
+Filter Statements implying only negative ```count``` will be evaluted as ```count: 0``` (i.e. unplayed media items).
 
-Example:
-* Find episodes with a played count **<** **0**.
-* count_equality: '<'
-* count: 0
+* Find episodes with a played count **<** **0**:
+  - ...
+  - count_equality: '<'
+  - count: 0
 
-Example:
-* Find moviess with a played count **not >=** **0**.
-* count_equality: 'not >='
-* count: 0
+* Find movies with a played count **not >=** **0**:
+  - ...
+  - count_equality: 'not >='
+  - count: 0
 
-_Played_ Filter Statements overlapping zero and postive numbered played counts will only delete the media items with postive numbered played counts (i.e. the played media items).
+_Played_ Filter Statements overlapping zero and postive ```count``` will only delete the media items with postive numbered played counts (i.e. the played media items).
 
-* Find episodes played at least # days ago with a played count **<=** **1**.
+* Find episodes with a played count **<=** **1**.
   - ...
   - count_equality: '<='
   - count: 1
 
-* Find movies played at least # days ago with a played count **>=** **0**.
+* Find movies with a played count **>=** **0**.
   - ...
   - movie_played_count_equality='>='
   - movie_played_count=0
