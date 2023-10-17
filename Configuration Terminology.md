@@ -17,7 +17,7 @@
 * There are three types of filter statements:
   * [played](https://github.com/terrelsa13/MUMC/wiki/basic_settings---filter_statement)
   * [created](https://github.com/terrelsa13/MUMC/wiki/basic_settings---filter_statement)
-  * [query](https://github.com/terrelsa13/MUMC/wiki/basic_settings---filter_statement)
+  * [query](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---filter_statement)
 * Each [media_type](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#media_type) has played and created filter statements.
 * Each [conditional_behavior](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#conditional_behavior) has a [query_filter]() statement.
 ## behavioral_statement
