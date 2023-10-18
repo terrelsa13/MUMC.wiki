@@ -14,6 +14,7 @@ Debug level the script will run with.
     * The more information printed to the console the slower the scritp will run.
   * Multiprocessing will be disabled.
 * The recommendation is to leave at ```DEBUG: 0``, unless it is needed.
+
 Example:
 ```yaml
 DEBUG: 0
