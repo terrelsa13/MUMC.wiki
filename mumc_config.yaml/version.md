@@ -1,17 +1,17 @@
 ```yaml
 version: string
 ```
-Version number of the script the configuration file was last modified with.
+Version number of MUMC the configuration file was last modified with.
 * The version number is used to:
-  * Checking the version of the configuration is compatible with the version of the script
-  * When possible, if new configuration options are added to the configuration, the version number is updated to match the script
-* When a configuration version number is not compatible with the script:
+  * Checking the version of the configuration file is compatible with the version of MUMC
+  * When possible, if new configuration options are added to the configuration file, the configuration file's version number is updated to match MUMC's version number
+* When the configuration file's version number is not compatible with MUMC's version number:
   * A message is printed to the console
-  * The script immediately exits
-* When new configuration options are added to the script:
+  * The MUMC immediately exits
+* When new configuration options are added to MUMC:
   * A message is printed to the console
   * The configuration file is updated with default values for the new configuration options
-  * The script continues to execute normally
+  * The MUMC continues to execute normally
 
 Example:
 ```yaml
