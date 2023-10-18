@@ -2,9 +2,9 @@
 advanced_settings: dictionary
 ```
 Configuration options modified by advanced users.
-* Includes:
-  * [filter_statments](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---filter_statement)
-  * [behavioral_statments](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---behavioral_statement)
+* Children:
+  * [filter_statments](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---filter_statements)
+  * [behavioral_statments](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---behavioral_statements)
   * [whitetags](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---whitetags)
   * [blacktags](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---blacktags)
   * [episode_control](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---episode_control)

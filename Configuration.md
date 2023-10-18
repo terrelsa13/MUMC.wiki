@@ -1,6 +1,6 @@
 # [version](https://github.com/terrelsa13/MUMC/wiki/version)
 # [basic_settings](https://github.com/terrelsa13/MUMC/wiki/basic_settings)
-* ## [filter_statement](https://github.com/terrelsa13/MUMC/wiki/basic_settings---filter_statement)
+* ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/basic_settings---filter_statements)
   * media_items
     * played
       * condition_days
@@ -12,7 +12,7 @@
       * count
       * behavioral_control
 # [advanced_settings](https://github.com/terrelsa13/MUMC/wiki/advanced_settings)
-  * ## [filter_statement](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---filter_statement)
+  * ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---filter_statements)
     * media_items
       * query_filter
         * favorited
@@ -20,7 +20,7 @@
         * blacktagged
         * whitelisted
         * blacklisted
-  * ## [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---behavioral_statement)
+  * ## [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---behavioral_statements)
     * media_items
       * conditional_behavior
         * action
