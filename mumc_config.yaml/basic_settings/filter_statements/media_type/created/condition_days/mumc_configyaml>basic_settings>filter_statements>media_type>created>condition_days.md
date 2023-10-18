@@ -1,9 +1,9 @@
 ```yaml
 conditional_days: integer
 ```
-* Condition Days : Find media_items created this many days ago
-  * 0-730500 - Number of days used to determine when the media item was last played
-  * -1 - To disable deleting specified media type
+* Condition Days : Find [media_items]() created this many days ago
+  * 0-730500 - Number of days used to determine when the [media_item]() was last played
+  * -1 - To disable deleting specified [media_type]()
 
 Example:
 ```yaml
