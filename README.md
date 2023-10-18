@@ -1,87 +1,4 @@
 #  Contents Of The Configuration File
-### Basic Configuration File Variables
-#### Played Filter Statements:
-```python
-#----------------------------------------------------------#
-# Played Filter Statements
-#
-# [A,B,C]
-#
-# A - Condition Days
-# B - Played Count Inequality
-# C - Played Count
-#
-# Condition Days (A): Find media items last played this many days ago
-#   0-730500 - Number of days filter will use to determine when the media item was last played
-#  -1 - To disable deleting specified media type
-#
-# Played Count Inequality (B): Delete media items within this range based off of the chosen *_played_count.
-#   > - Filter media items with a played count greater than *_played_count days ago
-#   < - Filter media items with a played count less than *_played_count days ago
-#   >= - Filter media items with a played count greater than or equal to *_played_count days ago
-#   <= - Filter media items with a played count less than or equal to *_played_count days ago
-#   == - Filter media items with a played count equal to *_played_count days ago
-#   not > - Filter media items with a played count not greater than *_played_count days ago
-#   not < - Filter media items with a played count not less than *_played_count days ago
-#   not >= - Filter media items with a played count not greater than or equal to *_played_count days ago
-#   not <= - Filter media items with a played count not less than or equal to *_played_count days ago
-#   not == - Filter media items with a played count not equal to *_played_count days ago
-#
-# Played Count (C): Find media items with a played count relative to this number.
-#   1-730500 - Number of times a media item has been played
-#
-# ([-1,'>=',1] : default)
-#----------------------------------------------------------#
-played_filter_movie=[-1, '>=', 1]
-played_filter_episode=[-1, '>=', 1]
-played_filter_audio=[-1, '>=', 1]
-played_filter_audiobook=[-1, '>=', 1]
-```
-#### Created Filter Statements:
-```python
-#----------------------------------------------------------#
-# Created Filter Statements
-#
-# [A,B,C,D]
-#
-# A - Condition Days
-# B - Played Count Inequality
-# C - Played Count
-# D - Behaviorial Control
-#
-# Condition Days (A): Find media items created at least this many days ago
-#   0-730500 - Number of days filter will use to determine when the media item was created
-#  -1 - To disable deleting specified media type
-#
-# Played Count Inequality (B): Delete media items within this range based off of the chosen *_played_count.
-#   > - Filter media items with a played count greater than *_played_count days ago
-#   < - Filter media items with a played count less than *_played_count days ago
-#   >= - Filter media items with a played count greater than or equal to *_played_count days ago
-#   <= - Filter media items with a played count less than or equal to *_played_count days ago
-#   == - Filter media items with a played count equal to *_played_count days ago
-#   not > - Filter media items with a played count not greater than *_played_count days ago
-#   not < - Filter media items with a played count not less than *_played_count days ago
-#   not >= - Filter media items with a played count not greater than or equal to *_played_count days ago
-#   not <= - Filter media items with a played count not less than or equal to *_played_count days ago
-#   not == - Filter media items with a played count not equal to *_played_count days ago
-#
-# Played Count (C): Find media items with a played count relative to this number.
-#   0-730500 - Number of times a media item has been played
-#
-# Behavioral Control (D): Determine if favorited_behavior_*, whitetagged_behavior_*, blacktagged_behavior_*,
-#  whitelisted_behavior_*, and blacklisted_behavior_* apply to media items meeting the created_filter_*.
-#   False - Media items meeting the created_filter_* will be deleted regardless of favorited_behavior_*,
-#    whitetagged_behavior_*, blacktagged_behavior_*, whitelisted_behavior_*, and blacklisted_behavior_*
-#   True - Media items meeting the created_filter_* will also have to meet configured behaviors; favorited_behavior_*,
-#    whitetagged_behavior_*, blacktagged_behavior_*, whitelisted_behavior_*, and blacklisted_behavior_*
-#
-# ([-1,'>=',1,True] : default)
-#----------------------------------------------------------#
-created_filter_movie=[-1, '>=', 1, True]
-created_filter_episode=[-1, '>=', 1, True]
-created_filter_audio=[-1, '>=', 1, True]
-created_filter_audiobook=[-1, '>=', 1, True]
-```
 ### Advanced Configuration File Variables
 #### Favorited Behavioral Statements:
 ```python
@@ -628,7 +545,7 @@ script_footer_format=['','','']
 # Set to True to add new users or edit existing users
 # Must be a boolean True or False value
 #  False - Operate normally
-#  True  - Enable configuration editor mode; will NOT delete media items
+#  True  - Enable configuration editor mode; will NOT Find media_items
 #           Resets to dry run mode (REMOVE_FILES=False)
 # (False : default)
 #----------------------------------------------------------#
@@ -902,7 +819,7 @@ DEBUG=0
    - Python 2.x or earlier are not supported and will not work
 * python-dateutil **must be installed**
 * PyYAML **must be installed**
-* Emby/Jellyfin need to have OS level permissions on Linux machines to delete media items: [Read This Post](https://github.com/terrelsa13/MUMC/issues/28#issue-1293649223)
+* Emby/Jellyfin need to have OS level permissions on Linux machines to Find media_items: [Read This Post](https://github.com/terrelsa13/MUMC/issues/28#issue-1293649223)
 
 
 # First Run Docker Container

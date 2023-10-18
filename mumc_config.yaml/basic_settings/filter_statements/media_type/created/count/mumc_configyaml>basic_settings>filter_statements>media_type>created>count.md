@@ -1,10 +1,14 @@
+```yaml
+count: integer
+```
+* Count : Find media items with a played count relative to this number.
+  * 1-730500 - Number of times a media item has been played
+
 Example:
 ```yaml
 basic_settings:
   filter_statements:
-    [media_type](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#media_type):
-      played:
-        conditional_days: -1
-        count_equality: '>='
+    media_type:
+      created:
         count: 1
 ```
