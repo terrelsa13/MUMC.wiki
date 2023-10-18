@@ -12,6 +12,7 @@ Version number of the script the configuration file was last modified with.
   * A message is printed to the console
   * The configuration file is updated with default values for the new configuration options
   * The script continues to execute normally
+
 Example:
 ```yaml
 version: 5.0.0
