@@ -1,3 +1,5 @@
+* Parent:
+  * [mumc_config.yaml]()
 ```yaml
 basic_settings: dictionary
 ```

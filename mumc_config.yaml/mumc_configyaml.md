@@ -1,7 +1,7 @@
 ```
 mumc_config.yaml
 ```
-MUMC creates this configuration file the first time it is run.
+MUMC creates this configuration file the first time it runs.
 * Children:
   * [version]()
   * [basic_settings]()
