@@ -1,5 +1,5 @@
 ```
-mumc_config.yaml
+/path/to/MUMC/mumc_config.yaml
 ```
 MUMC creates this configuration file the first time it runs.
 * Children:

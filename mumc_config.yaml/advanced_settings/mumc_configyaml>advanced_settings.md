@@ -3,7 +3,7 @@
 ```yaml
 advanced_settings: dictionary
 ```
-Configuration options modified by advanced users.
+* Configuration options modified by advanced users.
 * Children:
   * [filter_statments]()
   * [behavioral_statments]()

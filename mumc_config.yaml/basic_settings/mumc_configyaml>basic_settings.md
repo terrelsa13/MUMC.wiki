@@ -3,6 +3,6 @@
 ```yaml
 basic_settings: dictionary
 ```
-Configuration options modified by most users.
+* Configuration options modified by most users.
 * Children:
   * [filter_statments]()
