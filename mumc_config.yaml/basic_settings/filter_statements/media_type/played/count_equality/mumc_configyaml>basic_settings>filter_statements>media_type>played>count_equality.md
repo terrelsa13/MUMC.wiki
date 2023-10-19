@@ -8,9 +8,9 @@ basic_settings:
         count_equality: string
 ```
 * Count Inequality : Find [media_items]() played within this range based off of the chosen [count]().
-  * > - Filter media items with a played count greater than [count]() number of times
+  * \> - Filter media items with a played count greater than [count]() number of times
   * < - Filter media items with a played count less than [count]() number of times
-  * >= - Filter media items with a played count greater than or equal to [count]() number of times
+  * \>= - Filter media items with a played count greater than or equal to [count]() number of times
   * <= - Filter media items with a played count less than or equal to [count]() number of times
   * == - Filter media items with a played count equal to [count]() number of times
   * not > - Filter media items with a played count not greater than [count]() number of times
