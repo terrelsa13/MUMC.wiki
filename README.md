@@ -1,86 +1,5 @@
 #  Contents Of The Configuration File
 ### Advanced Configuration File Variables
-#### Favorited Behavioral Statements:
-#### Keep movie if genre favorited:
-```python
-#----------------------------------------------------------#
-# Advanced movie favorites configurations
-#     Requires 'favorites_behavior_movie>=1'
-#----------------------------------------------------------#
-#  Keep movie based on the genres
-#  0 - ok to delete movie when genres are set as a favorite
-#  1 - keep movie if FIRST genre listed is set as a favorite
-#  2 - keep movie if ANY genre listed is set as a favorite
-# (0 : default)
-#----------------------------------------------------------#
-favorites_advanced_movie_genre=0
-favorites_advanced_movie_library_genre=0
-```
-#### Keep episode if genre or studio-network favorited:
-```python
-#----------------------------------------------------------#
-# Advanced episode favorites configurations
-#     Requires 'favorites_behavior_episode>=1'
-#----------------------------------------------------------#
-#  Keep episode based on the genre(s) or studio-network(s)
-#  0 - ok to delete episode when its genres or studio-networks are set as a favorite
-#  1 - keep episode if FIRST genre or studio-network is set as a favorite
-#  2 - keep episode if ANY genres or studio-networks are set as a favorite
-# (0 : default)
-#----------------------------------------------------------#
-favorites_advanced_episode_genre=0
-favorites_advanced_season_genre=0
-favorites_advanced_series_genre=0
-favorites_advanced_tv_library_genre=0
-favorites_advanced_tv_studio_network=0
-favorites_advanced_tv_studio_network_genre=0
-```
-#### Keep track if genre or artist favorited:
-```python
-#----------------------------------------------------------#
-# Advanced track favorites configurations
-#     Requires 'favorites_behavior_audio>=1'
-#----------------------------------------------------------#
-#  Keep track based on the genre(s) or artist(s)
-#  0 - ok to delete track when its genres or artists are set as a favorite
-#  1 - keep track if FIRST genre or artist is set as a favorite
-#  2 - keep track if ANY genres or artists are set as a favorite
-# (0 : default)
-#----------------------------------------------------------#
-favorites_advanced_track_genre=0
-favorites_advanced_album_genre=0
-favorites_advanced_music_library_genre=0
-favorites_advanced_track_artist=0
-favorites_advanced_album_artist=0
-```
-#### Keep audio book track if genre or author favorited:
-```python
-#----------------------------------------------------------#
-# Advanced audio book favorites configurations
-#     Requires 'favorites_behavior_audiobook>=1'
-#----------------------------------------------------------#
-#  Keep audio book track based on the genres or authors
-#  0 - ok to delete audio book track when its genres or authors are set as a favorite
-#  1 - keep audio book track if FIRST genre or author is set as a favorite
-#  2 - keep audio book track if ANY genres or authors are set as a favorite
-# (0 : default)
-#----------------------------------------------------------#
-favorites_advanced_audiobook_track_genre=0
-favorites_advanced_audiobook_genre=0
-favorites_advanced_audiobook_library_genre=0
-favorites_advanced_audiobook_track_author=0
-favorites_advanced_audiobook_author=0
-```
-#### Whitetag a media item to be kept after it is played:
-```python
-#----------------------------------------------------------#
-# User entered whitetag name; chosen during setup
-#  Use a comma ',' to seperate multiple tag names
-#   Ex: tagname,tag name,tag-name
-#  Backslash '\' not allowed
-#----------------------------------------------------------#
-whitetag='white_tagname,white_tag name,white_tag-name'
-```
 #### Whitetagged Behavioral Statements:
 ```python
 #----------------------------------------------------------#
@@ -129,16 +48,6 @@ whitetagged_behavior_movie=['keep', 'all', 'ignore', 0]
 whitetagged_behavior_episode=['keep', 'all', 'ignore', 0]
 whitetagged_behavior_audio=['keep', 'all', 'ignore', 0]
 whitetagged_behavior_audiobook=['keep', 'all', 'ignore', 0]
-```
-#### Blacktag a media item to be deleted after it is played:
-```python
-#----------------------------------------------------------#
-# User entered blacktag name; chosen during setup
-#  Use a comma ',' to seperate multiple tag names
-#   Ex: tagname,tag name,tag-name
-#  Backslash '\' not allowed
-#----------------------------------------------------------#
-blacktag='black_tagname,black_tag name,black_tag-name'
 ```
 #### Blacktagged Behavioral Statements:
 ```python
