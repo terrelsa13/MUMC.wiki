@@ -27,6 +27,7 @@
   * [conditional_behavior](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#conditional_behavior)
   * [admin_user](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#admin_user)
   * [user](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#user)
+  * [monitored user](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#monitored_user)
 * [Configuration](https://github.com/terrelsa13/MUMC/wiki/Configuration)
   * [version](https://github.com/terrelsa13/MUMC/wiki/version)
   * [basic_settings](https://github.com/terrelsa13/MUMC/wiki/basic_settings)

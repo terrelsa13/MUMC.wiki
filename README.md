@@ -1,54 +1,6 @@
 #  Contents Of The Configuration File
 ### Advanced Configuration File Variables
 #### Favorited Behavioral Statements:
-```python
-#----------------------------------------------------------#
-# Favorited Behavioral Statements
-#
-# Favoriting is the first (and highest) priority
-#  Whitetagging behavior is ignored
-#  Blacktagging behavior is ignored
-#  Whitelisting behavior is ignored
-#  Blacklisting behavior is ignored
-#
-# [W, X, Y, Z]
-#
-# W - Action
-# X - User Conditional
-# Y - Played Conditional
-# Z - Action Control
-#
-# Action (W): Specify which action should be taken when (X) and (Y) is True.
-#   delete - Delete media item from server
-#   keep - Do NOT delete media item from server
-#
-# User Conditional (X): Specify how monitored users must have the media item favorited.
-#   all - Every monitored user must have the media item favorited
-#   any - One or more monitored users must have the media item favorited
-#
-# Played Conditional (Y): Specify how monitored users must meet played_filter_*.
-#   all - Every monitored user must meet the played_filter_*
-#   any - One or more monitored users must meet the played_filter_*
-#   ignore - Ignore if monitored users meet the played_filter_*
-#
-# Action Control (Z): Specify the action the script will take when (X) and (Y) is True/False
-#   0 - No action taken on True; No action taken on False (disabled)
-#   1 - No action taken on True; Action taken on False
-#   2 - No action taken on True; Opposite action taken on False
-#   3 - Action taken on True; No action taken on False (recommended)
-#   4 - Action taken on True; Action taken on False
-#   5 - Action taken on True; Opposite action taken on False (recommended)
-#   6 - Opposite action taken on True; No action taken on False
-#   7 - Opposite action taken on True; Action taken on False
-#   8 - Opposite action taken on True; Opposite action taken on False
-#
-# (['keep','any','ignore',3] : default)
-#----------------------------------------------------------#
-favorited_behavior_movie=['keep', 'any', 'ignore', 3]
-favorited_behavior_episode=['keep', 'any', 'ignore', 3]
-favorited_behavior_audio=['keep', 'any', 'ignore', 3]
-favorited_behavior_audiobook=['keep', 'any', 'ignore', 3]
-```
 #### Keep movie if genre favorited:
 ```python
 #----------------------------------------------------------#

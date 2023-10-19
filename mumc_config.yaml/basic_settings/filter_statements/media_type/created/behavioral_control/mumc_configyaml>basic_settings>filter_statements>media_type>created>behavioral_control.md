@@ -1,5 +1,9 @@
 ```yaml
-behavioral_control: boolean
+basic_settings:
+  filter_statements:
+    media_type:
+      created:
+        behavioral_control: boolean
 ```
 * Behavioral Control : Determine if [conditional_behaviors]() apply to media_items meeting the [filter_statement]().
   * False - [media_items]() meeting the [filter_statement]() will be deleted regardless of the [conditional_behaviors]()
@@ -7,9 +11,5 @@ behavioral_control: boolean
 
 Example:
 ```yaml
-basic_settings:
-  filter_statements:
-    media_type:
-      created:
-        behavioral_control: true
+behavioral_control: true
 ```

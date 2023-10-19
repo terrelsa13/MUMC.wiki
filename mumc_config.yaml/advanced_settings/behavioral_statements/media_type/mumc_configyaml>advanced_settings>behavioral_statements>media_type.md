@@ -1,8 +1,7 @@
 ```yaml
-movie: dictionary
-episode: dictionary
-audio: dictionary
-audiobook: dictionary
+advanced_settings:
+  behavioral_statements:
+    media_type: dictionary
 ```
 * There are four different [media_types]():
   * ```episodes```
@@ -12,8 +11,4 @@ audiobook: dictionary
   * ```audiobooks```
 * Emby also supports the ```audiobooks``` [media_types]() but classifies them as ```audio```.
 * Children:
-  * [favorited]()
-  * [whitetagged]()
-  * [blacktagged]()
-  * [whitelisted]()
-  * [blacklisted]()
+  * [conditional_behavior]()

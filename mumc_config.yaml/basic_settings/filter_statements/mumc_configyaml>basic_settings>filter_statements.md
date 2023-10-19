@@ -1,5 +1,6 @@
 ```yaml
-filter_statements: dictionary
+basic_settings:
+  filter_statements: dictionary
 ```
 * [filter_statements]() are a simple way to tell MUMC how to query the media server for [media_items]().
 * There are three types of [filter_statements]():

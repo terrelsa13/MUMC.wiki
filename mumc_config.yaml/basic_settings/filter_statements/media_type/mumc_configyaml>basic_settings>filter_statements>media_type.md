@@ -1,8 +1,7 @@
 ```yaml
-movie: dictionary
-episode: dictionary
-audio: dictionary
-audiobook: dictionary
+basic_settings:
+  filter_statements:
+    media_type: dictionary
 ```
 * There are four different [media_types]():
   * ```episodes```

@@ -1,5 +1,9 @@
 ```yaml
-count_equality: string
+basic_settings:
+  filter_statements:
+    media_type:
+      created:
+        count_equality: string
 ```
 * Count Equality : Find [media_items]() played within this range based off of the chosen [count]().
   * /> - Filter [media_items]() with a played greater than [count]() number of times
@@ -15,9 +19,5 @@ count_equality: string
 
 Example:
 ```yaml
-basic_settings:
-  filter_statements:
-    media_type:
-      created:
-        count_equality: '>='
+count_equality: '>='
 ```
