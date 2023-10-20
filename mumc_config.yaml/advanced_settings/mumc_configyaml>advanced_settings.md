@@ -1,4 +1,3 @@
--------------
 * __Parent__
   * [mumc_config.yaml]()
 -------------
@@ -18,4 +17,3 @@ advanced_settings: dictionary
   * [console_control]()
   * [UPDATE_CONFIG]()
   * [REMOVE_FILES]()
-  -------------
