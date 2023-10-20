@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [formatting]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   console_controls:
@@ -9,6 +11,7 @@ advanced_settings:
           font: dictionary
 ```
 * Format the console script footer output font.
-* Children:
+-------------
+* __Children__:
   * [color]()
   * [style]()

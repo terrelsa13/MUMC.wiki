@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [extra]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   behavioral_statements:
@@ -15,6 +17,7 @@ advanced_settings:
 * Valid for the following [media_types]()
   * audio
 
+-------------
 Example:
 ```yaml
 track_artist: 0

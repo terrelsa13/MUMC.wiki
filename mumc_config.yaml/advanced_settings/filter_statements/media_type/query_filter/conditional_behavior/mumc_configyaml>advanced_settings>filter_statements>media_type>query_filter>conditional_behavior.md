@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [query_filter]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   filter_statements:
@@ -17,6 +19,7 @@ advanced_settings:
   5. ```blacklist```
 * The ```conditional_behaviors``` have a priority as shown above; where ```favorite``` is the highest priority and ```blacklist``` is the lowest priority.
 
+-------------
 Example:
 ```yaml
 favorited: true

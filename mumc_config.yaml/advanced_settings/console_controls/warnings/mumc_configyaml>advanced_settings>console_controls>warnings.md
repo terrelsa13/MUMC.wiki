@@ -1,10 +1,13 @@
-* Parent:
+* __Parent__:
   * [console_controls]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   console_controls:
     warnings: dictionary
 ```
 * Suppress and/or format the different console warning outputs.
-* Children:
+-------------
+* __Children__:
   * [script]()

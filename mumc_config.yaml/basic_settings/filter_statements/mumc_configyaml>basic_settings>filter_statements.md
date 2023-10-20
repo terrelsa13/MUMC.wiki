@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [basic_settings]()
+-------------
+* __Description__
 ```yaml
 basic_settings:
   filter_statements: dictionary
@@ -9,5 +11,6 @@ basic_settings:
   * [played]()
   * [created]()
 * Each [media_type]() has [played filter_statements]() and [created filter statements]().
-* Children:
+-------------
+* __Children__:
   * [media_type]()

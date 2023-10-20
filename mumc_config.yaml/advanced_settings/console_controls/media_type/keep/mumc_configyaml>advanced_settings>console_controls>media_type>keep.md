@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [headers]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   console_controls:
@@ -7,6 +9,7 @@ advanced_settings:
       keep: dictionary
 ```
 * Suppress and/or format the different console keep [media_type]() outputs.
-* Children:
+-------------
+* __Children__:
   * [show]()
   * [formatting]()

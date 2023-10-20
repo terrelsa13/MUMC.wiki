@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [media_type]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   behavioral_statements:
@@ -13,7 +15,8 @@ advanced_settings:
   4. ```whitelist```
   5. ```blacklist```
 * The ```conditional_behaviors``` have a priority as shown above; where ```favorite``` is the highest priority and ```blacklist``` is the lowest priority.
-* Children:
+-------------
+* __Children__:
   * [action]()
   * [user_conditional]()
   * [played_conditional]()

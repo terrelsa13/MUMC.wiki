@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [conditional_behavior]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   behavioral_statements:
@@ -14,6 +16,7 @@ advanced_settings:
 * The any value does not apply to [blacktagged]() and [whitetagged]() [media_items]().
   * [Blacktags]() and [whitetags]() apply globally to all [users]()
 
+-------------
 Example:
 ```yaml
 user_conditional: all

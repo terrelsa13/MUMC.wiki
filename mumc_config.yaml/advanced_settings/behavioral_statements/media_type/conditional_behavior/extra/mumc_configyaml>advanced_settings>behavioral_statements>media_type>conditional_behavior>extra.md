@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [conditional_behavior]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   behavioral_statements:
@@ -32,7 +34,8 @@ advanced_settings:
     * track_author
     * author
     * library_author
-* Children:
+-------------
+* __Children__:
   * [album_artist]()
   * [album_genre]()
   * [genre]()

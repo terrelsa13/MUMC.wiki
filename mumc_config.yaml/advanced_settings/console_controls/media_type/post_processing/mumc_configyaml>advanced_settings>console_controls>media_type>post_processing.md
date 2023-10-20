@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [headers]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   console_controls:
@@ -7,6 +9,7 @@ advanced_settings:
       post_processing: dictionary
 ```
 * Suppress and/or format the different console post processing [media_type]() outputs.
-* Children:
+-------------
+* __Children__:
   * [show]()
   * [formatting]()

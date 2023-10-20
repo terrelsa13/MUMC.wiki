@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [font]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   console_controls:
@@ -32,6 +34,7 @@ advanced_settings:
   * 'subscript' - Must be supported by your command line utility
   * 'default' - As defined by your command line utility
   * '' - No formatting is used
+-------------
 Example:
 ```yaml
 color: 'underline'

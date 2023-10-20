@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [conditional_behavior]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   behavioral_statements:
@@ -18,6 +20,7 @@ advanced_settings:
   * 7 - Opposite action taken on True; Action taken on False
   * 8 - Opposite action taken on True; Opposite action taken on False
 
+-------------
 Example:
 ```yaml
 action_control: 3

@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [filter_statements]()
+-------------
+* __Description__
 ```yaml
 basic_settings:
   filter_statements:
@@ -12,6 +14,7 @@ basic_settings:
 * Jellyfin has a fourth [media_types]():
   * ```audiobooks```
 * Emby also supports the ```audiobooks``` [media_types]() but classifies them as ```audio```.
-* Children:
+-------------
+* __Children__:
   * [played]()
   * [created]()

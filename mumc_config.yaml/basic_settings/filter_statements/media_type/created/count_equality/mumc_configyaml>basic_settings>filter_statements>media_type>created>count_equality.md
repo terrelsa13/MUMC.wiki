@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [created]()
+-------------
+* __Description__
 ```yaml
 basic_settings:
   filter_statements:
@@ -19,6 +21,7 @@ basic_settings:
   * not <= - Filter [media_items]() with a played [count]() not less than or equal to [count]() number of times
   * not == - Filter [media_items]() with a played [count]() not equal to [count]() number of times
 
+-------------
 Example:
 ```yaml
 count_equality: '>='

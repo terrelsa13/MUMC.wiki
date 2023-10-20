@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [created]()
+-------------
+* __Description__
 ```yaml
 basic_settings:
   filter_statements:
@@ -11,6 +13,7 @@ basic_settings:
   * 0-730500 - Number of days used to determine when the [media_item]() was last played
   * -1 - To disable deleting specified [media_type]()
 
+-------------
 Example:
 ```yaml
 conditional_days: -1

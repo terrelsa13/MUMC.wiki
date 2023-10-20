@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [delete]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   console_controls:
@@ -16,6 +18,7 @@ advanced_settings:
   * False - Do not print this output type to the console
   * True - Print this output type to the console
 
+-------------
 Example:
 ```yaml
 show: false

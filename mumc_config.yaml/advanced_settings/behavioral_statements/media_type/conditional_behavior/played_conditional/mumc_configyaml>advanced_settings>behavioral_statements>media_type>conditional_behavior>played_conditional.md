@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [conditional_behavior]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   behavioral_statements:
@@ -18,6 +20,7 @@ advanced_settings:
   * #any_created - One or more monitored user(s) must satisfy the ```count``` and ```count equality``` of the [created filter_statement]()
   * #ignore - Ignore if monitored user(s) satisfy the ```count``` and ```count equality``` of both the [played filter_statement]() and the [created filter_statement]()
 
+-------------
 Example:
 ```yaml
 played_conditional: any_any

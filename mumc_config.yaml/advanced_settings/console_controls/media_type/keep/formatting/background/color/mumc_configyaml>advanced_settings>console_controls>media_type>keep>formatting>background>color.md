@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [background]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   console_controls:
@@ -29,6 +31,7 @@ advanced_settings:
   * 'bright white' - Must be supported by your command line utility
   * 'default' - As defined by your command line utility
   * '' - No formatting is used
+-------------
 Example:
 ```yaml
 color: 'black'

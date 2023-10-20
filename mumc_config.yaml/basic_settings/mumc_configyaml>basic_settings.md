@@ -1,8 +1,11 @@
-* Parent:
+* __Parent__:
   * [mumc_config.yaml]()
+-------------
+* __Description__
 ```yaml
 basic_settings: dictionary
 ```
 * Configuration options modified by most users.
-* Children:
+-------------
+* __Children__:
   * [filter_statments]()

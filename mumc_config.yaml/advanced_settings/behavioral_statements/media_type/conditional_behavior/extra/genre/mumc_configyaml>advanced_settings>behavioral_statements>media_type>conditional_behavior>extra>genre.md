@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [extra]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   behavioral_statements:
@@ -18,6 +20,7 @@ advanced_settings:
   * audio
   * audiobook
 
+-------------
 Example:
 ```yaml
 genre: 0

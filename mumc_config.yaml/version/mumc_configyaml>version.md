@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [mumc_config.yaml]()
+-------------
+* __Description__
 ```yaml
 version: string
 ```
@@ -15,6 +17,7 @@ Version number of MUMC the configuration file was last modified with.
   * The configuration file is updated with default values for the new configuration options
   * The MUMC continues to execute normally
 
+-------------
 Example:
 ```yaml
 version: 5.0.0

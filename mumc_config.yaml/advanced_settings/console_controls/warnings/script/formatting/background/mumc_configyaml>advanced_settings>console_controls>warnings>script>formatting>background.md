@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [formatting]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   console_controls:
@@ -9,5 +11,6 @@ advanced_settings:
           background: dictionary
 ```
 * Format the console script warning output background.
-* Children:
+-------------
+* __Children__:
   * [color]()

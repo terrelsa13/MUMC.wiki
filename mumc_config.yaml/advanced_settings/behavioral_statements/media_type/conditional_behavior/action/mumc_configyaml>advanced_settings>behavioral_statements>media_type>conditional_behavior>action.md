@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [conditional_behavior]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   behavioral_statements:
@@ -11,6 +13,7 @@ advanced_settings:
   * delete - Delete [media_item]()
   * keep - Do NOT delete [media_item]()
 
+-------------
 Example:
 ```yaml
 action: true

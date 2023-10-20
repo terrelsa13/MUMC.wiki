@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [script]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   console_controls:
@@ -8,6 +10,7 @@ advanced_settings:
         formatting: dictionary
 ```
 * Format the different console summary header outputs.
-* Children:
+-------------
+* __Children__:
   * [font]()
   * [background]()

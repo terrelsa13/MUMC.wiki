@@ -1,5 +1,7 @@
-* Parent:
+* __Parent__:
   * [advanced_settings]()
+-------------
+* __Description__
 ```yaml
 advanced_settings:
   filter_statements: dictionary
@@ -8,5 +10,6 @@ advanced_settings:
 * There is one type of [advanced filter_statement]():
   * [query]()
 * Each [conditional_behavior]() has a [query_filter]() statement.
-* Children:
+-------------
+* __Children__:
   * [media_type]()
