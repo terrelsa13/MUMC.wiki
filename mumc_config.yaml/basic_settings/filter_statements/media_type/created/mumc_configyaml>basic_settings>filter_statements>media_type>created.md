@@ -9,6 +9,7 @@ basic_settings:
       created: dictionary
 ```
 A created type [filter_statement]() is a simple way to tell MUMC how to query the media server for [media_items]() based on their created date.
+
 -------------
 * __Children__:
   * [condition_days]()

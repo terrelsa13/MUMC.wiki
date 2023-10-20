@@ -8,6 +8,7 @@ advanced_settings:
     headers: dictionary
 ```
 * Suppress and/or format the different console header outputs.
+
 -------------
 * __Children__:
   * [script]()

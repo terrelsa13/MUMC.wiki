@@ -11,6 +11,7 @@ basic_settings:
   * [played]()
   * [created]()
 * Each [media_type]() has [played filter_statements]() and [created filter statements]().
+
 -------------
 * __Children__:
   * [media_type]()

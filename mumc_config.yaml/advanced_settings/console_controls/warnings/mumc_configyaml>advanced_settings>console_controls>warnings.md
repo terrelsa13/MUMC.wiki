@@ -8,6 +8,7 @@ advanced_settings:
     warnings: dictionary
 ```
 * Suppress and/or format the different console warning outputs.
+
 -------------
 * __Children__:
   * [script]()

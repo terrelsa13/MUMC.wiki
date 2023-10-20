@@ -9,6 +9,7 @@ advanced_settings:
       delete: dictionary
 ```
 * Suppress and/or format the different console delete [media_type]() outputs.
+
 -------------
 * __Children__:
   * [show]()

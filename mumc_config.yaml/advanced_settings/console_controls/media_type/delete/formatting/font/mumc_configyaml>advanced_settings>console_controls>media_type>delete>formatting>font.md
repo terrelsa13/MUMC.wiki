@@ -11,6 +11,7 @@ advanced_settings:
           font: dictionary
 ```
 * Format the console delete [media_type]() output font.
+
 -------------
 * __Children__:
   * [color]()

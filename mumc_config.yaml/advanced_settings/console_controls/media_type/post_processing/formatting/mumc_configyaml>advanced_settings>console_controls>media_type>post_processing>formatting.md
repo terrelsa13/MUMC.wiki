@@ -10,6 +10,7 @@ advanced_settings:
         formatting: dictionary
 ```
 * Format the different console post processing [media_type]() outputs.
+
 -------------
 * __Children__:
   * [font]()

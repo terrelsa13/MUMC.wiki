@@ -9,6 +9,7 @@ advanced_settings:
       script: dictionary
 ```
 * Suppress and/or format the different console script footer outputs.
+
 -------------
 * __Children__:
   * [show]()

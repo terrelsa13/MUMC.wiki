@@ -9,6 +9,7 @@ advanced_settings:
       summary: dictionary
 ```
 * Suppress and/or format the different console summary [media_type]() outputs.
+
 -------------
 * __Children__:
   * [show]()

@@ -34,6 +34,7 @@ advanced_settings:
     * track_author
     * author
     * library_author
+
 -------------
 * __Children__:
   * [album_artist]()

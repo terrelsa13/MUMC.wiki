@@ -2,6 +2,7 @@
 admin_settings: dictionary
 ```
 Configuration options modified by advanced users.
+
 -------------
 * __Children__:
   * [server](https://github.com/terrelsa13/MUMC/wiki/admin_settings---server)

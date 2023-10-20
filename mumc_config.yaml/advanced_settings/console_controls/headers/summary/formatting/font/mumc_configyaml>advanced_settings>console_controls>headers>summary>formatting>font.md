@@ -11,6 +11,7 @@ advanced_settings:
           font: dictionary
 ```
 * Format the console summary header output font.
+
 -------------
 * __Children__:
   * [color]()

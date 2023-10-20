@@ -11,6 +11,7 @@ advanced_settings:
           background: dictionary
 ```
 * Format the console user header output background.
+
 -------------
 * __Children__:
   * [color]()

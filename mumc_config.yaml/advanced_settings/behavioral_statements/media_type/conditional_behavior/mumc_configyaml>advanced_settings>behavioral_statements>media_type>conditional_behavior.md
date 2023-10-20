@@ -15,6 +15,7 @@ advanced_settings:
   4. ```whitelist```
   5. ```blacklist```
 * The ```conditional_behaviors``` have a priority as shown above; where ```favorite``` is the highest priority and ```blacklist``` is the lowest priority.
+
 -------------
 * __Children__:
   * [action]()

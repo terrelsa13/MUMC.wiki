@@ -10,6 +10,7 @@ advanced_settings:
 * There is one type of [advanced filter_statement]():
   * [query]()
 * Each [conditional_behavior]() has a [query_filter]() statement.
+
 -------------
 * __Children__:
   * [media_type]()

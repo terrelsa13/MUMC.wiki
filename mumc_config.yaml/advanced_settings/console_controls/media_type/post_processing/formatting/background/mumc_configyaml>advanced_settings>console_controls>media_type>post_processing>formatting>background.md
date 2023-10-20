@@ -11,6 +11,7 @@ advanced_settings:
           background: dictionary
 ```
 * Format the console post processing [media_type]() output background.
+
 -------------
 * __Children__:
   * [color]()

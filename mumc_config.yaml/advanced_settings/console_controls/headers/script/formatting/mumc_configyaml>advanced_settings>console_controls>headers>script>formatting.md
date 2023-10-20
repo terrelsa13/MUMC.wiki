@@ -10,6 +10,7 @@ advanced_settings:
         formatting: dictionary
 ```
 * Format the different console script header outputs.
+
 -------------
 * __Children__:
   * [font]()
