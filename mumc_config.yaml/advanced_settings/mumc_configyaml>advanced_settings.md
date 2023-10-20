@@ -5,6 +5,7 @@
 advanced_settings: dictionary
 ```
 * Configuration options modified by advanced users.
+
 * __Children__
   * [filter_statments]()
   * [behavioral_statments]()
