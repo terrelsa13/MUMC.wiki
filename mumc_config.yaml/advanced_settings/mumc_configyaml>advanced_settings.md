@@ -1,11 +1,11 @@
-* Parent
+* __Parent__
   * [mumc_config.yaml]()
-* Description
+* __Description__
 ```yaml
 advanced_settings: dictionary
 ```
 * Configuration options modified by advanced users.
-* Children
+* __Children__
   * [filter_statments]()
   * [behavioral_statments]()
   * [whitetags]()
