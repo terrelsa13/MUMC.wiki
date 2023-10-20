@@ -1,8 +1,9 @@
-### Parent:
+## Parent:
   * [mumc_config.yaml]()
 ```yaml
 advanced_settings: dictionary
 ```
+## Description
 * Configuration options modified by advanced users.
 ## Children:
   * [filter_statments]()
