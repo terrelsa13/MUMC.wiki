@@ -1,5 +1,5 @@
 * Parent:
-  * [background]()
+  * [font]()
 ```yaml
 advanced_settings:
   console_controls:
