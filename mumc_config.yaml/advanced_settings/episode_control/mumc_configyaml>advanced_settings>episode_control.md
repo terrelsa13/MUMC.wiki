@@ -4,5 +4,12 @@
 * __Description__
 ```yaml
 advanced_settings:
-  episode_controls: dictionary
+  episode_control: dictionary
 ```
+* Decide the minimum number of episodes to keep for all tv series'
+
+-------------
+* __Children__:
+  * [minimum_episodes]()
+  * [minimum_played_episodes]()
+  * [minimum_episodes_behavior]()
