@@ -1,0 +1,19 @@
+* __Parent__
+  * [users]()
+-------------
+* __Description__
+```yaml
+admin_settings:
+  users:
+    whitelist:
+      lib_enabled: boolean
+```
+* A way to disable the specified library for a specific [monitored_user]()
+  * false - The specified library will not participate in [filter_statements]() or [behavioral_statements]() with respect to this user
+  * true - The specified library will participate in [filter_statements]() and [behavioral_statements]() with respect to this user
+
+-------------
+Example:
+```yaml
+lib_enabled: true
+```
