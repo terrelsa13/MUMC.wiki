@@ -4,7 +4,7 @@
 * __Description__
 ```yaml
 advanced_settings:
-  episode_control: dictionary
+  episode_control:
     minimum_episodes_behavior: string
 ```
 * Decide how [minimum_episodes]() and [minimum_played_episodes]() will behave.
@@ -24,7 +24,7 @@ advanced_settings:
 -------------
 Example:
 ```yaml
-minimum_episodes_behavior: 'username1'
+minimum_episodes_behavior: 'username'
 ```
 Example:
 ```yaml
