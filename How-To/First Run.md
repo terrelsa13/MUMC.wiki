@@ -3,7 +3,7 @@
 2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
 3. To run the script type the following command in the terminal window:
 ```
-python3 C:\Users\MUMC/mumc.py
+python3 /opt/MUMC/mumc.py
 ```
 4. First time the script is run, it will walk through creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
 ## Windows
