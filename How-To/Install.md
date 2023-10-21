@@ -5,6 +5,7 @@
     ```
     python3.8 -V
     ```
+       1. You may need to try the above command with ```python3.9 -V```, ```python3.10 -V```, etc... depending on the version of Python already installed
     3. The output should look something like this: ```Pyton3.8.0```
     4. If your Python3 version is >= ```Python 3.8.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
   * ### Install Alternate Python Version:
