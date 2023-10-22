@@ -1,0 +1,11 @@
+# Command-line options
+
+Usage:
+* /path/to/python3.x /path/to/mumc.py [-option] [arg]
+
+Options:
+* ```-a```, ```-attrs```, ```-attributes```     Show console attribute test output; will override all other options
+* ```-c [path]```, ```-config [path]```   Specify alternate *.py configuration file
+* ```-d```, ```-container```              Script is running in a docker container
+* ```-h```, ```-help```                   Show this help menu; will override all other options
+* ```-u```, ```-config-updater```         Show this help menu; will override all other options
