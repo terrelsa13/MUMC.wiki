@@ -165,8 +165,6 @@ advance_settings:
 - Opposite action taken on True; Opposite action taken on False
   - media_item is removed from the delete list
 
-## [media_item]() does not meet the [conditional_behaviors]() for all [monitored_users]() and ([user_conditional]() ```and``` [played_conditional]()) is not true for at least one [monitored_user]()
-- This would evaluate as ```False```
 ## This would evaluate as ```False```:
 - [media_item]() does not meet the [conditional_behaviors]() for all [monitored_users]() and/or
 - The ```count``` and ```count equality``` of the played [filter_statement]() is not true for at least one [monitored_users]() and/or
