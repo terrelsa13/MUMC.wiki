@@ -1,7 +1,5 @@
-# Command-line options
-
 Usage:
-* /path/to/python3.x /path/to/mumc.py [-option] [arg]
+* ```/path/to/python3.x /path/to/mumc.py [-option] [arg]```
 
 Options:
 * ```-a```, ```-attrs```, ```-attributes```     Show console attribute test output; will override all other options
