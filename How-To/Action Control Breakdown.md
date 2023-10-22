@@ -13,15 +13,18 @@ advance_settings:
 ```
 
 # Reminder:
-[conditional_behaviors]() can be any of the followinn:
+[conditional_behaviors]() can be any of the following:
   1. favorite
   2. whitetag
   3. blacktag
   4. whitelist
   5. blacklist
 
-## [media_item]() meets the [conditional_behaviors]() for all [monitored_users]() and ([user_conditional]() ```and``` [played_conditional]()) is true for all [monitored_users]()
-- This would evaluate as ```True```
+## This would evaluate as ```True```:
+- [media_item]() meets the [conditional_behaviors]() for all [monitored_users]() and
+- The ```count``` and ```count equality``` of the played [filter_statement]() is true for all [monitored_users]() and
+- The ```count``` and ```count equality``` of the created [filter_statement]() is true for all [monitored_users]()
+
 ```yaml
 advance_settings:
   behavioral_statements:
@@ -29,7 +32,7 @@ advance_settings:
       conditional_behavior:
        action: delete
        user_conditional: all
-       played_conditional: all
+       played_conditional: all_all
        action_control: 
 ```
 ### action_control: 0
@@ -66,8 +69,10 @@ advance_settings:
 - Opposite action taken on True; Opposite action taken on False
   - media_item is removed from the delete list
 
-## [media_item]() does not meet the [conditional_behaviors]() for all [monitored_users]() and/or ([user_conditional]() ```and``` [played_conditional]()) is not true for all [monitored_users]().
-- This would evaluate as ```False```
+## This would evaluate as ```False```:
+- [media_item]() does not meet the [conditional_behaviors]() for all [monitored_users]() and/or
+- The ```count``` and ```count equality``` of the played [filter_statement]() is not true for all [monitored_users]() and/or
+- The ```count``` and ```count equality``` of the created [filter_statement]() is not true for all [monitored_users]()
 ```yaml
 advance_settings:
   behavioral_statements:
@@ -75,7 +80,7 @@ advance_settings:
       conditional_behavior:
        action: delete
        user_conditional: all
-       played_conditional: all
+       played_conditional: all_all
        action_control: 
 ```
 ### action_control: 0
@@ -112,8 +117,10 @@ advance_settings:
 - Opposite action taken on True; Opposite action taken on False
   - media_item is removed from the delete list
 
-## [media_item]() meets the [conditional_behaviors]() for all [monitored_users]() and ([user_conditional]() ```and``` [played_conditional]()) is true for at least one [monitored_user]()
-- This would evaluate as ```True```
+## This would evaluate as ```True```:
+- [media_item]() meets the [conditional_behaviors]() for all [monitored_users]() and
+- The ```count``` and ```count equality``` of the played [filter_statement]() is true for at least one [monitored_users]() and
+- The ```count``` and ```count equality``` of the created [filter_statement]() is true for at least one [monitored_users]()
 ```yaml
 advance_settings:
   behavioral_statements:
@@ -121,7 +128,7 @@ advance_settings:
       conditional_behavior:
        action: delete
        user_conditional: all
-       played_conditional: any
+       played_conditional: any_any
        action_control: 
 ```
 ### action_control: 0
@@ -160,6 +167,10 @@ advance_settings:
 
 ## [media_item]() does not meet the [conditional_behaviors]() for all [monitored_users]() and ([user_conditional]() ```and``` [played_conditional]()) is not true for at least one [monitored_user]()
 - This would evaluate as ```False```
+## This would evaluate as ```False```:
+- [media_item]() does not meet the [conditional_behaviors]() for all [monitored_users]() and/or
+- The ```count``` and ```count equality``` of the played [filter_statement]() is not true for at least one [monitored_users]() and/or
+- The ```count``` and ```count equality``` of the created [filter_statement]() is not true for at least one [monitored_users]()
 ```yaml
 advance_settings:
   behavioral_statements:
@@ -167,7 +178,7 @@ advance_settings:
       conditional_behavior:
        action: delete
        user_conditional: all
-       played_conditional: any
+       played_conditional: any_any
        action_control: 
 ```
 ### action_control: 0
