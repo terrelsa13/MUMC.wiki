@@ -1,4 +1,5 @@
-# Action Control: Specify the [action]() MUMC will take when ([user_conditional]() ```and``` [played_conditional]()) are True/False
+# Action Control:
+Specify the [action]() MUMC will take when ([user_conditional]() ```and``` [played_conditional]()) are True/False
 
 ```yaml
 advance_settings:
@@ -11,14 +12,15 @@ advance_settings:
        action_control:
 ```
 
-# Reminder: [conditional_behaviors]() can be any of these:
+# Reminder:
+[conditional_behaviors]() can be any of these:
   1. ```favorite```
   2. ```whitetag```
   3. ```blacktag```
   4. ```whitelist```
   5. ```blacklist```
 
-## media_item meets the [conditional_behaviors]() for all [monitored_users]() and ([user_conditional]() ```and``` [played_conditional]()) is true for all [monitored_users]().
+## [media_item]() meets the [conditional_behaviors]() for all [monitored_users]() and ([user_conditional]() ```and``` [played_conditional]()) is true for all [monitored_users]().
 - This would evaluate as ```True```
 ```yaml
 advance_settings:
