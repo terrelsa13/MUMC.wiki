@@ -13,12 +13,12 @@ advanced_settings:
 -------------
 Example:
 ```yaml
-whitetags: [delete-tag,delete tag,deletetag]
+whitetags: [keep-tag,keep tag,keeptag]
 ```
 Example:
 ```yaml
 whitetags:
-- delete-tag
-- delete tag
-- deletetag
+- keep-tag
+- keep tag
+- keeptag
 ```
