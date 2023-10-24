@@ -29,23 +29,23 @@ advance_settings:
 
 [played_conditional]() can be one of the following:
   1. all_all
-    1. Every [monitored_user]() meets the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
+     - Every [monitored_user]() meets the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
   2. any_any
-    1. One or more [monitored_users]() meet the ```count``` and ```count equality``` of either the played [filter_statement]() or created [filter_statement]()
+     - One or more [monitored_users]() meet the ```count``` and ```count equality``` of either the played [filter_statement]() or created [filter_statement]()
   3. all_any
-    1. Every [monitored user]() meets the ```count``` and ```count equality``` of either the played [filter_statement]() or created [filter_statement]()
+     - Every [monitored user]() meets the ```count``` and ```count equality``` of either the played [filter_statement]() or created [filter_statement]()
   4. any_all
-    1. One or more [monitored_users]() meet the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
+     - One or more [monitored_users]() meet the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
   5. all_played
-    1. Every [monitored_user]() meets the ```count``` and ```count equality``` of the played [filter_statement]()
+     - Every [monitored_user]() meets the ```count``` and ```count equality``` of the played [filter_statement]()
   6. any_played
-    1. One or more [monitored_users]() meet the ```count``` and ```count equality``` of the played [filter_statement]()
+     - One or more [monitored_users]() meet the ```count``` and ```count equality``` of the played [filter_statement]()
   7. all_played
-    1. Every [monitored_user]() meets the ```count``` and ```count equality``` of the created [filter_statement]()
+     - Every [monitored_user]() meets the ```count``` and ```count equality``` of the created [filter_statement]()
   8. any_created
-    1. One or more [monitored_users]() meet the ```count``` and ```count equality``` of the created [filter_statement]()
+     - One or more [monitored_users]() meet the ```count``` and ```count equality``` of the created [filter_statement]()
   9. ignore
-    1. Ignore if [monitored_users]() meet the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
+     - Ignore if [monitored_users]() meet the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
 
 ## Evaluation:
 
