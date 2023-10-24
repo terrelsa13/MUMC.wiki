@@ -19,13 +19,19 @@ advance_settings:
   4. whitelist
   5. blacklist
 
+-------------
+
 [action]() is either:
   1. delete
   2. keep
 
+-------------
+
 [user_conditional]() is either:
   1. all - Every [monitored_user]() meets the [conditional_behavior]() for the [media_item]()
   2. any - One or more [monitored_users]() meet the [conditional_behavior]() for the [media_item]()
+
+-------------
 
 [played_conditional]() can be one of the following:
   1. all_all
