@@ -47,7 +47,7 @@ advance_settings:
      - Every [monitored_user]() meets the ```count``` and ```count equality``` of the played [filter_statement]()
   6. any_played
      - One or more [monitored_users]() meet the ```count``` and ```count equality``` of the played [filter_statement]()
-  7. all_played
+  7. all_created
      - Every [monitored_user]() meets the ```count``` and ```count equality``` of the created [filter_statement]()
   8. any_created
      - One or more [monitored_users]() meet the ```count``` and ```count equality``` of the created [filter_statement]()
