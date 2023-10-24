@@ -6,4 +6,4 @@ Options:
 * ```-c [path]```, ```-config [path]```   Specify alternate *.py configuration file
 * ```-d```, ```-container```              Script is running in a docker container
 * ```-h```, ```-help```                   Show this help menu; will override all other options
-* ```-u```, ```-config-updater```         Show this help menu; will override all other options
+* ```-u```, ```-config-updater```         Modify configuration by adding users to the mumc_config.yaml
