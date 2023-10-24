@@ -1,3 +1,4 @@
+## Description
 Specify the [action]() MUMC will take when a ```behavioral_statement``` is evaluated.
 
 ```yaml
@@ -11,7 +12,7 @@ advance_settings:
        action_control:
 ```
 
-## Definitions:
+## Definition
 ```conditional_behaviors``` can be one of the following:
   1. favorite
   2. whitetag
@@ -53,13 +54,13 @@ advance_settings:
   9. ignore
      - Ignore if [monitored_users]() meet the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
 
-## Evaluation:
+## Evaluation
 
 ```
 BehavioralControl = (user_conditional and played_conditional)
 ```
 
-## Usage:
+## Usage
 
 - When action is **delete**, BehavioralControl is **true**, and action_control: 0
   - No action taken on True; No action taken on False (disabled)
