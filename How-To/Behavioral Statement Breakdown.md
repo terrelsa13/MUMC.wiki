@@ -12,7 +12,7 @@ advance_settings:
 ```
 
 ## Definitions:
-[conditional_behaviors]() can be one of the following:
+```conditional_behaviors``` can be one of the following:
   1. favorite
   2. whitetag
   3. blacktag
