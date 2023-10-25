@@ -4,11 +4,15 @@
 
 * It is recommended to keep ```REMOVE_FILES: false``` until you are certain MUMC is configured exactly as you want it to be.
 
+-------------
+
 #### !!!DANGEROUS filter_statement Examples Below; BEWARE!!!
 
 * What you **_NEVER_** want to do is to set the ```condition_days:``` for a _created_ [filter_statememt]() to a low value.
 
 * Doing this **WILL delete MOST if not ALL** of your library.
+
+-------------
 
 ##### Never do this unless you are 1000% confident it is doing exactly what you expect:
 
