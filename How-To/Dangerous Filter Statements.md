@@ -43,6 +43,11 @@ For _created_ [filter_statememts](), **ALWAYS** use a high value for ```conditio
   - ```count_equality: '<'```
   - ```count: 0```
 
+* Find movies with a played count **<=** **0**:
+  - ...
+  - ```count_equality: '<='```
+  - ```count: 0```
+
 * Find movies with a played count **not >** **0**:
   - ...
   - ```count_equality: 'not >'```
