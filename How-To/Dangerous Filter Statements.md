@@ -17,19 +17,19 @@
 ##### Never do this unless you are 1000% confident it is doing exactly what you expect:
 
 * Find movies created at least **0** days ago...
-  - condition_days: 0
+  - ```condition_days: 0```
   - ...
 
 * Find episodes created at least **1** day ago...
-  - condition_days: 1
+  - ```condition_days: 1```
   - ...
 
 * Find audio created at least **2** days ago...
-  - condition_days: 2
+  - ```condition_days: 2```
   - ...
 
 * Find movies created at least **3** days ago...
-  - condition_days: 3
+  - ```condition_days: 3```
   - ...
 
 For _created_ [filter_statememts](), **ALWAYS** use a high value for ```condition_days:```
@@ -40,10 +40,10 @@ For _created_ [filter_statememts](), **ALWAYS** use a high value for ```conditio
 
 * Find episodes with a played count **<** **0**:
   - ...
-  - count_equality: '<'
-  - count: 0
+  - ```count_equality: '<'```
+  - ```count: 0```
 
 * Find movies with a played count **not >** **0**:
   - ...
-  - count_equality: 'not >'
-  - count: 0
+  - ```count_equality: 'not >'```
+  - ```count: 0```
