@@ -12,7 +12,8 @@ advance_settings:
        action_control:
 ```
 
-## Definition
+
+## Definitions
 ```conditional_behaviors``` can be one of the following:
   1. favorite
   2. whitetag
@@ -45,23 +46,27 @@ advance_settings:
      - One or more [monitored_users]() meet the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
   5. all_played
      - Every [monitored_user]() meets the ```count``` and ```count equality``` of the played [filter_statement]()
+     - Ignore the ```count``` and ```count equality``` of the created [filter_statement]()
   6. any_played
      - One or more [monitored_users]() meet the ```count``` and ```count equality``` of the played [filter_statement]()
+     - Ignore the ```count``` and ```count equality``` of the created [filter_statement]()
   7. all_created
      - Every [monitored_user]() meets the ```count``` and ```count equality``` of the created [filter_statement]()
+     - Ignore the ```count``` and ```count equality``` of the played [filter_statement]()
   8. any_created
      - One or more [monitored_users]() meet the ```count``` and ```count equality``` of the created [filter_statement]()
+     - Ignore the ```count``` and ```count equality``` of the played [filter_statement]()
   9. ignore
-     - Ignore if [monitored_users]() meet the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
+     - Ignore the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
+
 
 ## Evaluation
-
 ```
 BehavioralControl = (user_conditional and played_conditional)
 ```
 
-## Usage
 
+## Usage
 - When action is **delete**, BehavioralControl is **true**, and action_control: 0
   - No action taken on True; No action taken on False (disabled)
     - No action taken on media_item
