@@ -60,7 +60,7 @@ basic_settings:
 
 ```count``` can range from:
   1. -1 - Disabled
-  2. 0 thru 730500 - Number of days
+  2. 0 thru 730500 - Number of times played
 
 -------------
 
