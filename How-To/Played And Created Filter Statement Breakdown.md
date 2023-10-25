@@ -1,6 +1,6 @@
 ## Description
-Specify the filter MUMC will use when querying the Emby/Jellyfin server for media_items played a specified time ago.
-Specify the filter MUMC will use when querying the Emby/Jellyfin server for media_items created a specified time ago.
+- Specify the filter MUMC will use when querying the Emby/Jellyfin server for media_items played a specified time ago.
+- Specify the filter MUMC will use when querying the Emby/Jellyfin server for media_items created a specified time ago.
 
 ```yaml
 basic_settings:

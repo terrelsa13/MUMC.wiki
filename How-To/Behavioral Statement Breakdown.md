@@ -1,5 +1,5 @@
 ## Description
-Specify the [action]() MUMC will take when a ```behavioral_statement``` is evaluated.
+- Specify the [action]() MUMC will take when a ```behavioral_statement``` is evaluated.
 
 ```yaml
 advance_settings:
