@@ -39,34 +39,34 @@ basic_settings:
 
 ## Definitions
 ```condition_days``` can range from:
-  1. -1 - Disabled
-  2. 0 thru 730500 - Number of days
+- -1 - Disabled
+- 0 thru 730500 - Number of days
 
 -------------
 
 ```count_equality``` can be one of the following:
-  1. '>'
-  2. '<'
-  3. '>='
-  4. '<='
-  5. '=='
-  6. 'not <'
-  7. 'not >'
-  8. 'not <='
-  9. 'not >='
-  10. 'not =='
+- '>'
+- '<'
+- '>='
+- '<='
+- '=='
+- 'not <'
+- 'not >'
+- 'not <='
+- 'not >='
+- 'not =='
 
 -------------
 
 ```count``` can range from:
-  1. -1 - Disabled
-  2. 0 thru 730500 - Number of times played
+- -1 - Disabled
+- 0 thru 730500 - Number of times played
 
 -------------
 
 ```behavioral_control``` is either:
-  1. true
-  2. false
+- true
+- false
 
 
 ## Evaluation
