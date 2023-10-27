@@ -1,83 +1,83 @@
 ## Linux
-  * ### Check Python Version:
-    1. Python3.8 is the minimum required version
-    2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
-    3. Find the installed python3 version by typing the following command in the terminal window:
-    ```
-    python3.8 -V
-    ```
-       1. You may need to try the above command with ```python3.9 -V```, ```python3.10 -V```, etc... depending on the version of Python already installed
-    4. The output should look something like this: ```Pyton3.8.0```
-    5. If your Python3 version is >= ```Python 3.8.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
-  * ### Install Alternate Python Version:
-    1. There are numerous pages online, [like this one](https://askaholic.io/installing-python-from-source/), showing how to install python3.8 or later as an ```altinstall```
-       1. Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install other Python versions as alternate-intalls
-  * ### Check Python3-pip Version:
-    1. In a terminal window type the following command:
-    ```
-    pip3 -V
-    ```
-    2. The output should look something like this: ```pip #.#.# etc... (Python3.8)```; make sure the python version at the end is >= ```Python3.8```
-    3. If pip3 is installed jump to the [Install Git](https://github.com/terrelsa13/MUMC/wiki/Install#install-git) section
-  * ### Install Python3-pip
-    1. There are numerous pages online, [like this one](https://linuxconfig.org/install-pip-on-linux) and [this one](https://pip.pypa.io/en/stable/installation/), showing how to install pip
-  * ### Install Git
-    1. In a terminal window type the following command:
-    ```
-    sudo apt update && sudo apt install git -y
-    ```
-  * ### Clone MUMC Repo
-    1. In a terminal window type the following command:
-    ```
-    cd /opt && sudo git clone https://github.com/terrelsa13/MUMC.git
-    ```
-    2. The MUMC directory should now exist as ```/opt/MUMC``` and its contents will currently belong to the ```root``` user
-    3. Change the MUMC directory's ```user:group``` to the current user's by typing the following command in the terminal:
-    ```
-    sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
-    ```
-  * ### Installing MUMC Dependencies
-    1. MUMC requires the following Python3 packages:
-       1. ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log``` [issue#86](https://github.com/terrelsa13/MUMC/issues/86)
-       2. ```python_dateutil``` - Needed for played and created date comparisons
-       3. ```PyYAML``` - Needed for parsing the ```mumc_config.yaml``` file
-       4. ```six``` - Used by ```python_dateutil```
-    2. These can be installed by using the ```requirements.txt``` in the ```/opt/MUMC``` directory
-    3. In a terminal window type the following command: 
-    ```
-    cd /opt/MUMC && pip3 install -r requirements.txt
-    ```
+* ### Check Python Version:
+  1. Python3.8 is the minimum required version
+  2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
+  3. Find the installed python3 version by typing the following command in the terminal window:
+  ```
+  python3.8 -V
+  ```
+      1. You may need to try the above command with ```python3.9 -V```, ```python3.10 -V```, etc... depending on the version of Python already installed
+  4. The output should look something like this: ```Pyton3.8.0```
+  5. If your Python3 version is >= ```Python 3.8.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
+* ### Install Alternate Python Version:
+  1. There are numerous pages online, [like this one](https://askaholic.io/installing-python-from-source/), showing how to install python3.8 or later as an ```altinstall```
+      1. Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install other Python versions as alternate-intalls
+* ### Check Python3-pip Version:
+  1. In a terminal window type the following command:
+  ```
+  pip3 -V
+  ```
+  2. The output should look something like this: ```pip #.#.# etc... (Python3.8)```; make sure the python version at the end is >= ```Python3.8```
+  3. If pip3 is installed jump to the [Install Git](https://github.com/terrelsa13/MUMC/wiki/Install#install-git) section
+* ### Install Python3-pip
+  1. There are numerous pages online, [like this one](https://linuxconfig.org/install-pip-on-linux) and [this one](https://pip.pypa.io/en/stable/installation/), showing how to install pip
+* ### Install Git
+  1. In a terminal window type the following command:
+  ```
+  sudo apt update && sudo apt install git -y
+  ```
+* ### Clone MUMC Repo
+  1. In a terminal window type the following command:
+  ```
+  cd /opt && sudo git clone https://github.com/terrelsa13/MUMC.git
+  ```
+  2. The MUMC directory should now exist as ```/opt/MUMC``` and its contents will currently belong to the ```root``` user
+  3. Change the MUMC directory's ```user:group``` to the current user's by typing the following command in the terminal:
+  ```
+  sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
+  ```
+* ### Installing MUMC Dependencies
+  1. MUMC requires the following Python3 packages:
+      1. ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log``` [issue#86](https://github.com/terrelsa13/MUMC/issues/86)
+      2. ```python_dateutil``` - Needed for played and created date comparisons
+      3. ```PyYAML``` - Needed for parsing the ```mumc_config.yaml``` file
+      4. ```six``` - Used by ```python_dateutil```
+  2. These can be installed by using the ```requirements.txt``` in the ```/opt/MUMC``` directory
+  3. In a terminal window type the following command: 
+  ```
+  cd /opt/MUMC && pip3 install -r requirements.txt
+  ```
 ## Windows
-  * ### Install Latest Python Version:
-    1. Python3.8 is the minimum required version
-    2. Download the lastest version from the (Python website)[https://realpython.com/installing-python/].
-    3. Run the installer.
-       1.**Unselect** 'Add python.exe to PATH'.
-    4. Take note of where this version of Python will be installed.
-       1. On Windows10 the install path is: ```C:\Users\[your_user_name]\AppData\Local\Programs\Python\Python3.x```
-    5. Select 'Install Now'
-    6. Step through any remaining steps until the install is complete.
-  * ### Install git
-    1. Follow the (Git Guides instructions)[https://github.com/git-guides/install-git#install-git-on-windows] for installing ```git``` on Windows.
-  * ### Clone MUMC Repo
-    1. Navigate to ```cd C:\Users```
-    2. Hold shift and right click the folder with your username.
-    3. In the menu select 'Open PowerShell window here'
-    4. In the PowerShell window type the following command:
-    ```
-    git clone https://github.com/terrelsa13/MUMC.git
-    ```
-    5. Once the clone is completed, navigate to ```C:\Users\Zoomies\MUMC``` (_Zoomies_ is the username. Your username will likely be different.)
-  * ### Installing MUMC Dependencies
-    1. MUMC requires the following Python3 packages:
-       1. ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log``` [issue#86](https://github.com/terrelsa13/MUMC/issues/86)
-       2. ```python_dateutil``` - Needed for played and created date comparisons
-       3. ```PyYAML``` - Needed for parsing the ```mumc_config.yaml``` file
-       4. ```six``` - Used by ```python_dateutil```
-    2. These can be installed by using the ```requirements.txt``` in the ```C:\Users\Zoomies\MUMC``` directory
-    3. In a terminal window type the following command: 
-    ```
-    cd C:\Users\Zoomies\MUMC; pip3 install -r requirements.txt
-    ```
+* ### Install Latest Python Version:
+  1. Python3.8 is the minimum required version
+  2. Download the lastest version from the (Python website)[https://realpython.com/installing-python/].
+  3. Run the installer.
+      1.**Unselect** 'Add python.exe to PATH'.
+  4. Take note of where this version of Python will be installed.
+      1. On Windows10 the install path is: ```C:\Users\[your_user_name]\AppData\Local\Programs\Python\Python3.x```
+  5. Select 'Install Now'
+  6. Step through any remaining steps until the install is complete.
+* ### Install git
+  1. Follow the (Git Guides instructions)[https://github.com/git-guides/install-git#install-git-on-windows] for installing ```git``` on Windows.
+* ### Clone MUMC Repo
+  1. Navigate to ```cd C:\Users```
+  2. Hold shift and right click the folder with your username.
+  3. In the menu select 'Open PowerShell window here'
+  4. In the PowerShell window type the following command:
+  ```
+  git clone https://github.com/terrelsa13/MUMC.git
+  ```
+  5. Once the clone is completed, navigate to ```C:\Users\Zoomies\MUMC``` (_Zoomies_ is the username. Your username will likely be different.)
+* ### Installing MUMC Dependencies
+  1. MUMC requires the following Python3 packages:
+      1. ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log``` [issue#86](https://github.com/terrelsa13/MUMC/issues/86)
+      2. ```python_dateutil``` - Needed for played and created date comparisons
+      3. ```PyYAML``` - Needed for parsing the ```mumc_config.yaml``` file
+      4. ```six``` - Used by ```python_dateutil```
+  2. These can be installed by using the ```requirements.txt``` in the ```C:\Users\Zoomies\MUMC``` directory
+  3. In a terminal window type the following command: 
+  ```
+  cd C:\Users\Zoomies\MUMC; pip3 install -r requirements.txt
+  ```
 ## Docker
-  * ### tbd
+* ### tbd
