@@ -21,12 +21,12 @@ pip3 -V
 3. If pip3 is installed jump to the [Install Git](https://github.com/terrelsa13/MUMC/wiki/Install#install-git) section
 ### Install Python3-pip
 1. There are numerous pages online, [like this one](https://linuxconfig.org/install-pip-on-linux) and [this one](https://pip.pypa.io/en/stable/installation/), showing how to install pip
-### Install Git
+### Install git
 1. In a terminal window type the following command:
 ```
 sudo apt update && sudo apt install git -y
 ```
-   * You can also refer to the git webpage [instructions](https://git-scm.com/downloads)
+   * You can also select your OS and follow ```git```'s installation [instructions](https://git-scm.com/downloads).
 ### Clone MUMC Repo
 1. In a terminal window type the following command:
 ```
