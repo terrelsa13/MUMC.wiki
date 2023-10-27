@@ -36,9 +36,11 @@
     sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
     ```
   * ### Installing MUMC Dependencies
-    1. MUMC requires two Python3 packages:
-       1. ```python_dateutil```
-       2. ```PyYAML```
+    1. MUMC requires four Python3 packages:
+       1. ```PyYAML``` - Needed for parsing the ```mumc_config.yaml``` file
+       2. ```python_dateutil``` - Needed for played and created date comparisons
+       3. ```six``` - Used by ```python_dateutil```
+       4. ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log```
     2. These can be installed by using the ```requirements.txt``` in the ```/opt/MUMC``` directory
     3. In a terminal window type the following command: 
     ```

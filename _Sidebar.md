@@ -49,8 +49,12 @@
     * [api_controls](https://github.com/terrelsa13/MUMC/wiki/admin_settings---api_controls)
     * [cache](https://github.com/terrelsa13/MUMC/wiki/admin_settings---cache)
   * [DEBUG](https://github.com/terrelsa13/MUMC/wiki/DEBUG)
-* How-To
+* [How-To]()
   * [OS Permissions]()
   * [Command-line Options]()
   * [Played And Created Filter Statement Breakdown]()
   * [Behavioral Statement Breakdown]()
+  * [Blacklisttagging vs Whitetagging]()
+  * [Blacklisting vs Whitelisting]()
+  * [Library Matching byId vs byPath vs byNetworkPath]()
+  * [Minimum Number Of Episodes vs Minium Number Of Played Episodes]()
