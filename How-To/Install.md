@@ -6,12 +6,12 @@
 ```
 python3.8 -V
 ```
-  You may need to try the above command with ```python3.9 -V```, ```python3.10 -V```, etc... depending on the version of Python already installed
+   * You may need to try the above command with ```python3.9 -V```, ```python3.10 -V```, etc... depending on the version of Python already installed
 4. The output should look something like this: ```Pyton3.8.0```
 5. If your Python3 version is >= ```Python 3.8.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
 ### Install Alternate Python Version:
 1. There are numerous pages online, [like this one](https://askaholic.io/installing-python-from-source/), showing how to install python3.8 or later as an ```altinstall```
-   * Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install additional Python versions as alternate-intalls
+   * Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install additional Python versions as alternate installs
 ### Check Python3-pip Version:
 1. In a terminal window type the following command:
 ```
@@ -26,6 +26,7 @@ pip3 -V
 ```
 sudo apt update && sudo apt install git -y
 ```
+   * You can also refer to the git webpage [instructions](https://git-scm.com/downloads)
 ### Clone MUMC Repo
 1. In a terminal window type the following command:
 ```
@@ -58,7 +59,7 @@ cd /opt/MUMC && pip3 install -r requirements.txt
 5. Select 'Install Now'
 6. Step through any remaining steps until the install is complete.
 ### Install git
-1. Follow the (Git Guides instructions)[https://github.com/git-guides/install-git#install-git-on-windows] for installing ```git``` on Windows.
+1. Select your OS and follow the [instructions](https://git-scm.com/downloads) for installing ```git``` on Windows.
 ### Clone MUMC Repo
 1. Navigate to ```cd C:\Users```
 2. Hold shift and right click the folder with your username.
@@ -80,4 +81,4 @@ git clone https://github.com/terrelsa13/MUMC.git
 cd C:\Users\Zoomies\MUMC; pip3 install -r requirements.txt
 ```
 ## Docker
-* ### tbd
+### tbd
