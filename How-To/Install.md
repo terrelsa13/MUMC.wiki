@@ -1,17 +1,17 @@
 ## Linux
-* ### Check Python Version:
-  1. Python3.8 is the minimum required version
-  2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
-  3. Find the installed python3 version by typing the following command in the terminal window:
-  ```
-  python3.8 -V
-  ```
-      1. You may need to try the above command with ```python3.9 -V```, ```python3.10 -V```, etc... depending on the version of Python already installed
-  4. The output should look something like this: ```Pyton3.8.0```
-  5. If your Python3 version is >= ```Python 3.8.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
-* ### Install Alternate Python Version:
-  1. There are numerous pages online, [like this one](https://askaholic.io/installing-python-from-source/), showing how to install python3.8 or later as an ```altinstall```
-      1. Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install other Python versions as alternate-intalls
+ ### Check Python Version:
+1. Python3.8 is the minimum required version
+2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
+3. Find the installed python3 version by typing the following command in the terminal window:
+```
+python3.8 -V
+```
+    1. You may need to try the above command with ```python3.9 -V```, ```python3.10 -V```, etc... depending on the version of Python already installed
+4. The output should look something like this: ```Pyton3.8.0```
+5. If your Python3 version is >= ```Python 3.8.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
+### Install Alternate Python Version:
+1. There are numerous pages online, [like this one](https://askaholic.io/installing-python-from-source/), showing how to install python3.8 or later as an ```altinstall```
+    1. Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install other Python versions as alternate-intalls
 * ### Check Python3-pip Version:
   1. In a terminal window type the following command:
   ```
