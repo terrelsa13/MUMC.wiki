@@ -1,18 +1,18 @@
-## Listing Option During Setup
-- During creation of [mumc_config.yaml]() the script will ask which list method to use when selecting libraries for [monitored users]()
+## Listing Options During Setup
+- During creation of the [mumc_config.yaml]() MUMC will ask which list method to use when selecting libraries for [monitored users]()
   - blacklist
   - whitelist
 
 ### Choose Blacklist During The Setup When
 
-- In general, you want to select libraries the script should delete [media_items]() from.
+- In general, you want to select libraries MUMC should delete [media_items]() from.
 
 ### Choose Whitelist During The Setup When:
 
 - In general, you want to select libraries the script should not delete [media_items]() from.
 
 ## Blacklisting Examples; Assume x4 Libraries
-- Examples of how libraries are organized when **blacklisting** is chosen during setup
+- Examples of how libraries are organized when **blacklisting** is chosen during setup:
   - user0
     - libraryD selected
   - user1
@@ -23,7 +23,7 @@
     - libraryC selected
     - libraryD selected
   - user3
-    - _no libraries selected_
+    - _-no libraries selected-_
 
 ```yaml
 admin_settings:
@@ -127,7 +127,7 @@ admin_settings:
 ```
 
 ## Whitelisting Examples; Assume x4 Libraries
-- Examples of how libraries are organized when **whitelisting** is chosen during setup
+- Examples of how libraries are organized when **whitelisting** is chosen during setup:
   - user0
     - libraryD selected
   - user1
@@ -138,7 +138,7 @@ admin_settings:
     - libraryC selected
     - libraryD selected
   - user3
-    - _no libraries selected_
+    - _-no libraries selected-_
 
 ```yaml
 admin_settings:
