@@ -9,7 +9,7 @@
   - Query for [media_items]() last played a certain number of days ago
   - Query for [media_items]() created before a certain date
   - Query for [media_items]() create a certain number of days ago
-- If someone does know how to do this, please open an issue with examples of the queries used
+- If someone does know how to do this, please open an issue with examples of the queries used.
 - Based on what was said above:
   - [media_items]() are queried per-user based on their played/unplayed status
   - MUMC then evaluates each [media_item]() for last played date, created date, and/or played count
