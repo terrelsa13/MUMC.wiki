@@ -25,16 +25,7 @@ basic_settings:
 
 
 ## Notes
-- I am unable to find a way to query [media_items]() the following way:
-  - Query for [media_items]() last played before a certain date
-  - Query for [media_items]() last played a certain number of days ago
-  - Query for [media_items]() created before a certain date
-  - Query for [media_items]() create a certain number of days ago
-- If someone does know how to do this, please open an issue with examples of the queries used
-
-- Based on what was said above
-  - [media_items]() are queried per-user based on their played/unplayed status
-  - Then MUMC evaluates each [media_item]() for last played date, created date, and/or played count
+- See [Querying By Date Or Number Of Days Ago](https://github.com/terrelsa13/MUMC/wiki/Known-Limitations#Querying_By_Date_Or_Number_Of_Days_Ago)
 
 
 ## Definitions
