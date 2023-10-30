@@ -1,5 +1,5 @@
 ## Listing Options During Setup
-- During creation of the [mumc_config.yaml]() MUMC will ask which list method to use when selecting libraries for [monitored users]()
+- During creation of the [mumc_config.yaml]() MUMC will ask which list method to use when selecting libraries for [monitored users]().
   - blacklist
   - whitelist
 
@@ -13,16 +13,16 @@
 
 ## Blacklisting Examples; Assume x4 Libraries
 - Examples of how libraries are organized when **blacklisting** is chosen during setup:
-  - user0
+  - **user0**
     - libraryD selected
-  - user1
+  - **user1**
     - libraryC selected
     - libraryD selected
-  - user2
+  - **user2**
     - libraryB selected
     - libraryC selected
     - libraryD selected
-  - user3
+  - **user3**
     - _-no libraries selected-_
 
 ```yaml
@@ -128,16 +128,16 @@ admin_settings:
 
 ## Whitelisting Examples; Assume x4 Libraries
 - Examples of how libraries are organized when **whitelisting** is chosen during setup:
-  - user0
+  - **user0**
     - libraryD selected
-  - user1
+  - **user1**
     - libraryC selected
     - libraryD selected
-  - user2
+  - **user2**
     - libraryB selected
     - libraryC selected
     - libraryD selected
-  - user3
+  - **user3**
     - _-no libraries selected-_
 
 ```yaml
