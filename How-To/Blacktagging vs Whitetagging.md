@@ -1,2 +1,91 @@
-# Blacktagging vs Whitetagging
-* [Explaination and examples.](https://github.com/terrelsa13/MUMC/issues/16#issue-1205993797)
+## Tagging Options During Setup
+- During creation of the [mumc_config.yaml](), MUMC will give the option to enter a comma separated list of blacktags and/or whitetags.
+  - blacktags entered during setup are global and apply to all [media_types]()
+  - whitetags entered during setup are global and apply to all [media_types]()
+  - The same tag cannot be used for both a blacktag and a whitetag
+  - Backslash '\' is not an allowed character
+
+### Use Blacktagging When
+- In general, you want MUMC to delete [media_items]() matching the tag.
+
+### Use Whitetagging When
+- In general, you want MUMC to keep [media_items]() matching the tag.
+
+### Tagging
+   * Is optional
+   * Multiple tags can be used
+   * Multiple tags must be in yaml list format
+   * Tags are per [media_item]() and apply to all [monitored_users]()
+   * Whitetags have a higher priorty than Blacktags
+
+## Blacktag Examples:
+- Examples of how Blacktagging usually works:
+
+```yaml
+advanced_settings:
+  whitetags: [keeptag,keep tag,keep-tag] #yaml lists can be on one line like this
+  blacktags: #yaml lists can be over multiple lines like this
+  - deletetag
+  - delete tag
+  - delete-tag
+.
+.
+.
+admin_settings:
+  users:
+  - user_id: ...
+    user_name: user0
+    whitelist:
+    - lib_id: ...
+      collection_type: library0
+      path: ...
+      network_path: ...
+      lib_enabled: true
+    blacklist:
+    - lib_id: ...
+      collection_type: library1
+      path: ...
+      network_path: ...
+      lib_enabled: ...
+```
+- Media_itemA from library0 is Blacktagged
+- Media_itemB from library1 is Blacktagged
+
+- Media item A could be deleted
+- Media item B could be deleted
+
+## Whitetag Example:
+- Examples of how Whitetagging usually works:
+
+```yaml
+advanced_settings:
+  whitetags: #yaml lists can be over multiple lines like this
+  - keeptag
+  - keep tag
+  - keep-tag
+  blacktags: [deletetag,delete tag,delete-tag] #yaml lists can be on one line like this
+.
+.
+.
+admin_settings:
+  users:
+  - user_id: ...
+    user_name: user0
+    whitelist:
+    - lib_id: ...
+      collection_type: library0
+      path: ...
+      network_path: ...
+      lib_enabled: true
+    blacklist:
+    - lib_id: ...
+      collection_type: library1
+      path: ...
+      network_path: ...
+      lib_enabled: ...
+```
+- Media_itemA from library0 is Whitetagged
+- Media_itemB from library1 is Whitetagged
+
+- Media item A could be kept
+- Media item B could be kept
