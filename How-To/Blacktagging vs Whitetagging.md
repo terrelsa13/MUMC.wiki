@@ -49,9 +49,9 @@ admin_settings:
       lib_enabled: ...
 ```
 - Media_itemA from library0 is Blacktagged
-- Media_itemB from library1 is Blacktagged
-
 - Media item A could be deleted
+-------------
+- Media_itemB from library1 is Blacktagged
 - Media item B could be deleted
 
 ## Whitetag Example
@@ -85,7 +85,7 @@ admin_settings:
       lib_enabled: ...
 ```
 - Media_itemA from library0 is Whitetagged
-- Media_itemB from library1 is Whitetagged
-
 - Media item A could be kept
+-------------
+- Media_itemB from library1 is Whitetagged
 - Media item B could be kept
