@@ -18,7 +18,7 @@
    * Tags are per [media_item]() and apply to all [monitored_users]()
    * Whitetags have a higher priorty than Blacktags
 
-## Blacktag Examples:
+## Blacktag Examples
 - Examples of how Blacktagging usually works:
 
 ```yaml
@@ -54,7 +54,7 @@ admin_settings:
 - Media item A could be deleted
 - Media item B could be deleted
 
-## Whitetag Example:
+## Whitetag Example
 - Examples of how Whitetagging usually works:
 
 ```yaml
