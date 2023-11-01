@@ -7,7 +7,7 @@
 
 - In general, you want to select libraries MUMC should delete [media_items]() from.
 
-### Choose Whitelist During The Setup When:
+### Choose Whitelist During The Setup When
 
 - In general, you want to select libraries the script should not delete [media_items]() from.
 
