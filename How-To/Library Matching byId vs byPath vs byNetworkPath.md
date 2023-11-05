@@ -33,7 +33,7 @@ admin_settings:
     matching: byId
 ```
 
-# Matching byPath
+## Matching byPath
 - Each library (i.e. TV, Movie, Music, etc...) and [media_item]() (episodes, movies, audio tracks, etc..) has an associated path location.
   - It is usually represented as the local path.
   - The path will look like this `/path/to/some/folder` or `c:\path\to\some\folder`.
@@ -48,7 +48,7 @@ admin_settings:
     matching: byPath
 ```
 
-# Matching byNetworkPath
+## Matching byNetworkPath
 - Each library (i.e. TV, Movie, Music, etc...) and [media_item]() (episodes, movies, audio tracks, etc..) can be configured to have an associated network path location in Emby/Jellyfin
   - The path will look like this `smb://path/to/some/folder`, `nfs://path/to/some/folder`, `\\path\to\some\folder`, or etc....
 - It is important to note: The library's Id is still used to query Emby/Jellyfin for [media_items]().
