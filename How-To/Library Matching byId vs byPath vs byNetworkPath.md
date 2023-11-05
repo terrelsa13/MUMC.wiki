@@ -10,16 +10,19 @@
 
 ### Use byPath When
 - In general, you want to match [media_items]() to their parent library by the library's path.
-- Child folders of a library will be treated individually. Unless they share the same directory.
+- Child folders of a library will be treated individually.
+  - Unless they share the same directory.
 
 ### Use byNetworkPath When
 - In general, you want to match [media_items]() to their parent library by the library's network path.
-- Child folders of a library will be treated individually. Unless they share the same network directory.
+- Child folders of a library will be treated individually.
+  - Unless they share the same network directory.
 - Collections and similar libraries that do not have an option to add network path data will not be shown when **byNetworkPath** is chosen.
 
 ## Matching byId
 - Each library (i.e. TV, Movie, Music, etc...) has an associated identification number.
-  - It is usually represented as a **locally unique** 32-digit hexadecimal value. The Id will look similiar to this `abcdef0123456789abcdef0123456789`.
+  - It is usually represented as a **locally unique** 32-digit hexadecimal value.
+  - The Id will look similiar to this `abcdef0123456789abcdef0123456789`.
 - The library's Id is used to query Emby/Jellyfin for [media_items]().
 - Because [media_items]() are retrieved using their library's Id, the [media_items]() returned can be considered matching to the library.
 - The library Id can also be compared to other [monitored_user]()'s library Ids associated to them in the configuration file.
