@@ -1,2 +1,61 @@
-# Library Matching By Id, By Path, or By Network Path
-* [Explaination and examples.](https://github.com/terrelsa13/MUMC/issues/18#issue-1217953189)
+## Library Matching Options During Setup
+- During creation of the [mumc_config.yaml](), MUMC will ask which library matching method to use when determining a [media_item]()'s parent library.
+  - byId
+  - byPath
+  - byNetworkPath
+
+### Use byId When
+- In general, you want to match [media_items]() to their parent library by the library's Id.
+- Child folders of a library will share the same library Id.
+
+### Use byPath When
+- In general, you want to match [media_items]() to their parent library by the library's path.
+- Child folders of a library will be treated individually. Unless they share the same directory.
+
+### Use byNetworkPath When
+- In general, you want to match [media_items]() to their parent library by the library's network path.
+- Child folders of a library will be treated individually. Unless they share the same network directory.
+- Collections and similar libraries that do not have an option to add network path data will not be shown when **byNetworkPath** is chosen.
+
+## Matching byId
+- Each library (i.e. TV, Movie, Music, etc...) has an associated identification number.
+  - It is usually represented as a **locally unique** 32-digit hexadecimal value. The Id will look similiar to this `abcdef0123456789abcdef0123456789`.
+- The library's Id is used to query Emby/Jellyfin for [media_items]().
+- Because [media_items]() are retrieved using their library's Id, the [media_items]() returned can be considered matching to the library.
+- The library Id can also be compared to other [monitored_user]()'s library Ids associated to them in the configuration file.
+
+```yaml
+admin_settings:
+  behavior:
+    matching: byId
+```
+
+# Matching byPath
+- Each library (i.e. TV, Movie, Music, etc...) and [media_item]() (episodes, movies, audio tracks, etc..) has an associated path location.
+  - It is usually represented as the local path.
+  - The path will look like this `/path/to/some/folder` or `c:\path\to\some\folder`.
+- It is important to note: The library's Id is still used to query Emby/Jellyfin for [media_items]().
+- The library's path and [media_item]()'s path are used for comparison.
+- The path can also be compared to other [monitored_user]()'s library paths associated to them in the configuration file.
+- Filtering **byPath** requires network folders **are not** configured for the library.
+
+```yaml
+admin_settings:
+  behavior:
+    matching: byPath
+```
+
+# Matching byNetworkPath
+- Each library (i.e. TV, Movie, Music, etc...) and [media_item]() (episodes, movies, audio tracks, etc..) can be configured to have an associated network path location in Emby/Jellyfin
+  - The path will look like this `smb://path/to/some/folder`, `nfs://path/to/some/folder`, `\\path\to\some\folder`, or etc....
+- It is important to note: The library's Id is still used to query Emby/Jellyfin for [media_items]().
+- The library's network path and [media_item]()'s network path are used for comparison.
+- The network path can also be compared to other [monitored_user]()'s library network paths associated to them in the configuration file.
+- Collections and possibly similar libraries may not have an option to add a network path.
+- Filtering **byNetworkPath** requires network folders **are** configured.
+
+```yaml
+admin_settings:
+  behavior:
+    matching: byNetworkPath
+```

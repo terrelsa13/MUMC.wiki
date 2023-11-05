@@ -14,8 +14,10 @@
 ### Tagging
    * Is optional
    * Multiple tags can be used
-   * Multiple tags must be in yaml list format
-   * Tags are per [media_item]() and apply to all [monitored_users]()
+   * Tags must be in yaml list format
+   * Global tags apply to all [media_types]()
+   * Media specific tags apply only to the [media_type]() they are specified under
+   * Tags apply to all [monitored_users]()
    * Whitetags have a higher priorty than Blacktags
 
 ## Blacktag Examples
