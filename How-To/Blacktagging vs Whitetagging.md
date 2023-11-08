@@ -5,6 +5,38 @@
   - The same tag cannot be used for both a blacktag and a whitetag
   - Backslash '\' is not an allowed character
 
+```yaml
+advanced_settings:
+  whitetags: [list of string(s)] #yaml lists can be on one line like this
+  blacktags: #yaml lists can be over multiple lines like this
+  - list
+  - of
+  - string(s)
+```
+    minimum_episodes_behavior: string
+```yaml
+advanced_settings:
+  behavioral_statements:
+    media_type:
+      whitetagged:
+        action: ...
+        user_conditional: ...
+        played_conditional: ...
+        action_control: ...
+        dynamic_behavior: 
+        tags:
+        - list
+        - of
+        - string(s)
+      blacktagged:
+        action: ...
+        user_conditional: ...
+        played_conditional: ...
+        action_control: ...
+        dynamic_behavior: ...
+        tags: [list of string(s)]
+```
+
 ### Use Blacktagging When
 - In general, you want MUMC to delete [media_items]() matching the tag.
 

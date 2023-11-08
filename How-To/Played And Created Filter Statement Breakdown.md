@@ -7,9 +7,9 @@ basic_settings:
   filter_statements:
     media_type:
       played:
-        condition_days:
-        count_equality:
-        count:
+        condition_days: integer
+        count_equality: string
+        count: integer
 ```
 
 ```yaml
@@ -17,10 +17,10 @@ basic_settings:
   filter_statements:
     media_type:
       created:
-        condition_days:
-        count_equality:
-        count:
-        behavioral_control:
+        condition_days: integer
+        count_equality: string
+        count: integer
+        behavioral_control: boolean
 ```
 
 

@@ -4,6 +4,12 @@
   - byPath
   - byNetworkPath
 
+```yaml
+admin_settings:
+  behavior:
+    matching: string
+```
+
 ### Use byId When
 - In general, you want to match [media_items]() to their parent library by the library's Id.
 - Child folders of a library will share the same library Id.

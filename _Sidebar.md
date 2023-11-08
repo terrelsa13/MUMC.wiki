@@ -57,4 +57,4 @@
   * [Blacklisttagging vs Whitetagging]()
   * [Blacklisting vs Whitelisting]()
   * [Library Matching byId vs byPath vs byNetworkPath]()
-  * [Minimum Number Of Episodes vs Minium Number Of Played Episodes]()
+  * [Minimum Episodes vs Minium Played Episodes]()
