@@ -1,4 +1,4 @@
-## Minimum Number Of (Played) Episode Options During Setup
+## Minimum (Played) Episodes Options During Setup
 - None
 
 ```yaml
@@ -18,7 +18,7 @@ advanced_settings:
 
 ## Definitions
 
-* If **minimum_episodes** is greater than zero and less than **minimum_played_episodes**, **minimum_episodes** will be adjusted to equal **minimum_played_episodes**.
+* If **minimum_episodes** is greater than zero and less than **minimum_played_episodes**; **minimum_episodes** will be adjusted to equal **minimum_played_episodes**.
   - It is not possible to have less combined played and unplayed episodes compared to played episodes.
 
 ### minimum_episodes
@@ -60,7 +60,7 @@ advanced_settings:
     - Episode4 - Watched
     - Episode5 - Watched
 
--All episodes will be deleted.
+- All episodes will be deleted.
 
 ### Fully Watched Series:
 
@@ -80,8 +80,8 @@ advanced_settings:
       - Episode4 - Watched
       - **Episode5 - Watched**
 
--**Season2/Episode5** will be kept to meet `minimum_episodes=1`.
--All other episodes will be deleted.
+- **Season2/Episode5** will be kept to meet `minimum_episodes=1`.
+- All other episodes will be deleted.
 
 ### Partially Watched Series:
 
@@ -101,8 +101,8 @@ advanced_settings:
       - **Episode4 - Unwatched**
       - **Episode5 - Unwatched**
 
--**Season2/Episode4-5** will be kept; because they are unwatched.
--All other episodes will be deleted.
+- **Season2/Episode4-5** will be kept; because they are unwatched.
+- All other episodes will be deleted.
 
 ### Partially Watched Series:
 
@@ -122,9 +122,9 @@ advanced_settings:
       - **Episode4 - Watched**
       - **Episode5 - Unwatched**
 
--**Season2/Episode5** will be kept; because it is unwatched.
--**Season2/Episode4** will be kept to meet `minimum_episodes=2`
--All other episodes will be deleted.
+- **Season2/Episode5** will be kept; because it is unwatched.
+- **Season2/Episode4** will be kept to meet `minimum_episodes=2`
+- All other episodes will be deleted.
 
 ### Partially Watched Series:
 
@@ -144,9 +144,9 @@ advanced_settings:
       - **Episode4 - Unwatched**
       - **Episode5 - Unwatched**
 
--**Season2/Episode3-5** will be kept; because they are unwatched.
--`minimum_episodes=2` met with unwatched episodes.
--All other episodes will be deleted.
+- **Season2/Episode3-5** will be kept; because they are unwatched.
+- `minimum_episodes=2` met with unwatched episodes.
+- All other episodes will be deleted.
 
 ### Partially Watched Series:
 
@@ -166,9 +166,9 @@ advanced_settings:
       - **Episode4 - Unwatched**
       - **Episode5 - Watched**
 
--**Season1/Episode13**, **Season1/Epsiode15**, and **Season2/Episode4** will be kept; because they are unwatched.
--**Season2/Episode2-3** and **Season2/Episode5** will be kept to meet `minimum_episodes=6`
--All other episodes will be deleted.
+- **Season1/Episode13**, **Season1/Epsiode15**, and **Season2/Episode4** will be kept; because they are unwatched.
+- **Season2/Episode2-3** and **Season2/Episode5** will be kept to meet `minimum_episodes=6`
+- All other episodes will be deleted.
 
 ## **minimum_played_episodes** Examples
 
@@ -190,7 +190,7 @@ advanced_settings:
       - Episode4 - Watched
       - Episode5 - Watched
 
--All episodes will be deleted.
+- All episodes will be deleted.
 
 ### Fully Watched Series:
 
@@ -210,8 +210,8 @@ advanced_settings:
       - Episode4 - Watched
       - **Episode5 - Watched**
 
--**Season2/Episode5** will be kept to meet `minimum_played_episodes=1`.
--All other episodes will be deleted.
+- **Season2/Episode5** will be kept to meet `minimum_played_episodes=1`.
+- All other episodes will be deleted.
 
 ### Partially Watched Series:
 
@@ -231,8 +231,8 @@ advanced_settings:
       - **Episode4 - Unwatched**
       - **Episode5 - Unwatched**
 
--**Season2/Episode4-5** will be kept; because they are unwatched.
--All other episodes will be deleted.
+- **Season2/Episode4-5** will be kept; because they are unwatched.
+- All other episodes will be deleted.
 
 ### Partially Watched Series:
 
@@ -252,9 +252,9 @@ advanced_settings:
       - **Episode4 - Watched**
       - **Episode5 - Unwatched**
 
--**Season2/Episode5** will be kept; because it is unwatched.
--**Season2/Episode3-4** will be kept to meet `minimum_played_episodes=2`
--All other episodes will be deleted.
+- **Season2/Episode5** will be kept; because it is unwatched.
+- **Season2/Episode3-4** will be kept to meet `minimum_played_episodes=2`
+- All other episodes will be deleted.
 
 ### Partially Watched Series:
 
@@ -274,9 +274,9 @@ advanced_settings:
       - **Episode4 - Unwatched**
       - **Episode5 - Unwatched**
 
--**Season2/Episode3-5** will be kept; because they are unwatched.
--**Season2/Episode1-2** will be kept to meet `minimum_played_episodes=2`
--All other episodes will be deleted.
+- **Season2/Episode3-5** will be kept; because they are unwatched.
+- **Season2/Episode1-2** will be kept to meet `minimum_played_episodes=2`
+- All other episodes will be deleted.
 
 ### Partially Watched Series:
 
@@ -296,6 +296,6 @@ advanced_settings:
       - **Episode4 - Unwatched**
       - **Episode5 - Watched**
 
--**Season1/Episode13**, **Season1/Epsiode15**, and **Season2/Episode4** will be kept; because they are unwatched.
--**Season1/Episode12**, **Season1/Episode14**, **Season2/Episode1-3** and **Season2/Episode5** will be kept to meet `minimum_played_episodes=6`
--All other episodes will be deleted.
+- **Season1/Episode13**, **Season1/Epsiode15**, and **Season2/Episode4** will be kept; because they are unwatched.
+- **Season1/Episode12**, **Season1/Episode14**, **Season2/Episode1-3** and **Season2/Episode5** will be kept to meet `minimum_played_episodes=6`
+- All other episodes will be deleted.
