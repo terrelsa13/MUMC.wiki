@@ -1,45 +1,50 @@
-# [version](https://github.com/terrelsa13/MUMC/wiki/version)
-# [basic_settings](https://github.com/terrelsa13/MUMC/wiki/basic_settings)
-* ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/basic_settings---filter_statements)
-  * media_items
-    * played
-      * condition_days
-      * count_equality
-      * count
-    * created
-      * condition_days
-      * count_equality
-      * count
-      * behavioral_control
-# [advanced_settings](https://github.com/terrelsa13/MUMC/wiki/advanced_settings)
+# [version](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-version)
+# [basic_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings)
+* ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements)
+  * [media_types](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type)
+    * [played](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-played)
+      * [condition_days](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-played-condition_days)
+      * [count_equality](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-played-count_equality)
+      * [count](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-played-count)
+    * [created](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-created)
+      * [condition_days](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-created-condition_days)
+      * [count_equality](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-created-count_equality)
+      * [count](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-created-count)
+      * [behavioral_control](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-created-behavioral_control)
+# [advanced_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings)
   * ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---filter_statements)
-    * media_items
+    * media_types
       * query_filter
         * favorited
         * whitetagged
         * blacktagged
         * whitelisted
         * blacklisted
-  * ## [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---behavioral_statements)
-    * media_items
-      * conditional_behavior
-        * action
-        * user_conditional
-        * played_conditional
-        * action_control
-        * extra
-          * genre
+  * ## [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements)
+    * [media_types](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type)
+      * [conditional_behavior](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior)
+        * [action](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-action)
+        * [user_conditional](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-user_conditional)
+        * [played_conditional](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-played_conditional)
+        * [action_control](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-action_control)
+        * dynamic_behavior
+        * tags
+        * [extra](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra)
+          * [genre](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-genre)
+          * [author](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-author)
           * library_genre
-          * season_genre
-          * series_genre
+          * [season_genre](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-season_genre)
+          * [series_genre](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-series_genre)
           * studio_genre
-          * studio_network
-          * studio_network_genre
-          * album_genre
-          * track_artist
-          * album_artist
+          * [studio_network](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-studio_network)
+          * [studio_network_genre](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-studio_network_genre)
+          * [album_genre](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-album_genre)
+          * [track_artist](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-track_artist)
+          * [album_artist](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-album_artist)
+          * [audiobook_genre](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-audiobook_genre)
+          * [track_author](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-track_author)
   * ## [whitetags](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---whitetags)
-  * ## [blacktags](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---blacktags)
+  * ## [blacktags](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-blacktags)
   * ## [episode_control](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---episode_control)
     * minimum_episodes
     * minimum_played_episodes
@@ -47,16 +52,83 @@
   * ## [trakt_fix](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---trakt_fix)
     * set_missing_last_played_date
       * media_items
-  * ## [console_controls](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---console_controls)
-    * headers/footers/warnings/media_items
-      * script/user/summary/delete/keep/post_processing
-        * show
-        * formatting
-          * font
-            * color
-            * style
-          * background
-            * color
+  * ## [console_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls)
+    * [headers](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers)
+      * [script](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script)
+        * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script-show)
+        * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script-formatting)
+          * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script-formatting-font)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script-formatting-font-color)
+            * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script-formatting-font-style)
+          * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script-formatting-background)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script-formatting-background-color)
+      * [user](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user)
+        * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-show)
+        * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting)
+          * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting-font)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting-font-color)
+            * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting-font-style)
+          * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting-background)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting-background-color)
+      * [summary](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary)
+        * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary-show)
+        * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary-formatting)
+          * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary-formatting-font)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary-formatting-font-color)
+            * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary-formatting-font-style)
+          * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary-formatting-background)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary-formatting-background-color)
+    * [footers](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers)
+      * [script](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers-script)
+        * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers-script-show)
+        * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers-script-formatting)
+          * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers-script-formatting-font)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers-script-formatting-font-color)
+            * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers-script-formatting-font-style)
+          * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers-script-formatting-background)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers-script-formatting-background-color)
+    * [warnings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings)
+      * [script](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings-script)
+        * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings-script-show)
+        * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings-script-formatting)
+          * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings-script-formatting-font)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings-script-formatting-font-color)
+            * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings-script-formatting-font-style)
+          * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings-script-formatting-background)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings-script-formatting-background-color)
+    * [media_types](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type)
+      * [delete](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete)
+        * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-show)
+        * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-formatting)
+          * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-formatting-font)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-formatting-font-color)
+            * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-formatting-font-style)
+          * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-formatting-background)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-formatting-background-color)
+      * [keep](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-keep)
+        * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-keep-show)
+        * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-keep-formatting)
+          * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-keep-formatting-font)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-keep-formatting-font-color)
+            * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-keep-formatting-font-style)
+          * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-keep-formatting-background)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-keep-formatting-background-color)
+      * [post_processing](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-post_processing)
+        * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-post_processing-show)
+        * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-post_processing-formatting)
+          * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-post_processing-formatting-font)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-post_processing-formatting-font-color)
+            * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-post_processing-formatting-font-style)
+          * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-post_processing-formatting-background)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-post_processing-formatting-background-color)
+      * [summary](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary)
+        * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary-show)
+        * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary-formatting)
+          * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary-formatting-font)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary-formatting-font-color)
+            * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary-formatting-font-style)
+          * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary-formatting-background)
+            * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary-formatting-background-color)
   * ## [UPDATE_CONFIG](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---update_config)
   * ## [REMOVE_FILES](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---remove_files)
 # [admin_settings](https://github.com/terrelsa13/MUMC/wiki/admin_settings)
