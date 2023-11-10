@@ -1,5 +1,5 @@
 * __Parent__
-  * [users]()
+  * [users](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users)
 -------------
 * __Description__
 ```yaml
@@ -11,8 +11,8 @@ admin_settings:
 
 -------------
 * __Children__:
-  * [lib_id]()
-  * [collection_type]()
-  * [path]()
-  * [network_path]()
-  * [lib_enabled]()
+  * [lib_id](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-lib_id)
+  * [collection_type](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-collection_type)
+  * [path](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-path)
+  * [network_path](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-network_path)
+  * [lib_enabled](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-lib_enabled)

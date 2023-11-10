@@ -1,5 +1,5 @@
 * __Parent__
-  * [users]()
+  * [blacklist](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist)
 -------------
 * __Description__
 ```yaml

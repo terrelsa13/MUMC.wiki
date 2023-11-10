@@ -13,8 +13,8 @@ admin_settings: dictionary
 
 -------------
 * __Children__:
-  * [server]()
+  * [server](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server)
   * [behavior]()
   * [users]()
   * [api_controls]()
-  * [cache]()
+  * [cache](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-cache)

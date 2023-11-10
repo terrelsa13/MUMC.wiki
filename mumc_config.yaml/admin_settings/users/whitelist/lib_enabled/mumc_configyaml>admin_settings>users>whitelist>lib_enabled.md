@@ -1,6 +1,5 @@
 * __Parent__
-  * [users]()
--------------
+  * [whitelist](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist)
 * __Description__
 ```yaml
 admin_settings:

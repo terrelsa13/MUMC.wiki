@@ -1,5 +1,5 @@
 * __Parent__
-  * [users]()
+  * [users](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users)
 -------------
 * __Description__
 ```yaml

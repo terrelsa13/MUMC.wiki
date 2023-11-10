@@ -1,5 +1,5 @@
 * __Parent__
-  * [cache]()
+  * [cache](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-cache)
 -------------
 * __Description__
 ```yaml

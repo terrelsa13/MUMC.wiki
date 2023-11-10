@@ -10,6 +10,6 @@ admin_settings:
 
 -------------
 * __Children__:
-  * [brand]()
-  * [url]()
-  * [auth_key]()
+  * [brand](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-brand)
+  * [url](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)
+  * [auth_key](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-auth_key)

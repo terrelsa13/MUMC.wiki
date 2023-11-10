@@ -10,7 +10,7 @@ admin_settings:
 
 -------------
 * __Children__:
-  * [user_id]()
-  * [user_name]()
-  * [whitelist]()
-  * [blacklist]()
+  * [user_id](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-user_id)
+  * [user_name](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-user_name)
+  * [whitelist](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist)
+  * [blacklist](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist)

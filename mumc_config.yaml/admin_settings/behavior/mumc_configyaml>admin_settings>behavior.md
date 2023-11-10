@@ -10,5 +10,5 @@ admin_settings:
 
 -------------
 * __Children__:
-  * [list]()
-  * [matching]()
+  * [list](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior-list)
+  * [matching](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior-matching)

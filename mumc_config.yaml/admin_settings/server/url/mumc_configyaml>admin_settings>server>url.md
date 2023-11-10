@@ -1,5 +1,5 @@
 * __Parent__
-  * [server]()
+  * [server](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server)
 -------------
 * __Description__
 ```yaml
