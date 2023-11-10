@@ -16,7 +16,7 @@ admin_settings:
   3. MUMC then tries to remove the oldest entry meeting the [minimum_age]() with the lowest number of hits
   4. If no entrys meet the [minimum_age]() or all entries have the same number of cache hits; then the 'fallback_behavior' is used
 
-* Setting '[DEBUG](): 1' will print the cache statistics to help determine the best cache settings (i.e. [size](), [fallback_behavior](), and [minimum_age]())
+* Setting '[DEBUG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-DEBUG): 1' will print the cache statistics to help determine the best cache settings (i.e. [size](), [fallback_behavior](), and [minimum_age]())
 
 * Fallback To:
   * FIFO - First In First Out (oldest entry is removed)

@@ -1,5 +1,5 @@
 * __Parent__
-  * [mumc_config.yaml]()
+  * [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml)
 -------------
 * __Description__
 ```yaml
@@ -9,7 +9,7 @@ advanced_settings: dictionary
 
 -------------
 * __Children__
-  * [filter_statments]()
+  * [filter_statments](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements)
   * [behavioral_statments]()
   * [whitetags]()
   * [blacktags]()

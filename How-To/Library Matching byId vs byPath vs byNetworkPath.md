@@ -1,5 +1,5 @@
 ## Library Matching Options During Setup
-- During creation of the [mumc_config.yaml](), MUMC will ask which library matching method to use when determining a [media_item]()'s parent library.
+- During creation of the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml), MUMC will ask which library matching method to use when determining a [media_item]()'s parent library.
   - byId
   - byPath
   - byNetworkPath

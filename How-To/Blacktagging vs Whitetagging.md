@@ -1,5 +1,5 @@
 ## Tagging Options During Setup
-- During creation of the [mumc_config.yaml](), MUMC will give the option to enter a comma separated list of blacktags and/or whitetags.
+- During creation of the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml), MUMC will give the option to enter a comma separated list of blacktags and/or whitetags.
   - blacktags entered during setup are global and apply to all [media_types]()
   - whitetags entered during setup are global and apply to all [media_types]()
   - The same tag cannot be used for both a blacktag and a whitetag

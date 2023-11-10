@@ -11,7 +11,7 @@ admin_settings:
 * To keep MUMC and the Emby/Jellyfin server running efficiently we want to send identical API queries to the sever the least amount possible
 * If any single data entry is larger than the cache size, that data entry will not be cached
 * 1MB of cache is better than 0MB of cache
-* Setting '[DEBUG](): 1' will print the cache statistics to help determine the best cache settings (i.e. [size](), [fallback_behavior](), and [minimum_age]())
+* Setting '[DEBUG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-DEBUG): 1' will print the cache statistics to help determine the best cache settings (i.e. [size](), [fallback_behavior](), and [minimum_age]())
 
 * Byte Sizing Reference
   * 1000000B     = **1MB**     = 0.001GB

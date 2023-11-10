@@ -1,4 +1,4 @@
-## This applies to Linux
+# This only applies to Linux
 [Original Issue Posting](https://github.com/clara-j/media_cleaner/issues/2#issuecomment-547319398)
 
 [What the error looks like in the server logs.](https://pastebin.com/raw/nsFvPw35)
@@ -22,7 +22,6 @@ Setup a defualt access contol list giving the user emby permission to delete fut
 ```bash
 setfacl -d -m u:emby:rwx -R /path/to/your/media/folder
 ```
---------------------------------------------------------------------------------------------------------------
 
 ### **Easy less secure way:**
 Add emby to your group (replace _yourgroupname_ with the name of the group that owns your media folder)
@@ -33,9 +32,8 @@ Change the permissions of your media folder so anyone in your group can delete m
 ```bash
 chmod -R g+rwx /path/to/your/media/folder
 ```
---------------------------------------------------------------------------------------------------------------
 
-### **Applies if using ```setfacl``` with a RaidZ pool:**
+## **Applies only if using ```setfacl``` with a RaidZ pool:**
 ```bash
 sudo zfs set aclinherit=passthrough PoolName/zfsName
 ```

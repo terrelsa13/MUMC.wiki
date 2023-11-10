@@ -14,7 +14,7 @@ admin_settings:
   * When this happens MUMC will not be able to find an entries to remove and will revert to the [fallback_behavior]() removing entries until there is enough space in the cache for the newest entry.
 * Instead of increasing 'minimum_age' it is recommended to first increase the overall cache [size]()
   * A bigger overall cache [size]() means removing less entries
-* Setting '[DEBUG](): 1' will print the cache statistics to help determine the best cache settings (i.e. [size](), [fallback_behavior](), and [minimum_age]())
+* Setting '[DEBUG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-DEBUG): 1' will print the cache statistics to help determine the best cache settings (i.e. [size](), [fallback_behavior](), and [minimum_age]())
 
 * 0-600000 - Minimum cached entry age for removal in milliseconds (ms)
 

@@ -1,5 +1,5 @@
 ## Listing Options During Setup
-- During creation of the [mumc_config.yaml](), MUMC will ask which list method to use when selecting libraries for [monitored users]().
+- During creation of the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml), MUMC will ask which list method to use when selecting libraries for [monitored users]().
   - whitelist
   - blacklist
 

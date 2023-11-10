@@ -1,5 +1,5 @@
 * __Parent__:
-  * [created]()
+  * [created](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-created)
 -------------
 * __Description__
 ```yaml
@@ -9,9 +9,9 @@ basic_settings:
       created:
         behavioral_control: boolean
 ```
-* Behavioral Control : Determine if [conditional_behaviors]() apply to media_items meeting the [filter_statement]().
-  * False - [media_items]() meeting the [filter_statement]() will be deleted regardless of the [conditional_behaviors]()
-  * True - [media_items]() meeting the [filter_statement]() will also have to meet the [conditional_behaviors]() 
+* Behavioral Control : Determine if conditional_behaviors apply to media_items meeting the filter_statement.
+  * False - media_items meeting the filter_statement will be deleted regardless of the conditional_behaviors
+  * True - media_items meeting the filter_statement will also have to meet the conditional_behaviors
 
 -------------
 Example:
