@@ -33,7 +33,7 @@ advanced_settings:
   * 'superscript' - Must be supported by your command line utility
   * 'subscript' - Must be supported by your command line utility
   * 'default' - As defined by your command line utility
-  * '' - No formatting is used
+  * '' - Disabled
 
 -------------
 Example:

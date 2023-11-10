@@ -12,7 +12,7 @@ advanced_settings:
             color: string
 ```
 * Format the console user header output background color.
-* Available colos are:
+* Available colors are:
   * 'black'
   * 'red'
   * 'green'
@@ -30,7 +30,7 @@ advanced_settings:
   * 'bright cyan' - Must be supported by your command line utility
   * 'bright white' - Must be supported by your command line utility
   * 'default' - As defined by your command line utility
-  * '' - No formatting is used
+  * '' - Disabled
 
 -------------
 Example:

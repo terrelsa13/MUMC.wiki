@@ -12,14 +12,14 @@
       * [count](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-created-count)
       * [behavioral_control](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-created-behavioral_control)
 # [advanced_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings)
-  * ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---filter_statements)
-    * media_types
-      * query_filter
-        * favorited
-        * whitetagged
-        * blacktagged
-        * whitelisted
-        * blacklisted
+  * ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements)
+    * [media_types](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type)
+      * [query_filter](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-query_filter)
+        * [favorited](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-query_filter-conditional_behavior)
+        * [whitetagged](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-query_filter-conditional_behavior)
+        * [blacktagged](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-query_filter-conditional_behavior)
+        * [whitelisted](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-query_filter-conditional_behavior)
+        * [blacklisted](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-query_filter-conditional_behavior)
   * ## [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements)
     * [media_types](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type)
       * [conditional_behavior](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior)
@@ -43,15 +43,15 @@
           * [album_artist](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-album_artist)
           * [audiobook_genre](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-audiobook_genre)
           * [track_author](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior-extra-track_author)
-  * ## [whitetags](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---whitetags)
+  * ## [whitetags](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-whitetags)
   * ## [blacktags](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-blacktags)
-  * ## [episode_control](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---episode_control)
-    * minimum_episodes
-    * minimum_played_episodes
-    * minimum_episodes_behavior
-  * ## [trakt_fix](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---trakt_fix)
-    * set_missing_last_played_date
-      * media_items
+  * ## [episode_control](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-episode_control)
+    * [minimum_episodes](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-episode_control-minimum_episodes)
+    * [minimum_played_episodes](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-episode_control-minimum_played_episodes)
+    * [minimum_episodes_behavior](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-episode_control-minimum_episodes_behavior)
+  * ## [trakt_fix](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-trakt_fix)
+    * [set_missing_last_played_date](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-trakt_fix-set_missing_last_played_date)
+      * [media_types](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-trakt_fix-set_missing_last_played_date-media_type)
   * ## [console_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls)
     * [headers](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers)
       * [script](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script)
@@ -129,36 +129,36 @@
             * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary-formatting-font-style)
           * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary-formatting-background)
             * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary-formatting-background-color)
-  * ## [UPDATE_CONFIG](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---update_config)
-  * ## [REMOVE_FILES](https://github.com/terrelsa13/MUMC/wiki/advanced_settings---remove_files)
-# [admin_settings](https://github.com/terrelsa13/MUMC/wiki/admin_settings)
-  * ## [server](https://github.com/terrelsa13/MUMC/wiki/admin_settings---server)
-    * brand
-    * url
-    * auth_key
-  * ## [behavior](https://github.com/terrelsa13/MUMC/wiki/admin_settings---behavior)
-    * list
-    * matching
-  * ## [users](https://github.com/terrelsa13/MUMC/wiki/admin_settings---users)
-    * user_id
-    * user_name
-    * whitelist
-      * lib_id
-      * collection_type
-      * path
-      * network_path
-      * lib_enabled
-    * blacklist
-      * lib_id
-      * collection_type
-      * path
-      * network_path
-      * lib_enabled
-  * ## [api_controls](https://github.com/terrelsa13/MUMC/wiki/admin_settings---api_controls)
-    * attempts
-    * item_limit
-  * ## [cache](https://github.com/terrelsa13/MUMC/wiki/admin_settings---cache)
-    * size
-    * fallback_behavior
-    * last_accessed_time
-# [DEBUG](https://github.com/terrelsa13/MUMC/wiki/DEBUG)
+  * ## [UPDATE_CONFIG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-UPDATE_CONFIG)
+  * ## [REMOVE_FILES](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-REMOVE_FILES)
+# [admin_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings)
+  * ## [server](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server)
+    * [brand](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-brand)
+    * [url](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)
+    * [auth_key](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-auth_key)
+  * ## [behavior](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior)
+    * [list](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior-list)
+    * [matching](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior-matching)
+  * ## [users](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users)
+    * [user_id](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-user_id)
+    * [user_name](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-user_name)
+    * [whitelist](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist)
+      * [lib_id](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-lib_id)
+      * [collection_type](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-collection_type)
+      * [path](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-path)
+      * [network_path](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-network_path)
+      * [lib_enabled](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-lib_enabled)
+    * [blacklist](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist)
+      * [lib_id](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist-lib_id)
+      * [collection_type](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist-collection_type)
+      * [path](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist-path)
+      * [network_path](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist-network_path)
+      * [lib_enabled](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist-lib_enabled)
+  * ## [api_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls)
+    * [attempts](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls-attempts)
+    * [item_limit](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls-item_limit)
+  * ## [cache](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-cache)
+    * [size](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-cache-size)
+    * [fallback_behavior](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-cache-fallback_behavior)
+    * [last_accessed_time](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-cache-last_accessed_time)
+# [DEBUG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-DEBUG)
