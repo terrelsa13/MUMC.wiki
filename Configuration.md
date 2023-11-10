@@ -12,7 +12,7 @@
       * [count](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-created-count)
       * [behavioral_control](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements-media_type-created-behavioral_control)
 # [advanced_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings)
-  * ## [filter_statements](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements)
+  * ## [filter_statements_](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements)
     * [media_types](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type)
       * [query_filter](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-query_filter)
         * [favorited](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-query_filter-conditional_behavior)

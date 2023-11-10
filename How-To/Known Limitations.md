@@ -13,3 +13,8 @@
 - Based on what was said above:
   - [media_items]() are queried per-user based on their played/unplayed status
   - MUMC then evaluates each [media_item]() for last played date, created date, and/or played count
+
+## Query Delete/Keep vs True Delete/Keep
+- During the querying of [media_items]() for each user; a best guess delete or keep state is shown for the specific user.
+- The **true** delete or keep state of a [media_item]() cannot be known during the querying of [media_items]() for each user.
+- During post-processing is when each [media_items]() goes thru [behavioral_controls]() and the **true** delete or keep state is determined using data from all specified users.
