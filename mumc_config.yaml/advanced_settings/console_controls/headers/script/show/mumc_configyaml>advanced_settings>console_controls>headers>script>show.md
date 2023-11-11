@@ -1,5 +1,5 @@
 * __Parent__:
-  * [script](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script-show)
+  * [script](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script)
 -------------
 * __Description__
 ```yaml

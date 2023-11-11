@@ -9,12 +9,12 @@ advanced_settings: dictionary
 
 -------------
 * __Children__
-  * [filter_statments](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements)
+  * [filter_statments](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements)
   * [behavioral_statments](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements)
   * [whitetags](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-whitetags)
   * [blacktags](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-blacktags)
   * [episode_control](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-episode_control)
   * [trakt_fix](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-trakt_fix)
-  * [console_control](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls)
+  * [console_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls)
   * [UPDATE_CONFIG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-UPDATE_CONFIG)
   * [REMOVE_FILES](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-REMOVE_FILES)

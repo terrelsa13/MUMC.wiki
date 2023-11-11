@@ -1,5 +1,5 @@
 * __Parent__:
-  * [formatting]()
+  * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers-script-formatting)
 -------------
 * __Description__
 ```yaml
@@ -14,4 +14,4 @@ advanced_settings:
 
 -------------
 * __Children__:
-  * [color]()
+  * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers-script-formatting-background-color)

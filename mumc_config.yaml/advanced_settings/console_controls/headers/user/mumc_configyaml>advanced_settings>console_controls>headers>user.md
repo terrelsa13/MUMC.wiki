@@ -1,5 +1,5 @@
 * __Parent__:
-  * [user](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user)
+  * [headers](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers)
 -------------
 * __Description__
 ```yaml

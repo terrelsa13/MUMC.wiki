@@ -9,6 +9,7 @@ advanced_settings:
       conditional_behavior:
         extra: dictionary
 ```
+* Only applies to ```favorited```
 * Extra : Allow additional ways to favorite a media_item.
 * Extras apply as follows:
   * Movie

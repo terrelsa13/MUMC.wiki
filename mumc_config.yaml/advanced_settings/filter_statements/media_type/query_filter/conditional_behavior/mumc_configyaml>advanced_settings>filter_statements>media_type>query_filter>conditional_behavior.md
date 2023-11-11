@@ -1,17 +1,18 @@
 * __Parent__:
-  * [query_filter]()
+  * [query_filter](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-query_filter)
 -------------
 * __Description__
 ```yaml
 advanced_settings:
   filter_statements:
     media_type:
-      query_filter: boolean
+      query_filter:
+        conditional_behavior: boolean
 ```
-* Enable or disable [Conditional_behaviors]() to query the media server for each [media_type]().
-  * false - Disable querying the media server for the specific [conditional_behavior]()
-  * true - Enable querying the media server for the specific [conditional_behavior]()
-* There are five types of ```conditional_behaviors``` for each [media_type]():
+* Enable or disable conditional_behaviors to query the media server for each media_type.
+  * false - Disable querying the media server for the specific conditional_behavior
+  * true - Enable querying the media server for the specific conditional_behavior
+* There are five types of ```conditional_behaviors``` for each media_type:
   1. ```favorite```
   2. ```whitetag```
   3. ```blacktag```
