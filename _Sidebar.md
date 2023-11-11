@@ -1,4 +1,4 @@
-* [MUMC wiki](https://github.com/terrelsa13/MUMC/wiki/Home#MUMC_wiki)
+* [MUMC wiki](https://github.com/terrelsa13/MUMC/wiki/Home#MUMC-wiki)
   * [Description](https://github.com/terrelsa13/MUMC/wiki/Home#Description)
   * [How Does It Work](https://github.com/terrelsa13/MUMC/wiki/Home#How-Does-It-Work)
 * [Install](https://github.com/terrelsa13/MUMC/wiki/Install)
