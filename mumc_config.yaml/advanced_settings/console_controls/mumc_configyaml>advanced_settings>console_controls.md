@@ -10,7 +10,7 @@ advanced_settings:
 
 -------------
 * __Children__:
-  * [headers]()
-  * [footers]()
-  * [warnings]()
-  * [media_type]()
+  * [headers](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers)
+  * [footers](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-footers)
+  * [warnings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings)
+  * [media_type](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type)

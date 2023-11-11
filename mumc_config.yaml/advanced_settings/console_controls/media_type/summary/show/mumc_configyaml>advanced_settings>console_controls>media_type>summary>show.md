@@ -1,5 +1,5 @@
 * __Parent__:
-  * [summary]()
+  * [summary](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-summary)
 -------------
 * __Description__
 ```yaml

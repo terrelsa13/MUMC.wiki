@@ -1,5 +1,5 @@
 * __Parent__:
-  * [footers]()
+  * [warnings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings)
 -------------
 * __Description__
 ```yaml
@@ -12,5 +12,5 @@ advanced_settings:
 
 -------------
 * __Children__:
-  * [show]()
-  * [formatting]()
+  * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings-script-show)
+  * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-warnings-script-formatting)

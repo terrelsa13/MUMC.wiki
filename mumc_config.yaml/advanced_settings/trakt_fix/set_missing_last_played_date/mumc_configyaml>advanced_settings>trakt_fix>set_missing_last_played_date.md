@@ -1,5 +1,5 @@
 * __Parent__:
-  * [advanced_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings)
+  * [trakt_fix](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-trakt_fix)
 -------------
 * __Description__
 ```yaml
@@ -12,4 +12,4 @@ advanced_settings:
 
 -------------
 * __Children__:
-  * [media_type]()
+  * [media_type](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-trakt_fix-set_missing_last_played_date-media_type)

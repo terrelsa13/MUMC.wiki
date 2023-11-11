@@ -1,5 +1,5 @@
 * __Parent__:
-  * [font]()
+  * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-formatting-font-style)
 -------------
 * __Description__
 ```yaml

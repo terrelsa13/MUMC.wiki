@@ -1,5 +1,5 @@
 * __Parent__:
-  * [console_controls]()
+  * [console_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls)
 -------------
 * __Description__
 ```yaml
@@ -11,6 +11,6 @@ advanced_settings:
 
 -------------
 * __Children__:
-  * [script]()
-  * [user]()
-  * [summary]()
+  * [script](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-script)
+  * [user](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user)
+  * [summary](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary)

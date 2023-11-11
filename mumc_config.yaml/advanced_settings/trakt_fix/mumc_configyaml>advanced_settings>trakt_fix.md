@@ -11,4 +11,4 @@ advanced_settings:
 
 -------------
 * __Children__:
-  * [set_missing_last_played_date]()
+  * [set_missing_last_played_date](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-trakt_fix-set_missing_last_played_date)

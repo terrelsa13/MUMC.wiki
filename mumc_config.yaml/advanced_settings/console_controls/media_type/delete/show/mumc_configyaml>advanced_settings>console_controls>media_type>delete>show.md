@@ -1,5 +1,5 @@
 * __Parent__:
-  * [delete]()
+  * [delete](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete)
 -------------
 * __Description__
 ```yaml

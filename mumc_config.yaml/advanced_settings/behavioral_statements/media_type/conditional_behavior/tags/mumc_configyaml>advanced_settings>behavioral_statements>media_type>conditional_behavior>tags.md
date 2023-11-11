@@ -9,7 +9,7 @@ advanced_settings:
       conditional_behavior:
         tags: string
 ```
-* Find [media_items]() matching the defined tag(s)
+* Find media_items matching the defined tag(s)
   * Backslash '\' not allowed
 * Tag(s) defined here apply to the specific media_types
 

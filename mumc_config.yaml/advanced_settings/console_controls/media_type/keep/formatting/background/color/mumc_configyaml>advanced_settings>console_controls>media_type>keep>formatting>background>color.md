@@ -1,5 +1,5 @@
 * __Parent__:
-  * [background]()
+  * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-keep-formatting-background)
 -------------
 * __Description__
 ```yaml

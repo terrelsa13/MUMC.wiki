@@ -1,5 +1,5 @@
 * __Parent__:
-  * [background]()
+  * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting)
 -------------
 * __Description__
 ```yaml
@@ -8,40 +8,10 @@ advanced_settings:
     headers:
       user:
         formatting:
-          background:
-            color: string
+          background: dictionary
 ```
-* Format the console user header output background color.
-* Available colors are:
-  * 'black'
-  * 'red'
-  * 'green'
-  * 'yellow'
-  * 'blue'
-  * 'magenta'
-  * 'cyan'
-  * 'white'
-  * 'bright black' - Must be supported by your command line utility
-  * 'bright red' - Must be supported by your command line utility
-  * 'bright green' - Must be supported by your command line utility
-  * 'bright yellow' - Must be supported by your command line utility
-  * 'bright blue' - Must be supported by your command line utility
-  * 'bright magenta' - Must be supported by your command line utility
-  * 'bright cyan' - Must be supported by your command line utility
-  * 'bright white' - Must be supported by your command line utility
-  * 'default' - As defined by your command line utility
-  * '' - Disabled
+* Format the console user header output background.
 
 -------------
-Example:
-```yaml
-color: 'black'
-```
-Example:
-```yaml
-color: 'green'
-```
-Example:
-```yaml
-color: ''
-```
+* __Children__:
+  * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting-background-color)

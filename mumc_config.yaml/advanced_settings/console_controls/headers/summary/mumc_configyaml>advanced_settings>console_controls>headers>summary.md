@@ -1,5 +1,5 @@
 * __Parent__:
-  * [headers]()
+  * [headers](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers)
 -------------
 * __Description__
 ```yaml
@@ -12,5 +12,5 @@ advanced_settings:
 
 -------------
 * __Children__:
-  * [show]()
-  * [formatting]()
+  * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary-show)
+  * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-summary-formatting)

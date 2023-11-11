@@ -1,5 +1,5 @@
 * __Parent__:
-  * [formatting]()
+  * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-formatting)
 -------------
 * __Description__
 ```yaml
@@ -14,5 +14,5 @@ advanced_settings:
 
 -------------
 * __Children__:
-  * [color]()
-  * [style]()
+  * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-formatting-font-color)
+  * [style](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-media_type-delete-formatting-font-style)
