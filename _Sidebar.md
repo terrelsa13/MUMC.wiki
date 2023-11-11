@@ -28,7 +28,7 @@
   * [admin_user](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#admin_user)
   * [user](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#user)
   * [monitored user](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#monitored_user)
-* [Configuration](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree)
+* [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree)
   * [version](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree#version)
   * [basic_settings](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree#basic_settings)
     * [filter_statements (basic)](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree#filter_statements-basic)
