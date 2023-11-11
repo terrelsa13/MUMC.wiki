@@ -33,6 +33,7 @@
   * [basic_settings](https://github.com/terrelsa13/MUMC/wiki/Configuration#basic_settings)
     * [filter_statements (basic)](https://github.com/terrelsa13/MUMC/wiki/Configuration#filter_statements__basic_)
   * [advanced_settings](https://github.com/terrelsa13/MUMC/wiki/Configuration#advanced_settings)
+  * [test_setting (test)]()
     * [filter_statements (advanced)](https://github.com/terrelsa13/MUMC/wiki/Configuration#filter_statements__advanced_)
     * [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Configuration#behavioral_statements)
     * [whitetags](https://github.com/terrelsa13/MUMC/wiki/Configuration#whitetags)
