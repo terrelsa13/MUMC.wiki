@@ -5,5 +5,5 @@ Multi-User Media Cleaner aka MUMC (pronounced Mew-Mick) will find the movies, tv
 
 ## How Does It Work
 It works by using:
-  * Filter statements to query Emby/Jellyfin for potential media_items ready to be deleted.
-  * Behavioral statements to determine which of those media_items will be deleted or kept.
+  * **Filter statements** to query Emby/Jellyfin for potential media_items ready to be deleted.
+  * **Behavioral statements** to determine which of those media_items will be deleted or kept.
