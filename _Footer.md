@@ -1,1 +1,1 @@
-MUMC | [Latest Release](https://github.com/terrelsa13/MUMC/releases#latest) | something else | more stuff
+[MUMC](https://github.com/terrelsa13/MUMC/tree/MUMC-Latest) | [Latest Release](https://github.com/terrelsa13/MUMC/releases#latest) | [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) | [Wiki Home](https://github.com/terrelsa13/MUMC/wiki)
