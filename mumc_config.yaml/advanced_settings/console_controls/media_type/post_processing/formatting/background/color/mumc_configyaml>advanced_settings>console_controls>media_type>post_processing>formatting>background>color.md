@@ -11,7 +11,7 @@ advanced_settings:
           background:
             color: string
 ```
-* Format the console post processing [media_type]() output background color.
+* Format the console post processing media_type output background color.
 * Available colors are:
   * 'black'
   * 'red'

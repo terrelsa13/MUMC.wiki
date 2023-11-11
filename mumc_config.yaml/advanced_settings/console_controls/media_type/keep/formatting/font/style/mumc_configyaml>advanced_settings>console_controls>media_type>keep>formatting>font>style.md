@@ -11,7 +11,7 @@ advanced_settings:
           font:
             style: string
 ```
-* Format the console keep [media_items]() output font style.
+* Format the console keep media_items output font style.
   * 'faint' - Must be supported by your command line utility
   * 'italic' - Must be supported by your command line utility
   * 'underline'

@@ -9,7 +9,7 @@ advanced_settings:
       delete:
         formatting: dictionary
 ```
-* Format the different console delete [media_type]() outputs.
+* Format the different console delete media_type outputs.
 
 -------------
 * __Children__:

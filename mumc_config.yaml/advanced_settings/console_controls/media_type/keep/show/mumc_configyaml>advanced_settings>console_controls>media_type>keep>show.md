@@ -9,7 +9,7 @@ advanced_settings:
       keep:
         show: boolean
 ```
-* Suppress or show the different console keep [media_type]() outputs.
+* Suppress or show the different console keep media_type outputs.
 * Anytime something is printed to the console the script has to wait for the print to finish.
 * The more being printed to console, the 'slower' the script will run.
   * The categories with the most data printing to console are:

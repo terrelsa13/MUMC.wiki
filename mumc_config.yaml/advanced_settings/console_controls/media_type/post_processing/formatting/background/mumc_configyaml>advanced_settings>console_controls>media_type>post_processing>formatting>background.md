@@ -10,7 +10,7 @@ advanced_settings:
         formatting:
           background: dictionary
 ```
-* Format the console post processing [media_type]() output background.
+* Format the console post processing media_type output background.
 
 -------------
 * __Children__:

@@ -11,7 +11,7 @@ advanced_settings:
           font:
             color: string
 ```
-* Format the console post processing [media_type]() output font color.
+* Format the console post processing media_type output font color.
 * Available colors are:
   * 'black'
   * 'red'
