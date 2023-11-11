@@ -1,5 +1,5 @@
 * __Parent__:
-  * [conditional_behavior]()
+  * [conditional_behavior](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements-media_type-conditional_behavior)
 -------------
 * __Description__
 ```yaml
@@ -9,7 +9,7 @@ advanced_settings:
       conditional_behavior:
         action_control: integer
 ```
-* Action Control : Specify the [action]() MUMC will take when [user_conditional]() ```and``` [played_conditional]() are ```true``` or ```false```
+* Action Control : Specify the action MUMC will take when user_conditional ```and``` played_conditional are ```true``` or ```false```
   * 0 - No action taken on True; No action taken on False (disabled)
   * 1 - No action taken on True; Action taken on False
   * 2 - No action taken on True; Opposite action taken on False

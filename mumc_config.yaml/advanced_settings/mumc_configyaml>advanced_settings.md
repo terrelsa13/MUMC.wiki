@@ -10,7 +10,7 @@ advanced_settings: dictionary
 -------------
 * __Children__
   * [filter_statments](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements)
-  * [behavioral_statments]()
+  * [behavioral_statments](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements)
   * [whitetags]()
   * [blacktags]()
   * [episode_control]()
