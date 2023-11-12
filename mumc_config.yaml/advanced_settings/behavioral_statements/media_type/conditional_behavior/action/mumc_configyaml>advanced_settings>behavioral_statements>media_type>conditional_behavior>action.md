@@ -16,5 +16,5 @@ advanced_settings:
 -------------
 Example:
 ```yaml
-action: true
+action: delete
 ```
