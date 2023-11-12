@@ -1,5 +1,5 @@
 * __Parent__:
-  * [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml)
+    * [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml)
 -------------
 * __Description__
 ```yaml
