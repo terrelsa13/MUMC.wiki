@@ -1,4 +1,4 @@
-[Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree)
+* [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree)
 -------------
 * __Description__
 ```bash
