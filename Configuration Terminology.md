@@ -29,3 +29,9 @@
 * The ```users``` are the user accounts created on the Emby/Jellyfin media server.
 ## monitored user
 * A ```monitored user``` is a user selected during the initial MUMC setup process. Their accessible libraries will be what MUMC uses to find and delete [media_items](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology#media_item).
+
+###
+[Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) - See what each configuration option does and how to use them.
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

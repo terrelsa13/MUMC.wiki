@@ -48,6 +48,10 @@ sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
 ```
 cd /opt/MUMC && pip3 install -r requirements.txt
 ```
+
+##
+[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/MUMC/wiki/First-Run)
+
 ## Windows
 ### Install Latest Python Version:
 1. Python3.8 is the minimum required version
@@ -80,5 +84,12 @@ git clone https://github.com/terrelsa13/MUMC.git
 ```
 cd C:\Users\Zoomies\MUMC; pip3 install -r requirements.txt
 ```
+
+##
+[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/MUMC/wiki/First-Run)
+
 ## Docker
 ### tbd
+
+##
+[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/MUMC/wiki/First-Run)

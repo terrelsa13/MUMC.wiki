@@ -12,7 +12,18 @@ crontab -e
 ```
 23 1 * * 1 python3 /opt/mumc/mumc.py > /var/log/mumc.log 2>&1
 ```
+
+###
+[Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology)
+
 ## Windows
 * There are many pages online, [like this one](https://www.askpython.com/python/examples/execute-python-windows-task-scheduler), showing how to use the Windows Task Scheduler to run a Python script.
+
+###
+[Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology)
+
 ## Docker
 * tbd
+
+###
+[Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology)

@@ -9,3 +9,6 @@
   * [Minimum Episodes vs Minium Played Episodes](https://github.com/terrelsa13/MUMC/wiki/Minimum-Episodes-vs-Minium-Played-Episodes)
   * [Command-Line Options](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options)
   * [Known Limitations](https://github.com/terrelsa13/MUMC/wiki/Known-Limitations)
+
+###
+[Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) - See what each configuration option does and how to use them.
