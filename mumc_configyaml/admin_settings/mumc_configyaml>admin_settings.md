@@ -14,7 +14,7 @@ admin_settings: dictionary
 -------------
 * __Children__:
   * [server](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server)
-  * [behavior]()
-  * [users]()
-  * [api_controls]()
+  * [behavior](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior)
+  * [users](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users)
+  * [api_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls)
   * [cache](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-cache)
