@@ -2,7 +2,7 @@
   * [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree)
 -------------
 * __Description__
-```yaml
+```bash
 /path/to/MUMC/mumc_config.yaml
 ```
 * MUMC creates this configuration file the first time it runs.
