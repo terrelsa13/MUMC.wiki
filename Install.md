@@ -90,7 +90,7 @@ cd C:\Users\Zoomies\MUMC; pip3 install -r requirements.txt
 
 ## Docker
 ```bash
-docker pull ghcr.io/terrelsa13/MUMC:latest
+docker pull ghcr.io/terrelsa13/mumc:latest
 ```
 
 ##
