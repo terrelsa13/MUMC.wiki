@@ -17,7 +17,7 @@ python3 /opt/MUMC/mumc.py
 C:\Users\Zoomies\AppData\Local\Programs\Python\Python3x C:\Users\Zoomies\MUMC\mumc.py
 ```
    * Replace 'Zoomies' with your username
-   * Replace 'Python3x' with the Python3 version installed (i.e. Python3.8 or Python3.12)
+   * Replace 'Python3x' with the Python3 version installed (i.e. Python3.8 - Python3.12)
 4. First time the script is run, it will walk through creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
 
 ###

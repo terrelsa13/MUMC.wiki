@@ -89,7 +89,9 @@ cd C:\Users\Zoomies\MUMC; pip3 install -r requirements.txt
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/MUMC/wiki/First-Run)
 
 ## Docker
-### tbd
+```bash
+docker pull ghcr.io/terrelsa13/MUMC:latest
+```
 
 ##
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/MUMC/wiki/First-Run)
