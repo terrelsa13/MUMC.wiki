@@ -94,4 +94,4 @@ docker pull ghcr.io/terrelsa13/MUMC:latest
 ```
 
 ##
-[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/MUMC/wiki/First-Run)
+[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run)
