@@ -12,14 +12,14 @@ admin_settings:
   * The delay between original query and the first retry is always 1 second
     * This should be enough to resolve most failed initial query attempts
   * The delay will double with each query attempt after the first retry
-  * Delay between the orginal query and retry #1 is (2^0): 1 second
-  * Delay between retry #1 and retry #2 is (2^1): 2 seconds
-  * Delay between retry #2 and retry #3 is (2^2): 4 seconds
-  * Delay between retry #3 and retry #4 is (2^3): 8 seconds
-  * Delay between retry #4 and retry #5 is (2^4): 16 seconds
-  * Delay between retry #5 and retry #6 is (2^5): 32 seconds
+  * Delay between the orginal query and retry #1 is (2<sup>0</sup>): 1 second
+  * Delay between retry #1 and retry #2 is (2<sup>1</sup>): 2 seconds
+  * Delay between retry #2 and retry #3 is (2<sup>2</sup>): 4 seconds
+  * Delay between retry #3 and retry #4 is (2<sup>3</sup>): 8 seconds
+  * Delay between retry #4 and retry #5 is (2<sup>4</sup>): 16 seconds
+  * Delay between retry #5 and retry #6 is (2<sup>5</sup>): 32 seconds
   * ...
-  * Delay between retry #15 and retry #16 is (2^15): 32768 seconds
+  * Delay between retry #15 and retry #16 is (2<sup>15</sup>): 32768 seconds
   * 0-16 - number of retry attempts
 
 -------------
