@@ -1,5 +1,5 @@
 * __Parent__
-  * [api_controls]()
+  * [api_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls)
 -------------
 * __Description__
 ```yaml

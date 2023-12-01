@@ -10,5 +10,5 @@ admin_settings:
 
 -------------
 * __Children__:
-  * [attempts]()
-  * [item_limit]()
+  * [attempts](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls-attempts)
+  * [item_limit](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls-item_limit)
