@@ -19,6 +19,8 @@ advanced_settings:
   4. ```whitelist```
   5. ```blacklist```
 * The ```conditional_behaviors``` have a priority as shown above; where ```favorite``` is the highest priority and ```blacklist``` is the lowest priority.
+* Setting ```whitelist``` to ```false``` will not query any favorited, whitetagged, or blacktagged media_items that are whitelisted.
+* Setting ```blacklist``` to ```false``` will not query any favorited, whitetagged, or blacktagged media_items that are blacklisted.
 
 -------------
 Example:
