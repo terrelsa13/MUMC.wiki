@@ -1,6 +1,6 @@
 ## The Dangers Of Ill-Thought-Out filter_statements.
 
-* You are **SOLEY RESPONSIBLE** if you misconfigure your [filter_statements]() and delete large portions of your library.
+* You are **SOLEY RESPONSIBLE** if you misconfigure your filter_statements and delete large portions of your library.
 
 * It is recommended to keep ```REMOVE_FILES: false``` until you are certain MUMC is configured exactly as you want it to be.
 
@@ -8,7 +8,7 @@
 
 #### !!!DANGEROUS filter_statement Examples Below; BEWARE!!!
 
-* What you **_NEVER_** want to do is to set the ```condition_days:``` for a _created_ [filter_statememt]() to a low value.
+* What you **_NEVER_** want to do is to set the ```condition_days:``` for a _created_ filter_statement to a low value.
 
 * Doing this **WILL delete MOST if not ALL** of your library.
 
@@ -32,7 +32,7 @@
   - ```condition_days: 3```
   - ...
 
-For _created_ [filter_statememts](), **ALWAYS** use a high value for ```condition_days:```
+For _created_ filter_statements, **ALWAYS** use a high value for ```condition_days:```
 
 ## Implied negative filter_statement count
 

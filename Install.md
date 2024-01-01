@@ -1,4 +1,6 @@
 ## Linux
+- It is assumed your user has ability to execute commands using ```sudo```.
+  - If not, your system administrator will need to perform the install.
 ### Check Python Version:
 1. Python3.8 is the minimum required version
 2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
@@ -22,12 +24,15 @@ pip3 -V
 ### Install Python3-pip
 1. There are numerous pages online, [like this one](https://linuxconfig.org/install-pip-on-linux) and [this one](https://pip.pypa.io/en/stable/installation/), showing how to install pip
 ### Install git
-1. In a terminal window type the following command:
-```bash
-sudo apt update && sudo apt install git -y
-```
-   * You can also select your OS and follow ```git```'s installation [instructions](https://git-scm.com/downloads).
+* You can also select your OS and follow ```git```'s installation [instructions](https://git-scm.com/downloads).
+* Or perform the step below
+   1. In a terminal window type the following command:
+   ```bash
+   sudo apt update && sudo apt install git -y
+   ```
 ### Clone MUMC Repo
+* The example will install **MUMC** to the ```/opt/MUMC``` directory.
+   * **MUMC** may be installed to a different directory if desired.
 1. In a terminal window type the following command:
 ```bash
 cd /opt && sudo git clone https://github.com/terrelsa13/MUMC.git
@@ -40,8 +45,8 @@ sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
 ### Installing MUMC Dependencies
 1. MUMC requires the following Python3 packages:
    * ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log``` [issue#86](https://github.com/terrelsa13/MUMC/issues/86)
-   * ```python_dateutil``` - Needed for played and created date comparisons
    * ```PyYAML``` - Needed for parsing the ```mumc_config.yaml``` file
+   * ```python_dateutil``` - Needed for played and created date comparisons
    * ```six``` - Used by ```python_dateutil```
 2. These can be installed by using the ```requirements.txt``` in the ```/opt/MUMC``` directory
 3. In a terminal window type the following command: 
@@ -55,7 +60,7 @@ cd /opt/MUMC && pip3 install -r requirements.txt
 ## Windows
 ### Install Latest Python Version:
 1. Python3.8 is the minimum required version
-2. Download the lastest version from the (Python website)[https://realpython.com/installing-python/].
+2. Download the lastest version from the [Python website](https://realpython.com/installing-python/).
 3. Run the installer.
    * **Unselect** 'Add python.exe to PATH'.
 4. Take note of where this version of Python will be installed.
@@ -72,17 +77,17 @@ cd /opt/MUMC && pip3 install -r requirements.txt
 ```shell
 git clone https://github.com/terrelsa13/MUMC.git
 ```
-5. Once the clone is completed, navigate to ```C:\Users\Zoomies\MUMC``` (_Zoomies_ is the username. Your username will likely be different.)
+5. Once the clone is completed, navigate to ```C:\Users\[your_user_name]\MUMC``` ([your_user_name] is the username you are logged in as.)
 ### Installing MUMC Dependencies
 1. MUMC requires the following Python3 packages:
    * ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log``` [issue#86](https://github.com/terrelsa13/MUMC/issues/86)
-   * ```python_dateutil``` - Needed for played and created date comparisons
    * ```PyYAML``` - Needed for parsing the ```mumc_config.yaml``` file
+   * ```python_dateutil``` - Needed for played and created date comparisons
    * ```six``` - Used by ```python_dateutil```
 2. These can be installed by using the ```requirements.txt``` in the ```C:\Users\Zoomies\MUMC``` directory
-3. In a terminal window type the following command: 
+3. In a shell window type the following command: 
 ```shell
-cd C:\Users\Zoomies\MUMC; pip3 install -r requirements.txt
+cd C:\Users\\\[your_user_name\]\\MUMC; pip3 install -r requirements.txt
 ```
 
 ##

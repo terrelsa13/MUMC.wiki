@@ -30,34 +30,36 @@ advance_settings:
 -------------
 
 ```user_conditional``` is either:
-- all - Every [monitored_user]() meets the [conditional_behavior]() for the [media_item]()
-- any - One or more [monitored_users]() meet the [conditional_behavior]() for the [media_item]()
+- all
+  - Every monitored_user meets the conditional_behavior for the media_item
+- any
+  - One or more monitored_users meet the conditional_behavior for the media_item
 
 -------------
 
 ```played_conditional``` can be one of the following:
 - all_all
-  - Every [monitored_user]() meets the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
+  - Every monitored_user meets the ```count``` and ```count equality``` of both the played filter_statement and created filter_statement
 - any_any
-  - One or more [monitored_users]() meet the ```count``` and ```count equality``` of either the played [filter_statement]() or created [filter_statement]()
+  - One or more monitored_users meet the ```count``` and ```count equality``` of either the played filter_statement or created filter_statement
 - all_any
-  - Every [monitored user]() meets the ```count``` and ```count equality``` of either the played [filter_statement]() or created [filter_statement]()
+  - Every monitored_user meets the ```count``` and ```count equality``` of either the played filter_statement or created filter_statement
 - any_all
-  - One or more [monitored_users]() meet the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
+  - One or more monitored_users meet the ```count``` and ```count equality``` of both the played filter_statement and created filter_statement
 - all_played
-  - Every [monitored_user]() meets the ```count``` and ```count equality``` of the played [filter_statement]()
-  - Ignore the ```count``` and ```count equality``` of the created [filter_statement]()
+  - Every monitored_user meets the ```count``` and ```count equality``` of the played filter_statement
+  - Ignore the ```count``` and ```count equality``` of the created filter_statement
 - any_played
-  - One or more [monitored_users]() meet the ```count``` and ```count equality``` of the played [filter_statement]()
-  - Ignore the ```count``` and ```count equality``` of the created [filter_statement]()
+  - One or more monitored_users meet the ```count``` and ```count equality``` of the played filter_statement
+  - Ignore the ```count``` and ```count equality``` of the created filter_statement
 - all_created
-  - Every [monitored_user]() meets the ```count``` and ```count equality``` of the created [filter_statement]()
-  - Ignore the ```count``` and ```count equality``` of the played [filter_statement]()
+  - Every monitored_user meets the ```count``` and ```count equality``` of the created filter_statement
+  - Ignore the ```count``` and ```count equality``` of the played filter_statement
 - any_created
-  - One or more [monitored_users]() meet the ```count``` and ```count equality``` of the created [filter_statement]()
-  - Ignore the ```count``` and ```count equality``` of the played [filter_statement]()
+  - One or more monitored_users meet the ```count``` and ```count equality``` of the created filter_statement
+  - Ignore the ```count``` and ```count equality``` of the played filter_statement
 - ignore
-  - Ignore the ```count``` and ```count equality``` of both the played [filter_statement]() and created [filter_statement]()
+  - Ignore the ```count``` and ```count equality``` of both the played filter_statement and created filter_statement
 
 
 ## Evaluation

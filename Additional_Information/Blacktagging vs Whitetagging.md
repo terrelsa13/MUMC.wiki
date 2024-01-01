@@ -3,7 +3,7 @@
   - blacktags entered during setup are global and apply to all [media_types]()
   - whitetags entered during setup are global and apply to all [media_types]()
   - The same tag cannot be used for both a blacktag and a whitetag
-  - Backslash '\' is not an allowed character
+  - Backslash '\\' is not an allowed character
 
 ```yaml
 advanced_settings:

@@ -122,16 +122,16 @@ else
 
 ## Usage
 
-- [media_items]() returned from the query are evaluated to find the following:
-  - **True** or **False**: Was the [media_item]() played at least 'played ```condition_days```' ago?
-  - **True** or **False**: Does the [media_item]() meet the 'played ```count_equality```' and 'played ```count```'?
-    - If both are **True** the [media_item]() is added to the 'delete_the_played_items_list'
-  - **True** or **False**: Was the [media_item]() created at least 'created ```condition_days```' ago?
-  - **True** or **False**: Does the [media_item]() meet the 'created ```count_equality```' and 'created ```count```'?
-    - If both are **True** the [media_item]() is added to the 'delete_the_created_items_list'
+- media_items returned from the query are evaluated to find the following:
+  - **True** or **False**: Was the media_item played at least 'played ```condition_days```' ago?
+  - **True** or **False**: Does the media_item meet the 'played ```count_equality```' and 'played ```count```'?
+    - If both are **True** the media_item is added to the 'delete_the_played_items_list'
+  - **True** or **False**: Was the media_item created at least 'created ```condition_days```' ago?
+  - **True** or **False**: Does the media_item meet the 'created ```count_equality```' and 'created ```count```'?
+    - If both are **True** the media_item is added to the 'delete_the_created_items_list'
 
 - During post-processing:
   - When ```behavioral_control: true```
-     - Merge the 'delete_the_created_items_list' into the 'delete_the_played_items_list' **before** [behavioral_statements]() are evaluated.
+     - Merge the 'delete_the_created_items_list' into the 'delete_the_played_items_list' **before** behavioral_statements are evaluated.
   - When ```behavioral_control: false```
-     - Merge the 'delete_the_created_items_list' into the 'delete_the_played_items_list' **after** [behavioral_statements]() are evaluated.
+     - Merge the 'delete_the_created_items_list' into the 'delete_the_played_items_list' **after** behavioral_statements are evaluated.

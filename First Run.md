@@ -5,10 +5,11 @@
 ```
 python3 /opt/MUMC/mumc.py
 ```
+4. First time the script is run, it will walk through creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
+
 ###
 [Run MUMC automatically](https://github.com/terrelsa13/MUMC/wiki/Scheduled-Run)
 
-4. First time the script is run, it will walk through creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
 ## Windows
 1. See the [Windows Install](https://github.com/terrelsa13/MUMC/wiki/Install#windows) if MUMC has not been installed.
 2. Open a terminal window by selecting the **START** button, typing in ``cmd``, and pressing ```enter```.
