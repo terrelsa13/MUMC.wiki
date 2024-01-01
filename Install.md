@@ -77,17 +77,18 @@ cd /opt/MUMC && pip3 install -r requirements.txt
 ```shell
 git clone https://github.com/terrelsa13/MUMC.git
 ```
-5. Once the clone is completed, navigate to ```C:\Users\[your_user_name]\MUMC``` ([your_user_name] is the username you are logged in as.)
+5. Once the clone is completed, navigate to ```C:\Users\[your_user_name]\MUMC```
+   * ([your_user_name] is the username you are logged in as.)
 ### Installing MUMC Dependencies
 1. MUMC requires the following Python3 packages:
    * ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log``` [issue#86](https://github.com/terrelsa13/MUMC/issues/86)
    * ```PyYAML``` - Needed for parsing the ```mumc_config.yaml``` file
    * ```python_dateutil``` - Needed for played and created date comparisons
    * ```six``` - Used by ```python_dateutil```
-2. These can be installed by using the ```requirements.txt``` in the ```C:\Users\Zoomies\MUMC``` directory
+2. These can be installed by using the ```requirements.txt``` in the ```C:\Users\[your_user_name]\MUMC``` directory
 3. In a shell window type the following command: 
 ```shell
-cd C:\Users\\\[your_user_name\]\\MUMC; pip3 install -r requirements.txt
+cd C:\Users\[your_user_name]\MUMC; pip3 install -r requirements.txt
 ```
 
 ##
