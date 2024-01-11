@@ -27,7 +27,7 @@ Example:
 ```yaml
 favorited: true
 whitetagged: false
-blacktagged: false
+blacktagged: true
 whitelisted: false
 blacklisted: true
 ```
