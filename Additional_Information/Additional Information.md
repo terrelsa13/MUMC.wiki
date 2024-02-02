@@ -1,5 +1,6 @@
 * [Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information)
   * [OS Permissions](https://github.com/terrelsa13/MUMC/wiki/OS-Permissions)
+  * [User And Library Builder](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder)
   * [Played And Created Filter Statement Breakdown](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown)
   * [Dangerous Filter Statements](https://github.com/terrelsa13/MUMC/wiki/Dangerous-Filter-Statements)
   * [Behavioral Statement Breakdown](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown)

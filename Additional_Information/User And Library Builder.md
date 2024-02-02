@@ -1,0 +1,16 @@
+## Description
+* Specify to select users and/or libraries will be selected during creation/editing of the configuration file.
+* There are 3 possible options
+
+```
+0 - Select users and libraries.
+    Select specific users and the specific libraries to be blacklisted/whitelisted for each user.
+1 - Select users only.
+    Selected users will have all libraries blacklisted/whitelisted according to their access policy.
+2 - Select libraries only.
+    Selected libraries will be blacklisted/whitelisted for all users according to their access policy.
+```
+
+## Notes
+* When option 0 is selected, users will only show libraries associated to them according to their library access policy set in the GUI.
+* When options 1 or 2 are selected, users will only have libraries associated to them according to their library access policy set in the GUI.
