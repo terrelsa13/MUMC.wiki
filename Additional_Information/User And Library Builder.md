@@ -1,5 +1,5 @@
 ## Description
-* Specify to select users and/or libraries will be selected during creation/editing of the configuration file.
+* Specify how users and/or libraries will be selected during creation/editing of the configuration file.
 * There are 3 possible options
 
 ```
