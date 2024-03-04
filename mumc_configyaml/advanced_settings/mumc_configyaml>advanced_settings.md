@@ -9,8 +9,8 @@ advanced_settings: dictionary
 
 -------------
 * __Children__
-  * [filter_statments](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements)
-  * [behavioral_statments](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements)
+  * [filter_statements](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements)
+  * [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-behavioral_statements)
   * [whitetags](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-whitetags)
   * [blacktags](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-blacktags)
   * [delete_empty_folders](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-delete_empty_folders)
