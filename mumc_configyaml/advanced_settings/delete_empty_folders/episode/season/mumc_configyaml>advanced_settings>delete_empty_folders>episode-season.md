@@ -1,5 +1,5 @@
 * __Parent__:
-  * [advanced_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-delete_empty_folders-episode)
+  * [episode](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-delete_empty_folders-episode)
 -------------
 * __Description__
 ```yaml
