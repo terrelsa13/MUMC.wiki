@@ -19,3 +19,65 @@
 - During the **querying** of media_items for each user; a best guess delete or keep state is shown for the specific user.
 - The **true** delete or keep state of a media_item cannot be known during the **querying** of media_items for each user.
 - During post-processing is when each media_items goes through [behavioral_controls]() and the **true** delete or keep state is determined using data from all specified users.
+
+## Library Permissions vs Sub-Folder Permissions
+- Both Emby and Jellyfin allow libraries to include multiple sub-folders.
+- Both Emby and Jellfyin allow assigning individual users access to individual libraries.
+- Emby allows assigning individual users access to individual sub-folders within libraries.
+- Jellyfin does not allow assigning individual users access to individual sub-folders within libraries.
+
+When setting up and editing the `MUMC_config.yaml`, there are [3 options](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder#description) for how users and libraries will be selected. When the option `2 - Select libraries only` is chosen for a Jellyfin server, MUMC automatically links sub-folders within the same library together. (i.e. Selecting one sub-folder will select all sub-folders with the same library Id.)
+
+[Issue #105](https://github.com/terrelsa13/MUMC/issues/105#issuecomment-2058033007)
+
+#### Example Library Structure
+- **Movie Library**
+   - /path/to/folder/movies1
+   - /path/to/folder/movies2
+- **TV Library**
+   - /path/to/folder/tv_shows1
+   - /path/to/folder/tv_shows2
+
+#### Example Emby User Access Assignment
+- **User0**
+  - [x] **Movie Library**
+      - [x] /path/to/folder/movies1
+      - [x] /path/to/folder/movies2
+  - [x] **TV Library**
+      - [x] /path/to/folder/tv_shows1
+      - [x] /path/to/folder/tv_shows2
+- **User1**
+  - [x] **Movie Library**
+      - [x] /path/to/folder/movies1
+      - [ ] /path/to/folder/movies2
+  - [x] **TV Library**
+      - [x] /path/to/folder/tv_shows1
+      - [ ] /path/to/folder/tv_shows2
+- **User2**
+  - [x] **Movie Library**
+      - [ ] /path/to/folder/movies1
+      - [x] /path/to/folder/movies2
+  - [x] **TV Library**
+      - [ ] /path/to/folder/tv_shows1
+      - [x] /path/to/folder/tv_shows2
+- **User3**
+  - [ ] **Movie Library**
+      - [ ] /path/to/folder/movies1
+      - [ ] /path/to/folder/movies2
+  - [ ] **TV Library**
+      - [ ] /path/to/folder/tv_shows1
+      - [ ] /path/to/folder/tv_shows2
+
+#### Example Jellyfin User Access Assignment
+- **User0**
+  - [x] **Movie Library**
+  - [x] **TV Library**
+- **User1**
+  - [x] **Movie Library**
+  - [ ] **TV Library**
+- **User2**
+  - [ ] **Movie Library**
+  - [x] **TV Library**
+- **User3**
+  - [ ] **Movie Library**
+  - [ ] **TV Library**

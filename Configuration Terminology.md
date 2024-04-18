@@ -5,7 +5,7 @@
   * ```audio```
 * Jellyfin has a fourth media_type:
   * ```audiobooks```
-* Emby also supports the ```audiobooks``` ```media_type``` but classifies them as ```audio```.
+  * Emby also supports the ```audiobooks``` ```media_type``` but classifies them as ```audio```.
 ## media_item
 * A ```media_item``` is considered a single ```media_type``` file.
   * A single ```movie``` is considered a ```media_item```.

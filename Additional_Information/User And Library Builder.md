@@ -14,3 +14,8 @@
 ## Notes
 * When option 0 is selected, users will only show libraries associated to them according to their library access policy set in the GUI.
 * When options 1 or 2 are selected, users will only have libraries associated to them according to their library access policy set in the GUI.
+* Option 2:
+   * Emby allows assigning individual sub-folders to individual users.
+   * Jellyfin only allows assigning individual libraries to individual users.
+      * A user either has access to all sub-folders within a library OR access to none of the sub-folders within a library.
+      * See [Library Permissions vs Sub-Folder Permissions](https://github.com/terrelsa13/MUMC/wiki/Library-Permissions-vs-Sub-Folder-Permissions#description)
