@@ -1,5 +1,5 @@
 ## Description
-- Specify the [action]() MUMC will take when a ```behavioral_statement``` is evaluated.
+- Specify the ```action``` MUMC will take when a ```behavioral_statement``` is evaluated.
 
 ```yaml
 advance_settings:
@@ -21,13 +21,13 @@ advance_settings:
 - whitelist
 - blacklist
 
--------------
+##
 
 ```action``` is either:
 - delete
 - keep
 
--------------
+##
 
 ```user_conditional``` is either:
 - all
@@ -35,7 +35,7 @@ advance_settings:
 - any
   - One or more monitored_users meet the conditional_behavior for the media_item
 
--------------
+##
 
 ```played_conditional``` can be one of the following:
 - all_all
@@ -61,248 +61,307 @@ advance_settings:
 - ignore
   - Ignore the ```count``` and ```count equality``` of both the played filter_statement and created filter_statement
 
+##
+
+```action_control``` can be the following:
+- 0 : No action taken on True; No action taken on False **(disabled)**
+- 1 : No action taken on True; Action taken on False
+- 2 : No action taken on True; Opposite action taken on False
+- 3 : Action taken on True; No action taken on False **(recommended)**
+- 4 : Action taken on True; Action taken on False
+- 5 : Action taken on True; Opposite action taken on False **(recommended)**
+- 6 : Opposite action taken on True; No action taken on False
+- 7 : Opposite action taken on True; Action taken on False
+- 8 : Opposite action taken on True; Opposite action taken on False
 
 ## Evaluation
 ```
 BehavioralControl = (user_conditional and played_conditional)
 ```
 
-
 ## Usage
-- When action is **delete**, BehavioralControl is **true**, and action_control: 0
-  - No action taken on True; No action taken on False (disabled)
+- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **0**
+  - **No action taken on True**; No action taken on False (disabled)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **true**, and action_control: 1
-  - No action taken on True; Action taken on False
+- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **1**
+  - **No action taken on True**; Action taken on False
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **true**, and action_control: 2
-  - No action taken on True; Opposite action taken on False
+- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **2**
+  - **No action taken on True**; Opposite action taken on False
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **true**, and action_control: 3
-  - Action taken on True; No action taken on False (recommended)
-    - media_item is added to the delete list
+- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **3**
+  - **Action taken on True**; No action taken on False (recommended)
+    - Action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will be added the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **true**, and action_control: 4
-  - Action taken on True; Action taken on False
-    - media_item is added to the delete list
+- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **4**
+  - **Action taken on True**; Action taken on False
+    - Action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **true**, and action_control: 5
-  - Action taken on True; Opposite action taken on False (recommended)
-    - media_item is added to the delete list
+- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **5**
+  - **Action taken on True**; Opposite action taken on False (recommended)
+    - Action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **true**, and action_control: 6
-  - Opposite action taken on True; No action taken on False
-    - media_item is removed from the delete list
+- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **6**
+  - **Opposite action taken on True**; No action taken on False
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **true**, and action_control: 7
-  - Opposite action taken on True; Action taken on False
-    - media_item is removed from the delete list
+- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **7**
+  - **Opposite action taken on True**; Action taken on False
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **true**, and action_control: 8
-  - Opposite action taken on True; Opposite action taken on False
-    - media_item is removed from the delete list
+- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **8**
+  - **Opposite action taken on True**; Opposite action taken on False
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
-  -------------
+##
 
-- When action is **delete**, BehavioralControl is **false**, and action_control: 0
-  - No action taken on True; No action taken on False (disabled)
+- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **0**
+  - No action taken on True; **No action taken on False** (disabled)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **false**, and action_control: 1
-  - No action taken on True; Action taken on False
-    - media_item is added to the delete list
+- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **1**
+  - No action taken on True; **Action taken on False**
+    - Action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will be added to he delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **false**, and action_control: 2
-  - No action taken on True; Opposite action taken on False
-    - media_item is removed from the delete list
+- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **2**
+  - No action taken on True; **Opposite action taken on False**
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **false**, and action_control: 3
-  - Action taken on True; No action taken on False (recommended)
+- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **3**
+  - Action taken on True; **No action taken on False** (recommended)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **false**, and action_control: 4
-  - Action taken on True; Action taken on False
-    - media_item is added to the delete list
+- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **4**
+  - Action taken on True; **Action taken on False**
+    - Action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will be added to the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **false**, and action_control: 5
-  - Action taken on True; Opposite action taken on False (recommended)
-    - media_item is removed from the delete list
+- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **5**
+  - Action taken on True; **Opposite action taken on False** (recommended)
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **false**, and action_control: 6
-  - Opposite action taken on True; No action taken on False
+- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **6**
+  - Opposite action taken on True; **No action taken on False**
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **false**, and action_control: 7
-  - Opposite action taken on True; Action taken on False
-    - media_item is added to the delete list
+- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **7**
+  - Opposite action taken on True; **Action taken on False**
+    - Action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will be added to the delete list
 
--------------
+##
 
-- When action is **delete**, BehavioralControl is **false**, and action_control: 8
-  - Opposite action taken on True; Opposite action taken on False
-    - media_item is removed from the delete list
+- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **8**
+  - Opposite action taken on True; **Opposite action taken on False**
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
-  -------------
+##
 
-- When action is **keep**, BehavioralControl is **true**, and action_control: 0
-  - No action taken on True; No action taken on False (disabled)
+- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **0**
+  - **No action taken on True**; No action taken on False (disabled)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **true**, and action_control: 1
-  - No action taken on True; Action taken on False
+- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **1**
+  - **No action taken on True**; Action taken on False
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **true**, and action_control: 2
-  - No action taken on True; Opposite action taken on False
+- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **2**
+  - **No action taken on True**; Opposite action taken on False
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **true**, and action_control: 3
-  - Action taken on True; No action taken on False (recommended)
-    - media_item is removed from the delete list
+- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **3**
+  - **Action taken on True**; No action taken on False (recommended)
+    - Action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **true**, and action_control: 4
-  - Action taken on True; Action taken on False
-    - media_item is removed from the delete list
+- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **4**
+  - **Action taken on True**; Action taken on False
+    - Action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **true**, and action_control: 5
-  - Action taken on True; Opposite action taken on False (recommended)
-    - media_item is removed from the delete list
+- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **5**
+  - **Action taken on True**; Opposite action taken on False (recommended)
+    - Action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **true**, and action_control: 6
-  - Opposite action taken on True; No action taken on False
-    - media_item is added to the delete list
+- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **6**
+  - **Opposite action taken on True**; No action taken on False
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will be added to the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **true**, and action_control: 7
-  - Opposite action taken on True; Action taken on False
-    - media_item is added to the delete list
+- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **7**
+  - **Opposite action taken on True**; Action taken on False
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will be added to the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **true**, and action_control: 8
-  - Opposite action taken on True; Opposite action taken on False
-    - media_item is added to the delete list
+- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **8**
+  - **Opposite action taken on True**; Opposite action taken on False
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will be added to the delete list
 
-  -------------
+##
 
-- When action is **keep**, BehavioralControl is **false**, and action_control: 0
-  - No action taken on True; No action taken on False (disabled)
+- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **0**
+  - No action taken on True; **No action taken on False** (disabled)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **false**, and action_control: 1
-  - No action taken on True; Action taken on False
-    - media_item is removed from the delete list
+- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **1**
+  - No action taken on True; **Action taken on False**
+    - Action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **false**, and action_control: 2
-  - No action taken on True; Opposite action taken on False
-    - media_item is added to the delete list
+- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **2**
+  - No action taken on True; **Opposite action taken on False**
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will be added to the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **false**, and action_control: 3
-  - Action taken on True; No action taken on False (recommended)
+- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **3**
+  - Action taken on True; **No action taken on False** (recommended)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **false**, and action_control: 4
-  - Action taken on True; Action taken on False
-    - media_item is removed from the delete list
+- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **4**
+  - Action taken on True; **Action taken on False**
+    - Action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **false**, and action_control: 5
-  - Action taken on True; Opposite action taken on False (recommended)
-    - media_item is added to the delete list
+- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **5**
+  - Action taken on True; **Opposite action taken on False** (recommended)
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will be added to the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **false**, and action_control: 6
-  - Opposite action taken on True; No action taken on False
+- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **6**
+  - Opposite action taken on True; **No action taken on False**
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **false**, and action_control: 7
-  - Opposite action taken on True; Action taken on False
-    - media_item is removed from the delete list
+- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **7**
+  - Opposite action taken on True; **Action taken on False**
+    - Action taken on media_item
+      - If media_item is in the delete list; it will be removed from the delete list
+      - If media_item is not in the delete list; it will remain not in the delete list
 
--------------
+##
 
-- When action is **keep**, BehavioralControl is **false**, and action_control: 8
-  - Opposite action taken on True; Opposite action taken on False
-    - media_item is added to the delete list
+- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **8**
+  - Opposite action taken on True; **Opposite action taken on False**
+    - Opposite action taken on media_item
+      - If media_item is in the delete list; it will remain in the delete list
+      - If media_item is not in the delete list; it will be added to the delete list

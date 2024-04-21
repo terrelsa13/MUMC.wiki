@@ -1,4 +1,6 @@
-## Linux
+
+##
+# Linux
 - It is assumed your user has ability to execute commands using ```sudo```.
   - If not, your system administrator will need to perform the install.
 ### Check Python Version:
@@ -54,10 +56,11 @@ sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
 cd /opt/MUMC && pip3 install -r requirements.txt
 ```
 
-##
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/MUMC/wiki/First-Run)
 
-## Windows
+##
+##
+# Windows
 ### Install Latest Python Version:
 1. Python3.8 is the minimum required version
 2. Download the lastest version from the [Python website](https://realpython.com/installing-python/).
@@ -86,18 +89,19 @@ git clone https://github.com/terrelsa13/MUMC.git
    * ```python_dateutil``` - Needed for played and created date comparisons
    * ```six``` - Used by ```python_dateutil```
 2. These can be installed by using the ```requirements.txt``` in the ```C:\Users\[your_user_name]\MUMC``` directory
-3. In a shell window type the following command: 
+3. In a PowerShell window type the following command: 
 ```shell
 cd C:\Users\[your_user_name]\MUMC; pip3 install -r requirements.txt
 ```
 
-##
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/MUMC/wiki/First-Run)
 
-## Docker
+##
+##
+# Docker
 ```bash
 docker pull ghcr.io/terrelsa13/mumc:latest
 ```
 
-##
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run)
+##
