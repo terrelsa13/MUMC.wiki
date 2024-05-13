@@ -8,7 +8,7 @@ advanced_settings:
     media_type:
       keep: dictionary
 ```
-* Suppress and/or format the different console keep outputs.
+* Suppress and/or format the different **console** ```keep``` **media_type** outputs.
 
 -------------
 * __Children__:

@@ -9,9 +9,9 @@ advanced_settings:
       conditional_behavior:
         action: string
 ```
-* Action : Specify which action should be taken when (user_conditional ```and``` played_conditional) is True.
-  * delete - Delete media_item
-  * keep - Do NOT delete media_item
+* ```Action``` : Specify which ```action``` should be taken when (**user_conditional** ```and``` **played_conditional**) is True.
+  * **delete** - Delete media_item
+  * **keep** - Do NOT delete media_item
 
 -------------
 Example:

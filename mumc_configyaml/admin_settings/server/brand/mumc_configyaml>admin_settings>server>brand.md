@@ -7,9 +7,9 @@ admin_settings:
   server:
     brand: string
 ```
-* Which media server is this?
-  * emby - [https://emby.media/](https://emby.media/)
-  * jellyfin - [https://jellyfin.org/](https://jellyfin.org/)
+* Which media server ```brand``` is this?
+  * [Emby](https://emby.media/)
+  * [Jellyfin](https://jellyfin.org/)
 
 -------------
 Example:

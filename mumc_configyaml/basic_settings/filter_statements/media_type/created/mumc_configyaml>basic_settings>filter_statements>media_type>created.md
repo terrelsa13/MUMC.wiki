@@ -8,7 +8,7 @@ basic_settings:
     media_type:
       created: dictionary
 ```
-A created type filter_statement is a simple way to tell MUMC how to query the media server for media_items based on their created date.
+A ```created``` type **filter_statement** is a simple way to tell MUMC how to query the media server for media_items based on their ```created``` date.
 
 -------------
 * __Children__:

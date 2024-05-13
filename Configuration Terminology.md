@@ -3,9 +3,9 @@
   * ```episodes```
   * ```movies```
   * ```audio```
-* Jellyfin has a fourth media_type:
+* Jellyfin has a fourth ```media_type```:
   * ```audiobooks```
-  * Emby also supports the ```audiobooks``` ```media_type``` but classifies them as ```audio```.
+* Emby also supports the ```audiobooks``` ```media_type``` but classifies them as ```audio```.
 ## media_item
 * A ```media_item``` is considered a single ```media_type``` file.
   * A single ```movie``` is considered a ```media_item```.
@@ -20,16 +20,17 @@
   4. ```whitelist```
   5. ```blacklist```
 * The ```conditional_behaviors``` have a priority as shown above; where ```favorite``` is the highest priority and ```blacklist``` is the lowest priority.
-## admin user
+## admin_user
 * The ```admin_user``` is needed to request an authentication key from the media server.
 * The ```admin_user``` needs to have the "Allow this user to manage the server" option enabled.
-* The recommendation is to create an ```admin_user``` separate from the regular ```users```.
+* The recommendation is to create an ```admin_user``` separate from the regular ```user```s.
   * Although this is posssible; it is not recommended the ```admin_user``` is also a regular ```user```.
   * The ```admin_user``` should only be used for actions requiring their escalated permissions.
 ## user
-* The ```users``` are the user accounts created on the Emby/Jellyfin media server.
-## monitored user
-* A ```monitored user``` is a user selected during the initial MUMC setup process. Their accessible libraries will be what MUMC uses to find and delete ```media_items```.
+* The ```user```s are the non-```admin_user``` accounts created on the Emby/Jellyfin media server.
+## monitored_user
+* A ```monitored user``` is a ```user``` selected during the initial MUMC setup process. Their accessible libraries will be what MUMC uses to find and delete ```media_item```s.
+* ```user``` and ```monitored_user``` are often used interchangeably.
 
 ###
 [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) - See what each configuration option does and how to use them.

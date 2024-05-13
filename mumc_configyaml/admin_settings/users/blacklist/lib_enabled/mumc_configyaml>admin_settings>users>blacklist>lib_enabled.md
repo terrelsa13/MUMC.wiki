@@ -8,9 +8,9 @@ admin_settings:
     blacklist:
       lib_enabled: boolean
 ```
-* A way to disable the specified library for a specific [monitored_user]()
-  * false - The specified library will not participate in [filter_statements]() or [behavioral_statements]() with respect to this user
-  * true - The specified library will participate in [filter_statements]() and [behavioral_statements]() with respect to this user
+* A way to enable/disable the specified library for a specific monitored_user
+  * **false** - The specified library will **not** participate in filter_statements or behavioral_statements with respect to this user
+  * **true** - The specified library will participate in filter_statements and behavioral_statements with respect to this user
 
 -------------
 Example:

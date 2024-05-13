@@ -8,7 +8,7 @@ advanced_settings:
     warnings:
       script: dictionary
 ```
-* Suppress and/or format the different console script warning outputs.
+* Suppress and/or format the different **console** ```script``` **warning** outputs.
 
 -------------
 * __Children__:

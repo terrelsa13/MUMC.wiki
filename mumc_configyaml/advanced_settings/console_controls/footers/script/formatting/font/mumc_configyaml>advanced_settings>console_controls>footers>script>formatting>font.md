@@ -10,7 +10,7 @@ advanced_settings:
         formatting:
           font: dictionary
 ```
-* Format the console script footer output font.
+* **Format** the **console script footer** output ```font```.
 
 -------------
 * __Children__:

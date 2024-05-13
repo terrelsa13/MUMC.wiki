@@ -8,7 +8,7 @@ admin_settings:
     blacklist:
       path: string (or null)
 ```
-* Directory for the specified library folder as see by Emby/Jellfyin
+* ```path``` to the specified library folder as seen by Emby/Jellfyin
 
 -------------
 Example:

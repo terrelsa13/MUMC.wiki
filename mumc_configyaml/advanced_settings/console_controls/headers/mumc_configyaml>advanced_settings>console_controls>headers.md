@@ -7,7 +7,7 @@ advanced_settings:
   console_controls:
     headers: dictionary
 ```
-* Suppress and/or format the different console header outputs.
+* Suppress and/or format the different **console** ```header``` outputs.
 
 -------------
 * __Children__:

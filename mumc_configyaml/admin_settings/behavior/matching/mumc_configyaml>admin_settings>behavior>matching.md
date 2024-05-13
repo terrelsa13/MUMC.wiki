@@ -7,12 +7,12 @@ admin_settings:
   behavior:
     matching: string
 ```
-* Decide how the script will match media items to libraries
-  * byId - Media items will be matched to libraries using 'LibraryIds'
-  * byPath - Media items will be matched to libraries using 'Paths'
-  * byNetwork Path - Media items will be matched to libraries using 'NetworkPaths'
-* Filtering byPath requires network folders are **not** configured.
-* Filtering byNetworkPath requires network folders are configured.
+* Decide how the script will be ```matching``` media items to libraries
+  * **byId** - Media items will be matched to libraries using _LibraryIds_
+  * **byPath** - Media items will be matched to libraries using _Paths_
+  * **byNetworkPath** - Media items will be matched to libraries using _NetworkPaths_
+* Filtering **byPath** requires network folders are **not** configured.
+* Filtering **byNetworkPath** requires network folders are configured.
 
 -------------
 Example:

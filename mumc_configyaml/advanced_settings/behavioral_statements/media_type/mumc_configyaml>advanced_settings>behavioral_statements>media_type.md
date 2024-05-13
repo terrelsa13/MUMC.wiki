@@ -7,13 +7,13 @@ advanced_settings:
   behavioral_statements:
     media_type: dictionary
 ```
-* There are four different media_types:
-  * ```episodes```
-  * ```movies```
-  * ```audio```
-* Jellyfin has a fourth media_types:
-  * ```audiobooks```
-* Emby also supports the ```audiobooks``` media_types but classifies them as ```audio```.
+* There are four different ```media_type```s:
+  * **episodes**
+  * **movies**
+  * **audio**
+* Jellyfin has a fourth ```media_type```s:
+  * **audiobooks**
+* Emby also supports the **audiobooks** ```media_type```s but classifies them as **audio**.
 
 -------------
 * __Children__:

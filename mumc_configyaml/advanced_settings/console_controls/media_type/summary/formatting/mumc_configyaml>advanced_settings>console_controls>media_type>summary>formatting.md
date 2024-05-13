@@ -9,7 +9,7 @@ advanced_settings:
       summary:
         formatting: dictionary
 ```
-* Format the different console summary media_type outputs.
+* ```Format``` the different **console summary media_type** outputs.
 
 -------------
 * __Children__:

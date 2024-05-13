@@ -9,16 +9,16 @@ advanced_settings:
       conditional_behavior:
         action_control: integer
 ```
-* Action Control : Specify the action MUMC will take when user_conditional ```and``` played_conditional are ```true``` or ```false```
-  * 0 - No action taken on True; No action taken on False **(disabled)**
-  * 1 - No action taken on True; Action taken on False
-  * 2 - No action taken on True; Opposite action taken on False
-  * 3 - Action taken on True; No action taken on False **(recommended)**
-  * 4 - Action taken on True; Action taken on False
-  * 5 - Action taken on True; Opposite action taken on False **(recommended)**
-  * 6 - Opposite action taken on True; No action taken on False
-  * 7 - Opposite action taken on True; Action taken on False
-  * 8 - Opposite action taken on True; Opposite action taken on False
+* ```action_control``` : Specify the action MUMC will take when (**user_conditional** ```and``` **played_conditional**) is **true** or **false**
+  * **0** - No action taken on **True**; No action taken on **False** **(disabled)**
+  * **1** - No action taken on **True**; Action taken on **False**
+  * **2** - No action taken on **True**; Opposite action taken on **False**
+  * **3** - Action taken on **True**; No action taken on **False** **(recommended)**
+  * **4** - Action taken on **True**; Action taken on **False**
+  * **5** - Action taken on **True**; Opposite action taken on **False** **(recommended)**
+  * **6** - Opposite action taken on **True**; No action taken on **False**
+  * **7** - Opposite action taken on **True**; Action taken on **False**
+  * **8** - Opposite action taken on **True**; Opposite action taken on **False**
 
 -------------
 Example:

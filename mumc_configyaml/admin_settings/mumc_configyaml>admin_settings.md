@@ -5,11 +5,11 @@
 ```yaml
 admin_settings: dictionary
 ```
-* Configuration options not meant to be manually modified.
-* If these configuration option are not modified correctly, MUMC will fail to run.
-  * The only way to recover from a incorrectly modified configuration is to:
-    * Revert back to the way it was previously OR...
-    * Rebuild a new configuration
+#### These configuration options are **not** meant to be manually modified.
+* If these configuration option are modified incorrectly, MUMC will fail to run.
+* The only way to recover from a incorrectly modified configuration is to:
+  * Revert back to the way it was before modification OR...
+  * Rebuilding a new configuration
 
 -------------
 * __Children__:

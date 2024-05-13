@@ -9,26 +9,26 @@ advanced_settings:
       conditional_behavior:
         extra: dictionary
 ```
-* Only applies to ```favorited```
-* Extra : Allow additional ways to favorite a media_item.
-* Extras apply as follows:
-  * Movie
+* Only applies to **favorited**
+* **Extra** : Allow additional ways to **favorite** a media_item.
+* **Extras** apply as follows:
+  * **Movie**
     * genre
     * library_genre
-  * Episode
+  * **Episode**
     * genre
     * season_genre
     * series_genre
     * library_genre
     * studio_network
     * studio_network_genre
-  * Audio
+  * **Audio**
     * genre
     * album_genre
     * library_genre
     * track_artist
     * album_artist
-  * Audiobook
+  * **Audiobook**
     * genre
     * audiobook_genre
     * library_genre

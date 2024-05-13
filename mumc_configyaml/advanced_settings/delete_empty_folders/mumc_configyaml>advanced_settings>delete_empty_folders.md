@@ -7,9 +7,9 @@ advanced_settings:
   delete_empty_folders: dictionary
 ```
 * Decide which empty media folders to delete
-* "Empty" means the ```ChildCont``` attribute for the folder equals ```0```
-  * Only video file types (e.g. ```.mkv```, ```.avi```, ```.mov```, etc...) and folders are considered in ```ChildCount```
-  * Other file types (e.g. ```.jpg```, ```.nfo```, ```.srt```, etc...) are **NOT** considered in ```ChildCount```
+* "_Empty_" means the **ChildCount** attribute for the folder equals ```0```
+  * Only video file types (e.g. ```.mkv```, ```.avi```, ```.mov```, etc...) and folders are considered in **ChildCount**
+  * Other file types (e.g. ```.jpg```, ```.nfo```, ```.srt```, etc...) are **NOT** considered in **ChildCount**
     * These other files types will be deleted when the folder is deleted
 
 -------------

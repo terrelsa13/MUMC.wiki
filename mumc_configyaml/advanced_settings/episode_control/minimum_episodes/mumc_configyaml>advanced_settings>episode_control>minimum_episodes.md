@@ -8,9 +8,9 @@ advanced_settings:
     minimum_episodes: integer
 ```
 * Decide the minimum number of episodes to keep in all tv series'
-* This ignores the played and unplayed states of episodes
-  * 0 - Disable minimum episode limit
-  * 1-730500 - Episodes will be deleted based on filter_statements and behavioral_statements unless the number of episodes remaining are less than the chosen value
+* This ignores the **played** and **unplayed** states of episodes
+  * **0** - Disable ```minimum_episodes``` limit
+  * **1-730500** - Episodes will be deleted based on **filter_statements** and **behavioral_statements** unless the number of episodes remaining are less than the chosen value
 
 -------------
 Example:

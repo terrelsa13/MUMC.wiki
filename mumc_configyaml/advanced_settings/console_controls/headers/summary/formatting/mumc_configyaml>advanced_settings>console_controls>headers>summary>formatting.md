@@ -9,7 +9,7 @@ advanced_settings:
       summary:
         formatting: dictionary
 ```
-* Format the different console summary header outputs.
+* ```Format``` the different **console summary header** outputs.
 
 -------------
 * __Children__:

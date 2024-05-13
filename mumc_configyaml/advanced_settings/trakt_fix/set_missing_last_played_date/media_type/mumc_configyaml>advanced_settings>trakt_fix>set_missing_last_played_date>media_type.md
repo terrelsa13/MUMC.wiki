@@ -8,16 +8,16 @@ advanced_settings:
     set_missing_last_played_date:
       media_type: boolean
 ```
-* Choose which trakt imported [media_types]() will have the played date added.
+* Choose which **trakt** imported ```media_type```s will have the played date added.
   * The current date-time is used to populate the missing played date.
 
-* There are four different [media_types]():
-  * ```episodes```
-  * ```movies```
-  * ```audio```
-* Jellyfin has a fourth [media_types]():
-  * ```audiobooks```
-* Emby also supports the ```audiobooks``` [media_types]() but classifies them as ```audio```.
+* There are four different ```media_type```s:
+  * **episodes**
+  * **movies**
+  * **audio**
+* Jellyfin has a fourth ```media_type```s:
+  * **audiobooks**
+* Emby also supports the **audiobooks** ```media_type```s but classifies them as **audio**.
 
 -------------
 Example:

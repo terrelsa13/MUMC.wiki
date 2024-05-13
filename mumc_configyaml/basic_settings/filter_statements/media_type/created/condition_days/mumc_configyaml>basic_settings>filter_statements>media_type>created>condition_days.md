@@ -7,14 +7,20 @@ basic_settings:
   filter_statements:
     media_type:
       created:
-        conditional_days: integer
+        condition_days: integer
 ```
-* Condition Days : Find media_items created this many days ago
-  * 0-730500 - Number of days used to determine when the media_item was last played
+* ```condition_days``` : Find media_items **created** this many days ago
+  * 0-730500 - Number of days used to determine when the media_item was **created**
   * -1 - To disable deleting specified media_type
 
 -------------
 Example:
 ```yaml
-conditional_days: -1
+condition_days: -1
+```
+```yaml
+condition_days: 8888
+```
+```yaml
+condition_days: 98765
 ```

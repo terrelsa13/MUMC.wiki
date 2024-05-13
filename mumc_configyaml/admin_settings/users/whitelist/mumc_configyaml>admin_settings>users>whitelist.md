@@ -7,7 +7,7 @@ admin_settings:
   users:
      whitelist: list
 ```
-* Specfic ' whitelisted' library informaiton for each [monitored user]()
+* Specfic ```whitelisted``` library informaiton for each monitored user
 
 -------------
 * __Children__:

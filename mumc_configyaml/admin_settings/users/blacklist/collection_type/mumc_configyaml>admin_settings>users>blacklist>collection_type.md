@@ -8,7 +8,8 @@ admin_settings:
     blacklist:
       collection_type: string (or null)
 ```
-* Closely related to the [media_type](); specified in Emby/Jellyfin
+* Closely related to the media_type
+* Specified by the Emby/Jellyfin server
 
 -------------
 Example:

@@ -1,5 +1,5 @@
 ## Library Matching Options During Setup
-- During creation of the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml), MUMC will ask which library matching method to use when determining a [media_item]()'s parent library.
+- During creation of the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml), MUMC will ask which library matching method to use when determining ```media_item```'s parent library.
   - byId
   - byPath
   - byNetworkPath
@@ -10,28 +10,22 @@ admin_settings:
     matching: string
 ```
 
-### Use byId When
-- In general, you want to match [media_items]() to their parent library by the library's Id.
+### Use _byId_ When
+- In general, you want to match ```media_item```s to their parent library by the library's Id.
 - Child folders of a library will share the same library Id.
 
-### Use byPath When
-- In general, you want to match [media_items]() to their parent library by the library's path.
+### Use _byPath_ When
+- In general, you want to match ```media_item```s to their parent library by the library's path.
 - Child folders of a library will be treated individually.
-  - Unless they share the same directory.
+  - Unless they share the same path.
 
-### Use byNetworkPath When
-- In general, you want to match [media_items]() to their parent library by the library's network path.
+### Use _byNetworkPath_ When
+- In general, you want to match ```media_item```s to their parent library by the library's network path.
 - Child folders of a library will be treated individually.
-  - Unless they share the same network directory.
+  - Unless they share the same network path.
 - Collections and similar libraries that do not have an option to add network path data will not be shown when **byNetworkPath** is chosen.
 
-## Matching byId
-- Each library (i.e. TV, Movie, Music, etc...) has an associated identification number.
-  - It is usually represented as a **locally unique** 32-digit hexadecimal value.
-  - The Id will look similiar to this `abcdef0123456789abcdef0123456789`.
-- The library's Id is used to query Emby/Jellyfin for [media_items]().
-- Because [media_items]() are retrieved using their library's Id, the [media_items]() returned can be considered matching to the library.
-- The library Id can also be compared to other [monitored_user]()'s library Ids associated to them in the configuration file.
+## Matching _byId_
 
 ```yaml
 admin_settings:
@@ -39,14 +33,14 @@ admin_settings:
     matching: byId
 ```
 
-## Matching byPath
-- Each library (i.e. TV, Movie, Music, etc...) and [media_item]() (episodes, movies, audio tracks, etc..) has an associated path location.
-  - It is usually represented as the local path.
-  - The path will look like this `/path/to/some/folder` or `c:\path\to\some\folder`.
-- It is important to note: The library's Id is still used to query Emby/Jellyfin for [media_items]().
-- The library's path and [media_item]()'s path are used for comparison.
-- The path can also be compared to other [monitored_user]()'s library paths associated to them in the configuration file.
-- Filtering **byPath** requires network folders **are not** configured for the library.
+- Each library (i.e. TV, Movie, Music, etc...) has an associated identification number.
+  - It is usually represented as a **locally unique** 32-digit hexadecimal value.
+  - The Id will look similiar to this `abcdef0123456789abcdef0123456789`.
+- The library's Id is used to query Emby/Jellyfin for ```media_item```s.
+- Because ```media_item```s are retrieved using their library's Id, the ```media_item```s returned can be considered matching to the library.
+- The library Id can also be compared to other [monitored_user]()'s library Ids associated to them in the configuration file.
+
+## Matching _byPath_
 
 ```yaml
 admin_settings:
@@ -54,17 +48,26 @@ admin_settings:
     matching: byPath
 ```
 
-## Matching byNetworkPath
-- Each library (i.e. TV, Movie, Music, etc...) and [media_item]() (episodes, movies, audio tracks, etc..) can be configured to have an associated network path location in Emby/Jellyfin
-  - The path will look like this `smb://path/to/some/folder`, `nfs://path/to/some/folder`, `\\path\to\some\folder`, or etc....
-- It is important to note: The library's Id is still used to query Emby/Jellyfin for [media_items]().
-- The library's network path and [media_item]()'s network path are used for comparison.
-- The network path can also be compared to other [monitored_user]()'s library network paths associated to them in the configuration file.
-- Collections and possibly similar libraries may not have an option to add a network path.
-- Filtering **byNetworkPath** requires network folders **are** configured.
+- Each library (i.e. TV, Movie, Music, etc...) and [media_item]() (episodes, movies, audio tracks, etc..) has an associated path location.
+  - It is usually represented as the local path.
+  - The path will look like this `/path/to/some/folder` or `c:\path\to\some\folder`.
+- **It is important to note:** The library's Id is still used to query Emby/Jellyfin for ```media_item```s.
+- The library's path and [media_item]()'s path are used for comparison.
+- The path can also be compared to other [monitored_user]()'s library paths associated to them in the configuration file.
+- Filtering **byPath** requires network folders **are not** configured for the library.
+
+## Matching _byNetworkPath_
 
 ```yaml
 admin_settings:
   behavior:
     matching: byNetworkPath
 ```
+
+- Each library (i.e. TV, Movie, Music, etc...) and [media_item]() (episodes, movies, audio tracks, etc..) can be configured to have an associated network path location in Emby/Jellyfin
+  - The path will look like this `smb://path/to/some/folder`, `nfs://path/to/some/folder`, `\\path\to\some\folder`, or etc....
+- **It is important to note:** The library's Id is still used to query Emby/Jellyfin for ```media_item```s.
+- The library's network path and [media_item]()'s network path are used for comparison.
+- The network path can also be compared to other [monitored_user]()'s library network paths associated to them in the configuration file.
+- Collections and possibly similar libraries may not have an option to add a network path.
+- Filtering **byNetworkPath** requires network folders **are** configured.

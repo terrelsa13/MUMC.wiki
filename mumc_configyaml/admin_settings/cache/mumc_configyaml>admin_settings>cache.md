@@ -6,7 +6,7 @@
 admin_settings:
   cache: dictionary
 ```
-* Change how libraries were chosen during setup and compared during runtime.
+* Modify MUMC's ```cache``` behavior.
 
 -------------
 * __Children__:

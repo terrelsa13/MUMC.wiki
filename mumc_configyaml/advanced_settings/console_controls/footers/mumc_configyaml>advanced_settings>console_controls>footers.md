@@ -7,7 +7,7 @@ advanced_settings:
   console_controls:
     footers: dictionary
 ```
-* Suppress and/or format the different console footer outputs.
+* Suppress and/or format the different **console** ```footer``` outputs.
 
 -------------
 * __Children__:

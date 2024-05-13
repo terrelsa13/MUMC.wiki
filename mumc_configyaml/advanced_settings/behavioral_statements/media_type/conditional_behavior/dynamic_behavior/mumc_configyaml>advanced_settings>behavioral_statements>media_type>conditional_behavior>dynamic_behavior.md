@@ -9,9 +9,9 @@ advanced_settings:
       conditional_behavior:
         dynamic_behavior: boolean
 ```
-* Dynamic Behavior : Specify how strictly MUMC will process the ```played_conditional``` option.
-  * false - ```played_conditional``` is taken literally; all monitored_users are taken into account during the ```played_conditional``` comparison
-  * true - ```played_conditional``` is taken figuratively; only monitored_users with the specified matching ```conditional_behavior``` are taken into account during the ```played_conditional``` comparison
+* ```dynamic_dehavior``` : Specify how strictly MUMC will process the **played_conditional** option.
+  * **false** - **played_conditional** is taken literally; all monitored_users are taken into account during the **played_conditional** comparison
+  * **true** - **played_conditional** is taken figuratively; only monitored_users with the specified matching ```conditional_behavior``` are taken into account during the **played_conditional** comparison
 
 -------------
 Example:

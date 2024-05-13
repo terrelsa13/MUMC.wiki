@@ -8,7 +8,7 @@ basic_settings:
     media_type:
       played: dictionary
 ```
-A played type filter_statement is a simple way to tell MUMC how to query the media server for played media_items.
+A ```played``` type **filter_statement** is a simple way to tell MUMC how to query the media server for ```played``` media_items.
 
 -------------
 * __Children__:

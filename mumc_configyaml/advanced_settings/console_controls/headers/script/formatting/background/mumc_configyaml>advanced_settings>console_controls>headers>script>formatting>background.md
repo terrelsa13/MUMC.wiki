@@ -10,7 +10,7 @@ advanced_settings:
         formatting:
           background: dictionary
 ```
-* Format the console script header output background.
+* Format the **console script header** output ```background```.
 
 -------------
 * __Children__:

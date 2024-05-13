@@ -9,7 +9,7 @@ advanced_settings:
       keep:
         formatting: dictionary
 ```
-* Format the different console keep media_type outputs.
+* ```Format``` the different **console keep media_type** outputs.
 
 -------------
 * __Children__:

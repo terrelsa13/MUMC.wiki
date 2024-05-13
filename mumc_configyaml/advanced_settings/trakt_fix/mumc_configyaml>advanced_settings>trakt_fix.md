@@ -6,8 +6,8 @@
 advanced_settings:
   trakt_fix: dictionary
 ```
-* When importing from Trakt; the last played date is not populated
-* This provides a solution to this Trakt issue.
+* When importing from **Trakt**; the last played date is not populated
+   * This provides a solution to the issue.
 
 -------------
 * __Children__:

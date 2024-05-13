@@ -6,10 +6,10 @@
 version: string
 ```
 Version number of MUMC the configuration file was last modified with.
-* The version number is used to:
-  * Checking the version of the configuration file is compatible with the version of MUMC
-  * When possible, if new configuration options are added to the configuration file, the configuration file's version number is updated to match MUMC's version number
-* When the configuration file's version number is not compatible with MUMC's version number:
+* The **version** number is used to:
+  * Check the **version** of the configuration file is compatible with the **version** of MUMC
+  * When possible, if new configuration options are added to the configuration file, the configuration file's **version** number is updated to match MUMC's **version** number
+* When the configuration file's **version** number is not compatible with MUMC's **version** number:
   * A message is printed to the console
   * The MUMC immediately exits
 * When new configuration options are added to MUMC:

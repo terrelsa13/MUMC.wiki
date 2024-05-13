@@ -10,7 +10,7 @@ advanced_settings:
         formatting:
           font: dictionary
 ```
-* Format the console summary header output font.
+* **Format** the **console summary header** output ```font```.
 
 -------------
 * __Children__:

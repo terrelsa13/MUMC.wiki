@@ -10,8 +10,7 @@ advanced_settings:
         formatting:
           font: dictionary
 ```
-* Format the console user header output font.
-
+* **Format** the **console user header** output ```font```.
 -------------
 * __Children__:
   * [color](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting-font-color)

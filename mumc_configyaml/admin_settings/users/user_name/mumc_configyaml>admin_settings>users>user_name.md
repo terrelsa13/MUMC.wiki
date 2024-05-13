@@ -7,16 +7,16 @@ admin_settings:
   users:
     user_name: string
 ```
-* The 'user_name' is a human-readable value used to easily identify a specific user. This is the same 'user_name' given on the Emby/Jellyfin server user settings page.
+* The ```user_name``` is a human-readable value used to easily identify a specific monitored_user. This is the same the ```user_name``` assigned on the Emby/Jellyfin server's user settings page.
 
 -------------
 Example:
 ```yaml
-user_name: username1101
+user_name: MUMC_admin_user
 ```
 Example:
 ```yaml
-user_name: 31nameduser
+user_name: 123someuser_name
 ```
 Example:
 ```yaml

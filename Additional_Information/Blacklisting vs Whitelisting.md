@@ -6,14 +6,14 @@
 ```yaml
 admin_settings:
   behavior:
-    list: [string]
+    list: string
 ```
 
 ### Choose Blacklist During The Setup When
-- In general, you want to select libraries MUMC should delete [media_items]() from.
+- In general, you want to select libraries MUMC should delete ```media_items``` from.
 
 ### Choose Whitelist During The Setup When
-- In general, you want to select libraries the script should not delete [media_items]() from.
+- In general, you want to select libraries the script should not delete ```media_items``` from.
 
 ## Whitelisting Examples; Assume x4 Libraries
 - Examples of how libraries are organized when **whitelisting** is chosen during setup:

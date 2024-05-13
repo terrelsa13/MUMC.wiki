@@ -10,7 +10,7 @@ advanced_settings:
         formatting:
           font: dictionary
 ```
-* Format the console delete media_type output font.
+* **Format** the **console delete media_type** output ```font```.
 
 -------------
 * __Children__:

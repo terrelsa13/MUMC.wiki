@@ -8,7 +8,7 @@ advanced_settings:
     headers:
       summary: dictionary
 ```
-* Suppress and/or format the different console summary header outputs.
+* Suppress and/or format the different **console** ```summary``` **header** outputs.
 
 -------------
 * __Children__:

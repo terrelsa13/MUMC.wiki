@@ -5,11 +5,11 @@
 advance_settings:
   behavioral_statements:
     media_type:
-      conditional_behavior:
-       action:
-       user_conditional:
-       played_conditional:
-       action_control:
+      conditional_behavior: string
+       action: string
+       user_conditional: string
+       played_conditional: string
+       action_control: integer
 ```
 
 

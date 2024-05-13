@@ -8,7 +8,7 @@ advanced_settings:
     footers:
       script: dictionary
 ```
-* Suppress and/or format the different console script footer outputs.
+* Suppress and/or format the different **console** ```script``` **footer** outputs.
 
 -------------
 * __Children__:

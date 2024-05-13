@@ -8,7 +8,7 @@ advanced_settings:
     media_type:
       post_processing: dictionary
 ```
-* Suppress and/or format the different console post processing media_type outputs.
+* Suppress and/or format the different **console** ```post_processing``` **media_type** outputs.
 
 -------------
 * __Children__:

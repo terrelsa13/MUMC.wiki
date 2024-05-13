@@ -7,7 +7,7 @@ admin_settings:
   server:
     url: string
 ```
-* URL of the Emby/Jellyfin media server
+* ```url``` of the Emby/Jellyfin media server
 
 -------------
 Example:
@@ -24,5 +24,5 @@ url: http://MyMediaServer.abc:8096/basename
 ```
 Example:
 ```yaml
-url: https://ydMeiMrreeaSv.abc:9068/esabeamn
+url: https://example.com:443/basename
 ```

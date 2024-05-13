@@ -6,7 +6,7 @@
 admin_settings:
   users: list
 ```
-* User specific information MUMC needs to query the Emby/Jellyfin server.
+* ```User``` specific information MUMC needs to query the Emby/Jellyfin server.
 
 -------------
 * __Children__:

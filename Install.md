@@ -56,7 +56,7 @@ sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
 cd /opt/MUMC && pip3 install -r requirements.txt
 ```
 
-[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/MUMC/wiki/First-Run)
+[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run#linux)
 
 ##
 ##
@@ -94,7 +94,7 @@ git clone https://github.com/terrelsa13/MUMC.git
 cd C:\Users\[your_user_name]\MUMC; pip3 install -r requirements.txt
 ```
 
-[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/MUMC/wiki/First-Run)
+[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run#windows)
 
 ##
 ##
@@ -103,5 +103,5 @@ cd C:\Users\[your_user_name]\MUMC; pip3 install -r requirements.txt
 docker pull ghcr.io/terrelsa13/mumc:latest
 ```
 
-[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run)
+[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run#docker)
 ##

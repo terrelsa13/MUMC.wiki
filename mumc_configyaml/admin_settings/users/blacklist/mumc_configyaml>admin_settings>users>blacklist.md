@@ -7,7 +7,7 @@ admin_settings:
   users:
     blacklist: list
 ```
-* Specfic 'blacklisted' library informaiton for each [monitored user]()
+* Specfic ```blacklisted``` library informaiton for each monitored user
 
 -------------
 * __Children__:

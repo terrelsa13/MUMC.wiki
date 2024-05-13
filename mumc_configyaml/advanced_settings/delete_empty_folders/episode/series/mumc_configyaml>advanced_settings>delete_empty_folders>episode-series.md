@@ -8,9 +8,9 @@ advanced_settings:
     episode:
       series: boolean
 ```
-* Decide if empty series folders should be deleted
-  * false - Do not delete empty series folders
-  * true - Delete empty series folders
+* Decide if empty ```series``` folders should be deleted
+  * **false** - Do not delete empty ```series``` folders
+  * **true** - Delete empty ```series``` folders
 
 -------------
 Example:

@@ -7,8 +7,8 @@ admin_settings:
   server:
     auth_key: string
 ```
-* The authentication key is used for API queries sent to the server
-  * Also know as an access token
+* The ```auth_key``` is used for API queries sent to the server
+  * Also know as an _access token_+
 
 -------------
 Example:

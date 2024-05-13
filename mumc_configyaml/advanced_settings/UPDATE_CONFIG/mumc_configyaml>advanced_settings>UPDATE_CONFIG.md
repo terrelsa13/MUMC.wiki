@@ -8,8 +8,8 @@ advanced_settings:
 ```
 * Enable/Disable the configuration file updater.
 * Add new users or edit existing monitored users
-  * false - Operate normally
-  * true  - Enable configuration editor mode; will NOT Find media_items
+  * **false** - Operate normally
+  * **true**  - Enable configuration editor mode (will NOT look for media_items)
 
 * The updater is not able to remove existing monitored users
 * Resets REMOVE_FILES to ```REMOVE_FILES: false```

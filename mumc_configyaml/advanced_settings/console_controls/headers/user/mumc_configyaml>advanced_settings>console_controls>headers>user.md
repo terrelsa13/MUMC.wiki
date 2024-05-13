@@ -8,9 +8,9 @@ advanced_settings:
     headers:
       user: dictionary
 ```
-* Format the different console user header outputs.
+* Suppress and/or format the different **console** ```user``` **header** outputs.
 
 -------------
 * __Children__:
-  * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting)
   * [show](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-show)
+  * [formatting](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting)

@@ -6,7 +6,7 @@
 admin_settings:
   server: dictionary
 ```
-* Information MUMC needs to query the Emby/Jellyfin server.
+* Information MUMC needs to query the Emby/Jellyfin ```server```.
 
 -------------
 * __Children__:

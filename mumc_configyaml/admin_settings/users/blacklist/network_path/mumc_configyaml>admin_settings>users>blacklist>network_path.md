@@ -8,7 +8,7 @@ admin_settings:
     blacklist:
       network_path: string (or null)
 ```
-* Network directory for the specified library as see by Emby/Jellfyin
+* ```network_path``` to the specified library folder as seen by Emby/Jellfyin
 
 -------------
 Example:

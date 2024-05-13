@@ -7,7 +7,7 @@ admin_settings:
   users:
     user_id: string
 ```
-* The 'user_id' is a unique hexidecimal value used to identify a specific user.
+* The ```user_id``` is a unique value used to identify a specific user.
 
 -------------
 Example:

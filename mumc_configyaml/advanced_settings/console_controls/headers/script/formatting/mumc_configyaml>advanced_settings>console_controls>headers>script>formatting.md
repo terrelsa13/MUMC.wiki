@@ -9,7 +9,7 @@ advanced_settings:
       script:
         formatting: dictionary
 ```
-* Format the different console script header outputs.
+* ```Format``` the different **console script header** outputs.
 
 -------------
 * __Children__:

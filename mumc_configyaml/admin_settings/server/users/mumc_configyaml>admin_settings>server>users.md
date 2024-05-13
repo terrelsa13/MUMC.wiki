@@ -7,7 +7,7 @@ admin_settings:
   server:
     users: dictionary
 ```
-* User specific controls MUMC needs to query the Emby/Jellyfin server.
+* ```User``` specific controls MUMC needs to query the Emby/Jellyfin server.
 
 -------------
 * __Children__:

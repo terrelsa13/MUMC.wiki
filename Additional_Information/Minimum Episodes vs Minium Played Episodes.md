@@ -1,49 +1,61 @@
-## Minimum (Played) Episodes Options During Setup
-- None
-
+## Minimum Episodes & Minimum Played Episodes Options During Setup
 ```yaml
 advanced_settings:
   episode_control:
     minimum_episodes: integer
     minimum_played_episodes: integer
-    minimum_episodes_behavior: ...
 ```
 
-### Use Minimum_Episodes When
+### Use ```minimum_episodes``` when:
 - In general, you want MUMC to keep a minimum number of episodes regardless of played state
 
-### Use Minimum_Played_Episodes When
+### Use ```minimum_played_episodes``` when:
 - In general, you want MUMC to keep a minimum number of played episodes
 
+## Notes
+
+- If **minimum_episodes** is greater than zero and less than **minimum_played_episodes**; **minimum_episodes** will be adjusted to equal **minimum_played_episodes**.
+  - It is not possible to have less combined played and unplayed episodes compared to played episodes.
 
 ## Definitions
 
-* If **minimum_episodes** is greater than zero and less than **minimum_played_episodes**; **minimum_episodes** will be adjusted to equal **minimum_played_episodes**.
-  - It is not possible to have less combined played and unplayed episodes compared to played episodes.
+```minimum_episodes``` can range from:
+- 0 - Disabled
+- 1 thru 730500 - Number of episodes
 
-### minimum_episodes
-* Setting minimum_episodes=0 disables this feature
-* Setting minimum_episodes=# (between 1 and 730500) will delete episodes meeting the criteria for deletion:
-  - Unless the number of remaining episodes is less than minimum_episodes=#
-  - When this happens one or more of the episodes are removed from the deletion list until the number of remaining episodes is equal to minimum_episodes=#
+-------------
+
+```minimum_played_episodes``` can range from:
+- 0 - Disabled
+- 1 thru 730500 - Number of played episodes
+
+## Evaluation
+
+### ```minimum_episodes```
+* Setting ```minimum_episodes=0``` disables this feature
+* Setting ```minimum_episodes```=# (between 1 and 730500) will delete episodes meeting the criteria for deletion:
+  - Unless the number of remaining episodes is less than ```minimum_episodes```=#
+  - When this happens one or more of the episodes are removed from the deletion list until the number of remaining episodes is equal to ```minimum_episodes```=#
     - The season number and episode number are used to determine which episodes on the deletion list are removed first (aka kept):
         - Episodes are kept according to the highest sequential season number and episode number
           - This means; the second episode of season four will be removed from the deletion list (aka kept) before the first episode of season four
           - This means; the first episode of season four will be removed from the deletion list (aka kept) before the last episode of season three
 
 ### minimum_played_episodes
-* Setting minimum_played_episodes=0 disables this feature
-* Setting minimum_played_episodes=# (between 1 and 730500) will delete watched episodes meeting the criteria for deletion:
-    - Unless the number of remaining played episodes is less than minimum_played_episodes=#
-    - When this happens one or more of the played episodes are removed from the deletion list until the number of remaining played episodes is equal to minimum_played_episodes=#
+* Setting ```minimum_played_episodes=0``` disables this feature
+* Setting ```minimum_played_episodes```=# (between 1 and 730500) will delete watched episodes meeting the criteria for deletion:
+    - Unless the number of remaining played episodes is less than ```minimum_played_episodes```=#
+    - When this happens one or more of the played episodes are removed from the deletion list until the number of remaining played episodes is equal to ```minimum_played_episodes```=#
     - The season number and episode number are used to determine which episodes on the deletion list are removed first (aka kept):
         - Episodes are kept according to the highest sequential season number and episode number
           - This means; the second episode of season four will be removed from the deletion list (aka kept) before the first episode of season four
           - This means; the first episode of season four will be removed from the deletion list (aka kept) before the last episode of season three
- 
-## **minimum_episodes** Examples
 
-### Fully Watched Series:
+## Usage
+
+### **```minimum_episodes```** Examples:
+
+#### Fully Watched Series:
 `minimum_episodes=0` (disabled)
 
 * Series0
@@ -62,7 +74,7 @@ advanced_settings:
 
 - All episodes will be deleted.
 
-### Fully Watched Series:
+#### Fully Watched Series:
 
 `minimum_episodes=1`
 
@@ -83,7 +95,7 @@ advanced_settings:
 - **Season2/Episode5** will be kept to meet `minimum_episodes=1`.
 - All other episodes will be deleted.
 
-### Partially Watched Series:
+#### Partially Watched Series:
 
 `minimum_episodes=0` (disabled)
 
@@ -104,7 +116,7 @@ advanced_settings:
 - **Season2/Episode4-5** will be kept; because they are unwatched.
 - All other episodes will be deleted.
 
-### Partially Watched Series:
+#### Partially Watched Series:
 
 `minimum_episodes=2`
 
@@ -126,7 +138,7 @@ advanced_settings:
 - **Season2/Episode4** will be kept to meet `minimum_episodes=2`
 - All other episodes will be deleted.
 
-### Partially Watched Series:
+#### Partially Watched Series:
 
 `minimum_episodes=2`
 
@@ -148,7 +160,7 @@ advanced_settings:
 - `minimum_episodes=2` met with unwatched episodes.
 - All other episodes will be deleted.
 
-### Partially Watched Series:
+#### Partially Watched Series:
 
 `minimum_episodes=6`
 
@@ -170,9 +182,9 @@ advanced_settings:
 - **Season2/Episode2-3** and **Season2/Episode5** will be kept to meet `minimum_episodes=6`
 - All other episodes will be deleted.
 
-## **minimum_played_episodes** Examples
+### **```minimum_played_episodes```** Examples:
 
-### Fully Watched Series:
+#### Fully Watched Series:
 
 `minimum_played_episodes=0` (disabled)
 
@@ -192,7 +204,7 @@ advanced_settings:
 
 - All episodes will be deleted.
 
-### Fully Watched Series:
+#### Fully Watched Series:
 
 `minimum_played_episodes=1`
 
@@ -213,7 +225,7 @@ advanced_settings:
 - **Season2/Episode5** will be kept to meet `minimum_played_episodes=1`.
 - All other episodes will be deleted.
 
-### Partially Watched Series:
+#### Partially Watched Series:
 
 `minimum_played_episodes=0` (disabled)
 
@@ -234,7 +246,7 @@ advanced_settings:
 - **Season2/Episode4-5** will be kept; because they are unwatched.
 - All other episodes will be deleted.
 
-### Partially Watched Series:
+#### Partially Watched Series:
 
 `minimum_played_episodes=2`
 
@@ -256,7 +268,7 @@ advanced_settings:
 - **Season2/Episode3-4** will be kept to meet `minimum_played_episodes=2`
 - All other episodes will be deleted.
 
-### Partially Watched Series:
+#### Partially Watched Series:
 
 `minimum_played_episodes=2`
 
@@ -278,7 +290,7 @@ advanced_settings:
 - **Season2/Episode1-2** will be kept to meet `minimum_played_episodes=2`
 - All other episodes will be deleted.
 
-### Partially Watched Series:
+#### Partially Watched Series:
 
 `minimum_played_episodes=6`
 

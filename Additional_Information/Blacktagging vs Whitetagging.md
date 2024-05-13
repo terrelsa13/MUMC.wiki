@@ -1,19 +1,19 @@
 ## Tagging Options During Setup
 - During creation of the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml), MUMC will give the option to enter a comma separated list of blacktags and/or whitetags.
-  - blacktags entered during setup are global and apply to all [media_types]()
-  - whitetags entered during setup are global and apply to all [media_types]()
-  - The same tag cannot be used for both a blacktag and a whitetag
+  - **blacktags** entered during setup are global and apply to all ```media_type```s
+  - **whitetags** entered during setup are global and apply to all ```media_type```s
+  - The same tag cannot be used for both a **blacktag** and a **whitetag**
   - Backslash '\\' is not an allowed character
 
 ```yaml
 advanced_settings:
-  whitetags: [list of string(s)] #yaml lists can be on one line like this
-  blacktags: #yaml lists can be over multiple lines like this
+  whitetags: [list,of,string(s)] #yaml lists can be on one line like this
+  blacktags: #yaml lists can also be over multiple lines like this
   - list
   - of
   - string(s)
 ```
-    minimum_episodes_behavior: string
+
 ```yaml
 advanced_settings:
   behavioral_statements:
@@ -34,23 +34,23 @@ advanced_settings:
         played_conditional: ...
         action_control: ...
         dynamic_behavior: ...
-        tags: [list of string(s)]
+        tags: [list,of,string(s)]
 ```
 
 ### Use Blacktagging When
-- In general, you want MUMC to delete [media_items]() matching the tag.
+- In general, you want MUMC to delete ```media_item```s matching the tag.
 
 ### Use Whitetagging When
-- In general, you want MUMC to keep [media_items]() matching the tag.
+- In general, you want MUMC to keep ```media_item```s matching the tag.
 
 ### Tagging
    * Is optional
    * Multiple tags can be used
    * Tags must be in yaml list format
-   * Global tags apply to all [media_types]()
-   * Media specific tags apply only to the [media_type]() they are specified under
-   * Tags apply to all [monitored_users]()
-   * Whitetags have a higher priorty than Blacktags
+   * Global tags apply to all ```media_type```s
+   * Media specific tags apply only to the ```media_type```s they are specified under
+   * Tags apply to all ```monitored_user```s
+   * **Whitetags** have a higher priorty than **Blacktags**
 
 ## Blacktag Examples
 - Examples of how Blacktagging usually works:
@@ -58,7 +58,7 @@ advanced_settings:
 ```yaml
 advanced_settings:
   whitetags: [keeptag,keep tag,keep-tag] #yaml lists can be on one line like this
-  blacktags: #yaml lists can be over multiple lines like this
+  blacktags: #yaml lists can also be over multiple lines like this
   - deletetag
   - delete tag
   - delete-tag
@@ -97,7 +97,7 @@ advanced_settings:
   - keeptag
   - keep tag
   - keep-tag
-  blacktags: [deletetag,delete tag,delete-tag] #yaml lists can be on one line like this
+  blacktags: [deletetag,delete tag,delete-tag] #yaml lists can also be on one line like this
 .
 .
 .

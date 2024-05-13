@@ -9,9 +9,9 @@ advanced_settings:
       user:
         formatting: dictionary
 ```
-* Format the console user header output background.
+* ```Format``` the different **console user header** outputs.
 
 -------------
 * __Children__:
-  * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting-background)
   * [font](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting-font)
+  * [background](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls-headers-user-formatting-background)

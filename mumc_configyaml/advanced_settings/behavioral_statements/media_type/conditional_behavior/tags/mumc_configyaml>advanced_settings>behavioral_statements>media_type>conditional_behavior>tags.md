@@ -9,20 +9,20 @@ advanced_settings:
       conditional_behavior:
         tags: string
 ```
-* Only applies to ```blacktagged``` and ```whitetagged```
+* Only applies to **blacktagged** and **whitetagged**
 * Find media_items matching the defined tag(s)
   * Backslash '\' not allowed
-* Tag(s) defined here apply to the specific media_types
+* ```Tag```(s) defined here apply to the specific media_types
 
 -------------
 Example:
 ```yaml
-tags: [delete-tag,keep tag,deletetag]
+tags: [my-tag,your tag,ourtag]
 ```
 Example:
 ```yaml
 tags:
-- keep-tag
-- delete tag
-- keeptag
+- your-tag
+- our tag
+- mytag
 ```

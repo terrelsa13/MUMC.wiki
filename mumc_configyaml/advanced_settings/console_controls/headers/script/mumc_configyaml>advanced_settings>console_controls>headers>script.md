@@ -8,7 +8,7 @@ advanced_settings:
     headers:
       script: dictionary
 ```
-* Suppress and/or format the different console script header outputs.
+* Suppress and/or format the different **console** ```script``` **header** outputs.
 
 -------------
 * __Children__:
