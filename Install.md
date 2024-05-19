@@ -73,7 +73,7 @@ cd /opt/MUMC && pip3 install -r requirements.txt
 ### Install git
 1. Select your OS and follow the [instructions](https://git-scm.com/downloads) for installing ```git``` on Windows.
 ### Clone MUMC Repo
-1. Navigate to ```cd C:\Users```
+1. Navigate to ```C:\Users```
 2. Hold shift and right click the folder with your username.
 3. In the menu select 'Open PowerShell window here'
 4. In the PowerShell window type the following command:

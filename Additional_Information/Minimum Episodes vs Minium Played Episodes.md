@@ -311,3 +311,6 @@ advanced_settings:
 - **Season1/Episode13**, **Season1/Epsiode15**, and **Season2/Episode4** will be kept; because they are unwatched.
 - **Season1/Episode12**, **Season1/Episode14**, **Season2/Episode1-3** and **Season2/Episode5** will be kept to meet `minimum_played_episodes=6`
 - All other episodes will be deleted.
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

@@ -4,14 +4,22 @@
 ```
 crontab -e
 ```
-3. In the crontab file type the following commands to run ```/opt/MUMC/mumc.py``` everyday at 00:00hrs (aka 12:00am).
-```
-0 0 * * * python3 /opt/MUMC/mumc.py
-```
-4. In the crontab file type the following commands to run ```/opt/MUMC/mumc.py``` every Monday at 01:23hrs (aka 1:23am) and saves the output to an output log file to ```/var/log/mumc.log```.
-```
-23 1 * * 1 python3 /opt/mumc/mumc.py > /var/log/mumc.log 2>&1
-```
+3. In the crontab file, type one of the following commands:
+
+   #### Example #1
+   To run ```/opt/MUMC/mumc.py``` everyday at 03:21hrs (aka 3:21am)
+   ```
+   21 3 * * * python3 /opt/MUMC/mumc.py
+   ```
+   #### Example #2
+   To run ```/opt/MUMC/mumc.py``` every Monday at 01:23hrs (aka 1:23am) and save the output to log file ```/var/log/mumc.log```
+   ```
+   23 1 * * 1 python3 /opt/mumc/mumc.py > /var/log/mumc.log 2>&1
+   ```
+
+The following links are a good starting point to learn the crontab syntax:
+* [https://crontab.guru/#23_1_\*_\*_1](https://crontab.guru/#23_1_*_*_1)
+* https://crontab-generator.com/
 
 ###
 [Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology)

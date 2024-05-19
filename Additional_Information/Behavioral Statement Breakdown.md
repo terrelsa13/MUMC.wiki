@@ -365,3 +365,7 @@ BehavioralControl = (user_conditional and played_conditional)
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
       - If media_item is not in the delete list; it will be added to the delete list
+
+-------------
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

@@ -71,3 +71,6 @@ admin_settings:
 - The network path can also be compared to other [monitored_user]()'s library network paths associated to them in the configuration file.
 - Collections and possibly similar libraries may not have an option to add a network path.
 - Filtering **byNetworkPath** requires network folders **are** configured.
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

@@ -12,3 +12,4 @@ admin_settings:
 * __Children__:
   * [list](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior-list)
   * [matching](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior-matching)
+  * [monitor_disabled](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior-monitor_disabled)

@@ -10,8 +10,8 @@ basic_settings:
         condition_days: integer
 ```
 * ```condition_days``` : Find media_items **created** this many days ago
-  * 0-730500 - Number of days used to determine when the media_item was **created**
-  * -1 - To disable deleting specified media_type
+  * **0-730500** - Number of days used to determine when the media_item was **created**
+  * **-1** - To disable deleting specified media_type
 
 -------------
 Example:

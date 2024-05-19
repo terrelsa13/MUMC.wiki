@@ -1,6 +1,6 @@
 ## Trakt Imports
-* When importing played states from Trakt the ```days since played``` shown in the console output will not show the correct value.
-  - This is an issue with the ```last played date``` not being filled in when played states are imported from Trakt to Emby/Jellyfin.
+* When importing played states from Trakt, the ```days since played``` shown in the console output will not show the correct value.
+  - This is an issue with the ```last played date``` not being populated when played states are imported from Trakt to Emby/Jellyfin.
   - The script is able to compensate for this using the [```_set_missing_last_played_date```](https://github.com/terrelsa13/MUMC/#add-lastplayeddate-for-media-items-without-it) options.
 
 ## Querying By Date Or Number Of Days Ago
@@ -13,7 +13,7 @@
 
 - Based on what was said above; this is how MUMC queries for media_items:
   - media_items are queried per-user based on their played/unplayed status
-  - MUMC then evaluates each media_item for last played date, created date, and/or played count
+  - each media_item is evaluated for last played date, created date, and/or played count
 
 ## Query Delete/Keep vs True Delete/Keep
 - During the **querying** of media_items for each user; a best guess delete or keep state is shown for the specific user.
@@ -24,9 +24,9 @@
 - Both Emby and Jellyfin allow libraries to include multiple sub-folders.
 - Both Emby and Jellfyin allow assigning individual users access to individual libraries.
 - Emby allows assigning individual users access to individual sub-folders within libraries.
-- Jellyfin does not allow assigning individual users access to individual sub-folders within libraries.
+   - Jellyfin does not allow assigning individual users access to individual sub-folders within libraries.
 
-When setting up and editing the `MUMC_config.yaml`, there are [3 options](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder#description) for how users and libraries will be selected. When the option `2 - Select libraries only` is chosen for a Jellyfin server, MUMC automatically links sub-folders within the same library together. (i.e. Selecting one sub-folder will select all sub-folders with the same library Id.)
+When setting up and editing the `MUMC_config.yaml`, there are [3 options](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder#description) for how users and libraries will be selected. When option `0 - Select users and libraries` or `2 - Select libraries only` is chosen for a Jellyfin server, MUMC automatically links sub-folders within the same library together. (i.e. Selecting one sub-folder will select all sub-folders with the same library Id.)
 
 [Issue #105](https://github.com/terrelsa13/MUMC/issues/105#issuecomment-2058033007)
 
@@ -81,3 +81,6 @@ When setting up and editing the `MUMC_config.yaml`, there are [3 options](https:
 - **User3**
   - [ ] **Movie Library**
   - [ ] **TV Library**
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

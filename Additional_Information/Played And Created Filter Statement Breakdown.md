@@ -155,3 +155,6 @@ else
      - The _created_items_delete_list_ is merged into the _played_items_delete_list_ **before** behavioral_statements are evaluated.
   - When ```behavioral_control: false```
      - The _created_items_delete_list_ is merged into the _played_items_delete_list_ **after** behavioral_statements are evaluated.
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

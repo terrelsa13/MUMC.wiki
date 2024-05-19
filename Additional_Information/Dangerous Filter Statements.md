@@ -33,3 +33,6 @@
   - ...
 
 For _created_ filter_statements, **ALWAYS** use a high value for ```condition_days:```
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

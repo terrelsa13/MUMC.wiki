@@ -40,3 +40,6 @@ sudo zfs set aclinherit=passthrough PoolName/zfsName
 ```bash
 sudo zfs set acltype=posixacl PoolName/zfsName
 ```
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

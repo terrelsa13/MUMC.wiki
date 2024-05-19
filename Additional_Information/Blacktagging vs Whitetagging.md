@@ -123,3 +123,6 @@ admin_settings:
 -------------
 - Media_itemB from library1 is Whitetagged
 - Media item B could be kept
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

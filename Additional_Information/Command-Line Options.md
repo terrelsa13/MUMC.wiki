@@ -7,3 +7,6 @@
 * ```-d```, ```-container```                Script is running in a docker container
 * ```-h```, ```-help```                     Show this help menu; will override all other options
 * ```-u```, ```-config-updater```           Modify configuration by adding users to the mumc_config.yaml
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

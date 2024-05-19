@@ -19,3 +19,6 @@
    * Jellyfin only allows assigning individual libraries to individual users.
       * With Jellyfin a user either has access to all sub-folders within a library OR access to none of the sub-folders within a library.
       * See [Library Permissions vs Sub-Folder Permissions](https://github.com/terrelsa13/MUMC/wiki/Known-Limitations#library-permissions-vs-sub-folder-permissions)
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

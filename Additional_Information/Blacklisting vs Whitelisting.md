@@ -244,3 +244,6 @@ admin_settings:
       lib_enabled: true
     blacklist: [] #empty list
 ```
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

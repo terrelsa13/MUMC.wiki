@@ -10,7 +10,7 @@ basic_settings:
         count: integer
 ```
 * ```count``` : Find media_items with a **played** ```count``` relative to this number.
-  * 1-730500 - Number of times a media_item has been **played**
+  * **1-730500** - Number of times a media_item has been **played**
 
 -------------
 Example:
@@ -18,8 +18,8 @@ Example:
 count: 1
 ```
 ```yaml
-count: 180
+count: 22
 ```
 ```yaml
-count: 365
+count: 333
 ```

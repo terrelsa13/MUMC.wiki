@@ -9,9 +9,9 @@ basic_settings:
       created:
         behavioral_control: boolean
 ```
-* ```behavioral_control``` : Determine if conditional_behaviors apply to media_items meeting the filter_statement.
-  * **False** - media_items meeting the filter_statement will be deleted regardless of the conditional_behaviors
-  * **True** - media_items meeting the filter_statement will also have to meet the conditional_behaviors
+* ```behavioral_control``` : Determine if conditional_behaviors apply to media_items meeting the **filter_statement**.
+  * **False** - media_items meeting the **filter_statement** will be deleted regardless of the conditional_behaviors
+  * **True** - media_items meeting the **filter_statement** will also have to meet the conditional_behaviors
 
 -------------
 Example:
