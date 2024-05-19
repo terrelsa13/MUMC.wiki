@@ -4,9 +4,8 @@
 * __Description__
 ```yaml
 admin_settings:
-  server:
-    users:
-      monitor_disabled: boolean
+  behavior:
+    monitor_disabled: boolean
 ```
 * Control whether MUMC will ```monitor_disabled``` users.
 * Users can be disabled in the Emby/Jellyfin server GUI.
