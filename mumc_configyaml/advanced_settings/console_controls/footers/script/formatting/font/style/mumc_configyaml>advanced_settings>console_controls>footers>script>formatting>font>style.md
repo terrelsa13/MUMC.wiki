@@ -38,13 +38,13 @@ advanced_settings:
 -------------
 Example:
 ```yaml
-color: 'underline'
+style: 'underline'
 ```
 Example:
 ```yaml
-color: 'slow blink'
+style: 'slow blink'
 ```
 Example:
 ```yaml
-color: ''
+style: ''
 ```
