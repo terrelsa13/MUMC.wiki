@@ -7,7 +7,7 @@
 
 ```yaml
 ---
-version: 5.0.0
+version: 5.8.0
 basic_settings:
   filter_statements:
     movie:
