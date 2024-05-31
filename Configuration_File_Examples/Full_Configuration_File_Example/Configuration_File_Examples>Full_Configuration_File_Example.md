@@ -1,3 +1,4 @@
+# Full Configuration Example
 * These are all configuration variables MUMC recognizes and their default values.
    * Configuration files generated with a version of MUMC `<` [v5.8.0-beta](https://github.com/terrelsa13/MUMC/releases) will look like this.
 * Use the [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) to get detail about each variable.
