@@ -37,26 +37,21 @@ admin_settings:
     brand: emby
     url: http://localhost:8096
     auth_key: 0123456789abcdef0123456789abcdef
-    admin_id: 0123456789abcdef0123456789abcdef
-  behavior:
-    list: blacklist
-    matching: byId
-    users:
-      monitor_disabled: true
+    admin_id: fedcba9876543210fedcba9876543210
   users:
-  - user_id: 0123456789abcdef0123456789abcdef
-    user_name: username
+  - user_id: aa00aa00aa00aa00aa00aa00aa00aa00
+    user_name: username00
     whitelist:
-    - lib_id: 0123456789abcdef0123456789abcdef
-      collection_type: media_type
-      path: /path/to/media
-      network_path: null
+    - lib_id: 00aa00aa00aa00aa00aa00aa00aa00aa
+      collection_type: media_type00
+      path: /path/to/media_type00
+      network_path: smb://localhost/media_type00
       lib_enabled: true
     blacklist:
-    - lib_id: 0123456789abcdef0123456789abcdef
-      collection_type: media_type
-      path: /path/to/media
-      network_path: null
+    - lib_id: 01ab01ab01ab01ab01ab01ab01ab01ab
+      collection_type: media_type01
+      path: /path/to/media_type01
+      network_path: smb://localhost/media_type01
       lib_enabled: true
 DEBUG: 0
 ...
