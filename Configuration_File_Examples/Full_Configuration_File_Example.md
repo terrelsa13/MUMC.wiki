@@ -1,4 +1,3 @@
-## Full Configuration File Example
 * These are all configuration variables MUMC recognizes and their default values.
    * Configuration files generated with a version of MUMC `<` [v5.8.0-beta](https://github.com/terrelsa13/MUMC/releases) will look like this.
 * Use the [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) to get detail about each variable.
@@ -468,7 +467,7 @@ DEBUG: 0
 ```
 
 ###
-[Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples) - See examples of the configuration file.
+[Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Configuration_File_Examples) - See examples of the configuration file.
 
 ###
-[Minimum Configuration File](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples#Minimum-Configuration-File) - Example of the minimum configuration file.
+[Minimum Configuration File](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Minimum_Configuration_File_Example) - Example of the minimum configuration file.

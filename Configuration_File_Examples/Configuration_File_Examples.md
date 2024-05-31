@@ -4,10 +4,10 @@
    * Moving forward MUMC will allow a subset of configuration variables.
 
    ## Minimum Configuration Example
-   * [Minimum `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples#Minimum-Configuration-File)
+   * [Minimum `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Minimum_Configuration_File_Example)
 
    ## Full Configuration Example
-   * [Full `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples#Full-Configuration-File)
+   * [Full `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Full_Configuration_File_Example)
 
 ###
 [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) - See what each configuration option does and how to use them.
