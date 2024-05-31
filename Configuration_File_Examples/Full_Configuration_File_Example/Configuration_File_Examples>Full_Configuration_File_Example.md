@@ -467,7 +467,7 @@ DEBUG: 0
 ```
 
 ###
-[Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Configuration_File_Examples) - See examples of the configuration file.
+[Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples) - See examples of the configuration file.
 
 ###
 [Minimum Configuration File](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Minimum_Configuration_File_Example) - Example of the minimum configuration file.

@@ -22,16 +22,16 @@ The following links are a good starting point to learn the crontab syntax:
 * https://crontab-generator.com/
 
 ###
-[Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology)
+[Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Terminology)
 
 ## Windows
 * There are many pages online, [like this one](https://www.askpython.com/python/examples/execute-python-windows-task-scheduler), showing how to use the Windows Task Scheduler to run a Python script.
 
 ###
-[Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology)
+[Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Terminology)
 
 ## Docker
 * tbd
 
 ###
-[Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Configuration-Terminology)
+[Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Terminology)
