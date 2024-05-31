@@ -39,8 +39,8 @@ admin_settings:
     auth_key: 0123456789abcdef0123456789abcdef
     admin_id: fedcba9876543210fedcba9876543210
   users:
-  - user_id: aa00aa00aa00aa00aa00aa00aa00aa00
-    user_name: username00
+  - user_id: ff99ff99ff99ff99ff99ff99ff99ff99
+    user_name: username99
     whitelist:
     - lib_id: 00aa00aa00aa00aa00aa00aa00aa00aa
       collection_type: media_type00

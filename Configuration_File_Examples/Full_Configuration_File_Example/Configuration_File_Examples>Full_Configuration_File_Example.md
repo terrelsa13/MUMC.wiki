@@ -442,8 +442,8 @@ admin_settings:
     users:
       monitor_disabled: true
   users:
-  - user_id: aa00aa00aa00aa00aa00aa00aa00aa00
-    user_name: username00
+  - user_id: ff99ff99ff99ff99ff99ff99ff99ff99
+    user_name: username99
     whitelist:
     - lib_id: 00aa00aa00aa00aa00aa00aa00aa00aa
       collection_type: media_type00
