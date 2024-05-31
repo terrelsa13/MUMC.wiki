@@ -1,0 +1,474 @@
+## Full Configuration File Example
+* These are all configuration variables MUMC recognizes and their default values.
+   * Configuration files generated with a version of MUMC `<` [v5.8.0-beta](https://github.com/terrelsa13/MUMC/releases) will look like this.
+* Use the [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) to get detail about each variable.
+
+###
+
+```yaml
+---
+version: 5.0.0
+basic_settings:
+  filter_statements:
+    movie:
+      played:
+        condition_days: -1
+        count_equality: '>='
+        count: 1
+      created:
+        condition_days: -1
+        count_equality: '>='
+        count: 1
+        behavioral_control: true
+    episode:
+      played:
+        condition_days: -1
+        count_equality: '>='
+        count: 1
+      created:
+        condition_days: -1
+        count_equality: '>='
+        count: 1
+        behavioral_control: true
+    audio:
+      played:
+        condition_days: -1
+        count_equality: '>='
+        count: 1
+      created:
+        condition_days: -1
+        count_equality: '>='
+        count: 1
+        behavioral_control: true
+    audiobook:
+      played:
+        condition_days: -1
+        count_equality: '>='
+        count: 1
+      created:
+        condition_days: -1
+        count_equality: '>='
+        count: 1
+        behavioral_control: true
+advanced_settings:
+  filter_statements:
+    movie:
+      query_filter:
+        favorited: true
+        whitetagged: false
+        blacktagged: true
+        whitelisted: false
+        blacklisted: true
+    episode:
+      query_filter:
+        favorited: true
+        whitetagged: false
+        blacktagged: true
+        whitelisted: false
+        blacklisted: true
+    audio:
+      query_filter:
+        favorited: true
+        whitetagged: false
+        blacktagged: true
+        whitelisted: false
+        blacklisted: true
+    audiobook:
+      query_filter:
+        favorited: true
+        whitetagged: false
+        blacktagged: true
+        whitelisted: false
+        blacklisted: true
+  behavioral_statements:
+    movie:
+      favorited:
+        action: keep
+        user_conditional: any
+        played_conditional: ignore
+        action_control: 3
+        dynamic_behavior: false
+        extra:
+          genre: 0
+          library_genre: 0
+      whitetagged:
+        action: keep
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+        tags: []
+      blacktagged:
+        action: delete
+        user_conditional: all
+        played_conditional: any_played
+        action_control: 0
+        dynamic_behavior: false
+        tags: []
+      whitelisted:
+        action: keep
+        user_conditional: any
+        played_conditional: ignore
+        action_control: 3
+        dynamic_behavior: false
+      blacklisted:
+        action: delete
+        user_conditional: any
+        played_conditional: any_played
+        action_control: 3
+        dynamic_behavior: false
+    episode:
+      favorited:
+        action: keep
+        user_conditional: any
+        played_conditional: ignore
+        action_control: 3
+        dynamic_behavior: false
+        extra:
+          genre: 0
+          season_genre: 0
+          series_genre: 0
+          library_genre: 0
+          studio_network: 0
+          studio_network_genre: 0
+      whitetagged:
+        action: keep
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+        tags: []
+      blacktagged:
+        action: delete
+        user_conditional: all
+        played_conditional: any_played
+        action_control: 0
+        dynamic_behavior: false
+        tags: []
+      whitelisted:
+        action: keep
+        user_conditional: any
+        played_conditional: ignore
+        action_control: 3
+        dynamic_behavior: false
+      blacklisted:
+        action: delete
+        user_conditional: all
+        played_conditional: all_played
+        action_control: 3
+        dynamic_behavior: true
+    audio:
+      favorited:
+        action: keep
+        user_conditional: any
+        played_conditional: ignore
+        action_control: 3
+        dynamic_behavior: false
+        extra:
+          genre: 0
+          album_genre: 0
+          library_genre: 0
+          track_artist: 0
+          album_artist: 0
+      whitetagged:
+        action: keep
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+        tags: []
+      blacktagged:
+        action: delete
+        user_conditional: all
+        played_conditional: any_played
+        action_control: 0
+        dynamic_behavior: false
+        tags: []
+      whitelisted:
+        action: keep
+        user_conditional: any
+        played_conditional: ignore
+        action_control: 3
+        dynamic_behavior: false
+      blacklisted:
+        action: delete
+        user_conditional: any
+        played_conditional: any_played
+        action_control: 3
+        dynamic_behavior: false
+    audiobook:
+      favorited:
+        action: keep
+        user_conditional: any
+        played_conditional: ignore
+        action_control: 3
+        dynamic_behavior: false
+        extra:
+          genre: 0
+          audiobook_genre: 0
+          library_genre: 0
+          track_author: 0
+          author: 0
+          library_author: 0
+      whitetagged:
+        action: keep
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+        tags: []
+      blacktagged:
+        action: delete
+        user_conditional: all
+        played_conditional: any_played
+        action_control: 0
+        dynamic_behavior: false
+        tags: []
+      whitelisted:
+        action: keep
+        user_conditional: any
+        played_conditional: ignore
+        action_control: 3
+        dynamic_behavior: false
+      blacklisted:
+        action: delete
+        user_conditional: any
+        played_conditional: any_played
+        action_control: 3
+        dynamic_behavior: false
+  whitetags: []
+  blacktags: []
+  delete_empty_folders:
+    episode:
+      season: false
+      series: false
+  episode_control:
+    minimum_episodes: 0
+    minimum_played_episodes: 0
+    minimum_episodes_behavior: Max Played Min Unplayed
+  trakt_fix:
+    set_missing_last_played_date:
+      movie: true
+      episode: true
+      audio: true
+      audiobook: true
+  console_controls:
+    headers:
+      script:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      user:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      summary:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+    footers:
+      script:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+    warnings:
+      script:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+    movie:
+      delete:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      keep:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      post_processing:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      summary:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+    episode:
+      delete:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      keep:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      post_processing:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      summary:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          backgroDEBUGund:
+            color: ''
+    audio:
+      delete:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      keep:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      post_processing:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      summary:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+    audiobook:
+      delete:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      keep:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      post_processing:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+      summary:
+        show: true
+        formatting:
+          font:
+            color: ''
+            style: ''
+          background:
+            color: ''
+  UPDATE_CONFIG: false
+  REMOVE_FILES: false
+admin_settings:
+  server:
+    brand: emby
+    url: http://localhost:8096
+    auth_key: 0123456789abcdef0123456789abcdef
+    admin_id: 0123456789abcdef0123456789abcdef
+  behavior:
+    list: blacklist
+    matching: byId
+    users:
+      monitor_disabled: true
+  users:
+  - user_id: 0123456789abcdef0123456789abcdef
+    user_name: username
+    whitelist:
+    - lib_id: 0123456789abcdef0123456789abcdef
+      collection_type: media_type
+      path: /path/to/media
+      network_path: null
+      lib_enabled: true
+    blacklist:
+    - lib_id: 0123456789abcdef0123456789abcdef
+      collection_type: media_type
+      path: /path/to/media
+      network_path: null
+      lib_enabled: true
+  api_controls:
+    attempts: 4
+    item_limit: 25
+  cache:
+    size: 32
+    fallback_behavior: LRU
+    minimum_age: 200
+DEBUG: 0
+...
+```
+
+###
+[Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples) - See examples of the configuration file.
+
+###
+[Minimum Configuration File](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples#Minimum-Configuration-File) - Example of the minimum configuration file.

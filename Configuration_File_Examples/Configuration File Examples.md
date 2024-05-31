@@ -1,0 +1,16 @@
+# `mumc_config.yaml`
+* There are serveral configuration variables that can be used to customize MUMC to run exactly the way you want it to.
+* MUMC [v5.8.0-beta](https://github.com/terrelsa13/MUMC/releases) and later no longer require having all configuration variables in the `mumc_config.yaml`.
+   * Moving forward MUMC will allow a subset of configuration variables.
+
+   ## Minimum Configuration Example
+   * [Minimum `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples#Minimum-Configuration-File)
+
+   ## Full Configuration Example
+   * [Full `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples#Full-Configuration-File)
+
+###
+[Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) - See what each configuration option does and how to use them.
+
+###
+[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

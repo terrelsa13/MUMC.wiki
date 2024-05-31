@@ -16,7 +16,8 @@ Version number of MUMC the configuration file was last modified with.
   * A message is printed to the console
   * The configuration file is updated with default values for the new configuration options
   * The MUMC continues to execute normally
-
+#
+* If MUMC is run without the ```version``` variable, MUMC will attempt to create a new ```mumc_config.yaml```
 -------------
 Example:
 ```yaml
