@@ -33,4 +33,4 @@
 * ```user``` and ```monitored_user``` are often used interchangeably.
 
 ###
-[Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples) - See examples of the configuration file.
+[See Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples)

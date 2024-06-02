@@ -58,7 +58,7 @@ DEBUG: 0
 ```
 
 ###
-[Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples) - See examples of the configuration file.
+[See Full Configuration File Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Full_Configuration_File_Example)
 
 ###
-[Full Configuration File](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Full_Configuration_File_Example) - Example of the full configuration file.
+[Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples) - Go back

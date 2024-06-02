@@ -21,4 +21,4 @@
 * # [DEBUG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-DEBUG)
 
 ###
-[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.
+[Check Out Additional Information About MUMC](https://github.com/terrelsa13/MUMC/wiki/Additional_Information)

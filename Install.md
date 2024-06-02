@@ -147,7 +147,7 @@
       * Select the "Deploy the stack" button.
 
       **Docker CLI**
-      * Once the images are pulled MUMC will be waiting for us to finish creating the ```mumc_config.yaml``` file.
+      * Wait for the images to finish downloading.
 
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run#docker)
 ##

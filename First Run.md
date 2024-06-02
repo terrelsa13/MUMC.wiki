@@ -30,19 +30,20 @@
    ```
    sudo docker ps
    ```
-3. You should see at least one row with name of ```mumc``` (or whatever name you chose) under the "Names" column.
-4. Next we need to enter the container using this name.
+3. You should see at one row with name of ```mumc``` (or whatever name you chose) under the "Names" column.
+4. Next we need to enter the container using its name.
 5. Type the following command into the terminal window:
    ```
    sudo docker exec -it mumc bash
    ```
-6. You should now be inside of the MUMC container. And inside of the ```/usr/src/app``` directory.
+6. You should now be inside of the MUMC container. And in the ```/usr/src/app``` directory.
 7. Type the following command into the terminal window:
    ```
    ./mumc.py
    ```
 8. Follow the steps for creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
-9. Once the configuration builder is completed the container will continuously try to run; but fail because no media is configured to be deleted.
+9. Once the configuration builder is completed the container will restart and continuously try to run.
+   1. The container will now continuously fail/restart/fail/restart/etc... because no media is configured to be deleted in the configuration file.
 10. On the host machine; use your favorite text editor to finsih setting up the configuration file.
     1. Remember is it located here: ```/opt/MUMC/mumc_config.yaml``` (unless you chose a different path and/or file name).
 

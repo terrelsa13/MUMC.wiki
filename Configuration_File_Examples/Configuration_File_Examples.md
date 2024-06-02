@@ -6,13 +6,13 @@
    * Any missing configuration variables will assume their default value.
 
    ## Minimum Configuration Example
-   * [Minimum `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Minimum_Configuration_File_Example)
+   * [See Minimum `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Minimum_Configuration_File_Example)
 
    ## Full Configuration Example
-   * [Full `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Full_Configuration_File_Example)
+   * [See Full `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Full_Configuration_File_Example)
 
 ###
 [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) - See what each configuration option does and how to use them.
 
 ###
-[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.
+[Check Out Additional Information About MUMC](https://github.com/terrelsa13/MUMC/wiki/Additional_Information)
