@@ -7,9 +7,9 @@
 1. Python3.8 is the minimum required version
 2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
 3. Find the installed python3 version by typing the following command in the terminal window:
-```bash
-python3.8 -V
-```
+   ```bash
+   python3.8 -V
+   ```
    * You may need to try the above command with ```python3.9 -V```, ```python3.10 -V```, etc... depending on the version of Python already installed
 4. The output should look something like this: ```Pyton3.8.0```
 5. If your Python3 version is >= ```Python 3.8.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
@@ -18,9 +18,9 @@ python3.8 -V
    * Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install additional Python versions as alternate installs
 ### Check Python3-pip Version:
 1. In a terminal window type the following command:
-```bash
-pip3 -V
-```
+   ```bash
+   pip3 -V
+   ```
 2. The output should look something like this: ```pip #.#.# etc... (Python3.8)```; make sure the python version at the end is >= ```Python3.8```
 3. If pip3 is installed jump to the [Install Git](https://github.com/terrelsa13/MUMC/wiki/Install#install-git) section
 ### Install Python3-pip
@@ -29,21 +29,21 @@ pip3 -V
 * You can also select your OS and follow ```git```'s installation [instructions](https://git-scm.com/downloads).
 * Or perform the step below
    1. In a terminal window type the following command:
-   ```bash
-   sudo apt update && sudo apt install git -y
-   ```
+      ```bash
+      sudo apt update && sudo apt install git -y
+      ```
 ### Clone MUMC Repo
 * The example will install **MUMC** to the ```/opt/MUMC``` directory.
    * **MUMC** may be installed to a different directory if desired.
 1. In a terminal window type the following command:
-```bash
-cd /opt && sudo git clone https://github.com/terrelsa13/MUMC.git
-```
+   ```bash
+   cd /opt && sudo git clone https://github.com/terrelsa13/MUMC.git
+   ```
 2. The MUMC directory should now exist as ```/opt/MUMC``` and its contents will currently belong to the ```root``` user
 3. Change the MUMC directory's ```user:group``` to the current user's by typing the following command in the terminal:
-```bash
-sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
-```
+   ```bash
+   sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
+   ```
 ### Installing MUMC Dependencies
 1. MUMC requires the following Python3 packages:
    * ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log``` [issue#86](https://github.com/terrelsa13/MUMC/issues/86)
@@ -52,9 +52,9 @@ sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
    * ```six``` - Used by ```python_dateutil```
 2. These can be installed by using the ```requirements.txt``` in the ```/opt/MUMC``` directory
 3. In a terminal window type the following command: 
-```bash
-cd /opt/MUMC && pip3 install -r requirements.txt
-```
+   ```bash
+   cd /opt/MUMC && pip3 install -r requirements.txt
+   ```
 
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run#linux)
 
@@ -77,9 +77,9 @@ cd /opt/MUMC && pip3 install -r requirements.txt
 2. Hold shift and right click the folder with your username.
 3. In the menu select 'Open PowerShell window here'
 4. In the PowerShell window type the following command:
-```shell
-git clone https://github.com/terrelsa13/MUMC.git
-```
+   ```shell
+   git clone https://github.com/terrelsa13/MUMC.git
+   ```
 5. Once the clone is completed, navigate to ```C:\Users\[your_user_name]\MUMC```
    * ([your_user_name] is the username you are logged in as.)
 ### Installing MUMC Dependencies
@@ -90,9 +90,9 @@ git clone https://github.com/terrelsa13/MUMC.git
    * ```six``` - Used by ```python_dateutil```
 2. These can be installed by using the ```requirements.txt``` in the ```C:\Users\[your_user_name]\MUMC``` directory
 3. In a PowerShell window type the following command: 
-```shell
-cd C:\Users\[your_user_name]\MUMC; pip3 install -r requirements.txt
-```
+   ```shell
+   cd C:\Users\[your_user_name]\MUMC; pip3 install -r requirements.txt
+   ```
 
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run#windows)
 

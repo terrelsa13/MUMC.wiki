@@ -1,9 +1,9 @@
 ## Linux
 1. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
 2. In the terminal window type the following command:
-```
-crontab -e
-```
+   ```
+   crontab -e
+   ```
 3. In the crontab file, type one of the following commands:
 
    #### Example #1
