@@ -123,7 +123,7 @@
             environment:
                TZ: America/New_York
             volumes:
-               - /opt/MUMC/mumc_config.yaml:/usr/src/app/mumc_config.yaml
+               - "/opt/MUMC/mumc_config.yaml:/usr/src/app/mumc_config.yaml"
       ```
       * Take note: The first half of the line underneath `volumes:` contains the path from step#3. Make the necessary changes if your path is different.
 
