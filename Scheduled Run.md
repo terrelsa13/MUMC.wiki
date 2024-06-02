@@ -31,7 +31,8 @@ The following links are a good starting point to learn the crontab syntax:
 [Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Terminology)
 
 ## Docker
-* tbd
+* Nothing to do here.
+* MUMC is continuously running.
 
 ###
 [Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Terminology)

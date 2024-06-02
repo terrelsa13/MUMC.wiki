@@ -99,9 +99,54 @@ cd C:\Users\[your_user_name]\MUMC; pip3 install -r requirements.txt
 ##
 ##
 # Docker
-```bash
-docker pull ghcr.io/terrelsa13/mumc:latest
-```
+1. Install either Docker Engine or Docker Desktop on your host OS.
+   1. [Install Docker Engine](https://docs.docker.com/engine/install/) on your host OS.
+   2. [Docker Desktop](https://docs.docker.com/desktop/) on your host OS.
+2. [Install Portainer](https://docs.portainer.io/start/install-ce/server/docker/linux) on your host OS.
+3. On the host machine create an empty file named ```mumc_config.yaml```. For this installation example the file will be located here: ```/opt/MUMC/mumc_config.yaml```.
+
+      **Portainer:**
+      * Open your portainer instance and navigate to:
+      * Home > Dashboard > Stacks
+      * Select the "Add stack" button
+      * In the "name" textbox enter: mumc
+      * In the "Web editor" textbox copy/paste the docker compose commands below.
+
+      ```yaml
+      version: "3.9"
+      services:
+         mumc:
+            image: ghcr.io/terrelsa13/mumc:latest
+            container_name: mumc
+            restart: unless-stopped
+         environment:
+            TZ: America/New_York
+         volumes:
+            - "/opt/MUMC/mumc_config.yaml:/usr/src/app/mumc_config.yaml"
+      ```
+      * Take note: The first half of the line underneath `volumes:` contains the path from step#3. Make the necessary changes if your path is different.
+
+      **Docker CLI:**
+      * Open a terminal window.
+      * Copy/Paste the docker command below (single line).
+
+      ```
+      sudo docker run -d --name mumc --restart=unless-stopped -v /opt/MUMC/mumc_config.yaml:/usr/src/app/mumc_config.yaml -e TZ=America/New_York ghcr.io/terrelsa13/mumc:latest
+      ```
+
+      * Take note: The first half of the '-v' flag contains the path from step#3. Make the necessary changes if your path is different.
+
+      **Image tags**
+      * `ghcr.io/terrelsa13/mumc:latest` - The latest stable release.
+      * `ghcr.io/terrelsa13/mumc:MUMC_dev` - The latest beta release.
+
+4. Start the container.
+
+      **Portainer:**
+      * Select the "Deploy the stack" button.
+
+      **Docker CLI**
+      * Once the images are pulled MUMC will be waiting for us to finish creating the ```mumc_config.yaml``` file.
 
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run#docker)
 ##
