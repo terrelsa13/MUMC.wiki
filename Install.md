@@ -103,7 +103,8 @@
    1. [Install Docker Engine](https://docs.docker.com/engine/install/) on your host machine.
    2. [Docker Desktop](https://docs.docker.com/desktop/) on your host machine.
 2. [Install Portainer](https://docs.portainer.io/start/install-ce/server/docker/linux) on your host machine.
-3. On the host machine create an empty file named ```mumc_config.yaml```. For this installation example the file will be located here: ```/opt/MUMC/mumc_config.yaml```.
+3. On the host machine create an empty file named ```mumc_config.yaml```.
+   1. For this installation example the file will be located here: ```/opt/MUMC/mumc_config.yaml```.
 
       **Portainer:**
       * Open your portainer instance and navigate to:
