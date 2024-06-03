@@ -30,7 +30,7 @@
    ```
    sudo docker ps
    ```
-3. You should see at one row with name of ```mumc``` (or whatever name you chose) under the "Names" column.
+3. You should see one row with name of ```mumc``` (or whatever name you chose) under the "Names" column.
 4. Next we need to enter the container using its name.
 5. Type the following command into the terminal window:
    ```

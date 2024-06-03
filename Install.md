@@ -99,6 +99,7 @@
 ##
 ##
 # Docker
+#### Docker Engine + Portainer is the recommended way to run MUMC
 1. Install either Docker Engine or Docker Desktop on your host machine.
    1. [Install Docker Engine](https://docs.docker.com/engine/install/) on your host machine.
    2. [Docker Desktop](https://docs.docker.com/desktop/) on your host machine.
