@@ -105,7 +105,10 @@
    2. [Docker Desktop](https://docs.docker.com/desktop/) on your host machine.
 2. [Install Portainer](https://docs.portainer.io/start/install-ce/server/docker/linux) on your host machine.
 3. On the host machine create an empty file named ```mumc_config.yaml```.
-   1. For this installation example the file will be located here: ```/opt/MUMC/mumc_config.yaml```.
+   1. For this installation example the file will be located here: ```/opt/MUMC/config/mumc_config.yaml```.
+4. Give current user permissions to the `/opt/MUMC` directory: ```chown -R $(id -un)):$(id -gn) /opt/MUMC```.
+5. Add current user to docker group: ```sudo usermod -aG docker $USER```
+   1. Restart Docker: ```sudo systemctl restart docker``` OR... restart host machine.
 
       **Portainer:**
       * Open your portainer instance and navigate to:
@@ -120,11 +123,12 @@
          mumc:
             image: ghcr.io/terrelsa13/mumc:MUMC_dev
             container_name: mumc
-            restart: unless-stopped
+            restart: on-failure:1
             environment:
                TZ: America/New_York
+               CMDLINE_ARGS: ""
             volumes:
-               - "/opt/MUMC/mumc_config.yaml:/usr/src/app/mumc_config.yaml"
+               - "/opt/MUMC/config:/usr/src/app/config"
       ```
       * Take note: The first half of the line underneath `volumes:` contains the path from step#3. Make the necessary changes if your path is different.
 
@@ -133,16 +137,16 @@
       * Copy/Paste the docker command below (single line).
 
       ```
-      sudo docker run -d --name mumc --restart=unless-stopped -v /opt/MUMC/mumc_config.yaml:/usr/src/app/mumc_config.yaml -e TZ=America/New_York ghcr.io/terrelsa13/mumc:latest
+      sudo docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:latest
       ```
 
       * Take note: The first half of the '-v' flag contains the path from step#3. Make the necessary changes if your path is different.
 
       **Image tags**
-      * `ghcr.io/terrelsa13/mumc:latest` - The latest stable release.
+      * ~~`ghcr.io/terrelsa13/mumc:latest` - The latest stable release.~~ Not supported yet.
       * `ghcr.io/terrelsa13/mumc:MUMC_dev` - The latest beta release.
 
-4. Start the container.
+6. Start the container.
 
       **Portainer:**
       * Select the "Deploy the stack" button.

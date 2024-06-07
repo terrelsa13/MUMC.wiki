@@ -26,32 +26,38 @@
 
 ## Docker
 1. Open a terminal window on the host machine (aka the machine with Docker and/or Portainer installed on it.)
+
 2. Type the following command into the terminal window:
    ```
    sudo docker ps
    ```
+
 3. You should see one row with name of ```mumc``` (or whatever name you chose) under the "Names" column.
+
 4. Next we need to enter the container using its name.
+
 5. Type the following command into the terminal window:
    ```
    sudo docker exec -it mumc bash
    ```
-6. You should now be inside of the MUMC container. And in the ```/usr/src/app``` directory.
-7. Type the following command into the terminal window:
-   ```
-   ./mumc.py
-   ```
-8. Follow the steps for creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
-9. Once the configuration builder is completed the container will restart and continuously try to run.
-   1. The container will now continuously fail/restart/fail/restart/etc... because no media is configured to be deleted in the configuration file.
-10. On the host machine; use your favorite text editor to finsih setting up the configuration file.
-    1. Remember is it located here: ```/opt/MUMC/mumc_config.yaml``` (unless you chose a different path and/or file name).
 
-#
-* **Note:** Because MUMC is continuously running, configuration changes will not immediately take effect.
-* You will either need to:
-   * Restart the mumc container using: ```sudo docker restart mumc```.
-   * Or wait for the current run to finish and the next run to start with the updated configuration changes.
+6. You should now be inside of the MUMC container. And in the ```/usr/src/app``` directory.
+
+7. Next we will force MUMC to create a new ```mumc_config.yaml```.
+
+8. Type the following command into the terminal window:
+   ```
+   ./mumc.py -c /usr/src/app/config/mumc_config.py
+   ```
+   1. If MUMC is not forced to create the config here ```/usr/src/app/config/mumc_config.py``` it will be created in ```/usr/src/app/mumc_config.py``` where you may not be able to modify it.
+
+9. First time the script is run, it will walk through creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
+
+10. Once the configuration builder is completed MUMC will close the current terminal session.
+    1. In the background MUMC will find `mumc_config.yaml`, run twice, and stop.
+
+12. On the host machine; use your favorite text editor to finsih setting up the configuration file.
+    1. Remember is it located here on the host machine: ```/opt/MUMC/config/mumc_config.yaml``` (unless you chose a different path and/or file name).
 
 ###
 [Run MUMC automatically](https://github.com/terrelsa13/MUMC/wiki/Scheduled-Run#docker)

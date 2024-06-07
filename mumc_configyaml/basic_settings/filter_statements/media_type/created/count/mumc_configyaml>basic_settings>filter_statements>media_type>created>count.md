@@ -10,7 +10,7 @@ basic_settings:
         count: integer
 ```
 * ```count``` : Find media_items with a **played** ```count``` relative to this number.
-  * **1-730500** - Number of times a media_item has been **played**
+  * **0-730500** - Number of times a media_item has been **played**
 
 -------------
 Example:
