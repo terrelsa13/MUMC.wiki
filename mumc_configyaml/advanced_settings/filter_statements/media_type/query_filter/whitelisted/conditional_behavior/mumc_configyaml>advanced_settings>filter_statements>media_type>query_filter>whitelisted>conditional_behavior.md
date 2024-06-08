@@ -19,16 +19,15 @@ advanced_settings:
   2. **whitetag**
   3. **blacktag**
   4. **whitelist**
-  5. **blacklist**
+  5. ~~**blacklist**~~ (not possible to have a whitelisted and blacklisted media_item)
 
 * The ```conditional_behaviors``` have a priority as shown above; where **favorite** is the highest priority and **blacklist** is the lowest priority.
 
 -------------
 Example:
 ```yaml
-favorited: true
+favorited: false
 whitetagged: false
 blacktagged: true
 whitelisted: false
-blacklisted: true
 ```

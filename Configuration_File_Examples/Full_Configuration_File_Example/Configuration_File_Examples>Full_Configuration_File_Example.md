@@ -54,32 +54,52 @@ advanced_settings:
   filter_statements:
     movie:
       query_filter:
-        favorited: true
-        whitetagged: false
-        blacktagged: true
-        whitelisted: false
-        blacklisted: true
+        whitelisted:
+          favorited: false
+          whitetagged: false
+          blacktagged: true
+          whitelisted: false
+        blacklisted:
+          favorited: true
+          whitetagged: false
+          blacktagged: true
+          blacklisted: true
     episode:
       query_filter:
-        favorited: true
-        whitetagged: false
-        blacktagged: true
-        whitelisted: false
-        blacklisted: true
+        whitelisted:
+          favorited: false
+          whitetagged: false
+          blacktagged: true
+          whitelisted: false
+        blacklisted:
+          favorited: true
+          whitetagged: false
+          blacktagged: true
+          blacklisted: true
     audio:
       query_filter:
-        favorited: true
-        whitetagged: false
-        blacktagged: true
-        whitelisted: false
-        blacklisted: true
+        whitelisted:
+          favorited: false
+          whitetagged: false
+          blacktagged: true
+          whitelisted: false
+        blacklisted:
+          favorited: true
+          whitetagged: false
+          blacktagged: true
+          blacklisted: true
     audiobook:
       query_filter:
-        favorited: true
-        whitetagged: false
-        blacktagged: true
-        whitelisted: false
-        blacklisted: true
+        whitelisted:
+          favorited: false
+          whitetagged: false
+          blacktagged: true
+          whitelisted: false
+        blacklisted:
+          favorited: true
+          whitetagged: false
+          blacktagged: true
+          blacklisted: true
   behavioral_statements:
     movie:
       favorited:
