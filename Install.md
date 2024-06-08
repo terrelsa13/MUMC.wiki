@@ -160,7 +160,7 @@
       * Copy/Paste the docker command below (single line).
 
       ```
-      sudo docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:latest
+      docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e=CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:MUMC_dev
       ```
 
       * Take note: The first half of the '-v' flag contains the path from step#3. Make the necessary changes if your path is different.
