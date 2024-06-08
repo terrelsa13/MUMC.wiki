@@ -137,7 +137,7 @@
       * Open your portainer instance and navigate to:
       * Home > Dashboard > Stacks
       * Select the "Add stack" button
-      * In the "name" textbox enter: mumc
+      * In the "name" textbox enter: ```mumc```
       * In the "Web editor" textbox copy/paste the docker compose commands below.
 
       ```yaml
