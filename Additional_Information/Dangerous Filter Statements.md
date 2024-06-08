@@ -2,7 +2,9 @@
 
 * You are **SOLEY RESPONSIBLE** if you misconfigure your filter_statements and delete large portions of your library.
 
-* It is recommended to keep ```REMOVE_FILES: false``` until you are certain MUMC is configured exactly as you want it to be.
+* It is HIGHLY recommended to backup all of your media.
+
+* It is HIGHLY recommended to keep ```REMOVE_FILES: false``` until you are certain MUMC is configured exactly as you want it to be.
 
 -------------
 

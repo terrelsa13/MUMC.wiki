@@ -18,12 +18,14 @@ admin_settings:
 - In general, you want to match ```media_item```s to their parent library by the library's path.
 - Child folders of a library will be treated individually.
   - Unless they share the same path.
+- Libraries that do not have an option to add path or have no path will never match.
+  - This technically should not be possible
 
 ### Use _byNetworkPath_ When
 - In general, you want to match ```media_item```s to their parent library by the library's network path.
 - Child folders of a library will be treated individually.
   - Unless they share the same network path.
-- Collections and similar libraries that do not have an option to add network path data will not be shown when **byNetworkPath** is chosen.
+- Libraries that do not have an option to add network path or have no network path will never match.
 
 ## Matching _byId_
 
@@ -54,7 +56,6 @@ admin_settings:
 - **It is important to note:** The library's Id is still used to query Emby/Jellyfin for ```media_item```s.
 - The library's path and [media_item]()'s path are used for comparison.
 - The path can also be compared to other [monitored_user]()'s library paths associated to them in the configuration file.
-- Filtering **byPath** requires network folders **are not** configured for the library.
 
 ## Matching _byNetworkPath_
 
@@ -70,7 +71,6 @@ admin_settings:
 - The library's network path and [media_item]()'s network path are used for comparison.
 - The network path can also be compared to other [monitored_user]()'s library network paths associated to them in the configuration file.
 - Collections and possibly similar libraries may not have an option to add a network path.
-- Filtering **byNetworkPath** requires network folders **are** configured.
 
 ###
 [Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

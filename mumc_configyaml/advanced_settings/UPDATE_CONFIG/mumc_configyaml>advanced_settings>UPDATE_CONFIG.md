@@ -7,11 +7,13 @@ advanced_settings:
   UPDATE_CONFIG: boolean
 ```
 * Enable/Disable the configuration file updater.
-* Add new users or edit existing monitored users
+* Add new users
+* Remove old usrs
+* Add libraries to users
+* Remove libaries from users
   * **false** - Operate normally
   * **true**  - Enable configuration editor mode (will NOT look for media_items)
 
-* The updater is not able to remove existing monitored users
 * Resets ```REMOVE_FILES:``` to ```false```
 
 -------------
