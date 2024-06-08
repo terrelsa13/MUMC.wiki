@@ -1,5 +1,5 @@
 * __Parent__:
-  * [whitelisted](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-whitelisted)
+  * [whitelisted](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-filter_statements-media_type-query_filter-whitelisted)
 -------------
 * __Description__
 ```yaml
