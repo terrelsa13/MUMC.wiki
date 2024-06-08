@@ -104,13 +104,36 @@
    1. [Install Docker Engine](https://docs.docker.com/engine/install/) on your host machine.
    2. [Docker Desktop](https://docs.docker.com/desktop/) on your host machine.
 2. [Install Portainer](https://docs.portainer.io/start/install-ce/server/docker/linux) on your host machine.
-3. On the host machine create an empty file named ```mumc_config.yaml```.
-   1. For this installation example the file will be located here: ```/opt/MUMC/config/mumc_config.yaml```.
-4. Give current user permissions to the `/opt/MUMC` directory: ```chown -R $(id -un)):$(id -gn) /opt/MUMC```.
-5. Add current user to docker group: ```sudo usermod -aG docker $USER```
-   1. Restart Docker: ```sudo systemctl restart docker``` OR... restart host machine.
+3. On the host machine create a blank config file using the following command:
+   ```bash
+   sudo mkdir -p /opt/MUMC/config
+   ```
+4. Give the current user permissions to the config directory using the following command:
+   ```bash
+   sudo chown -R $(id -un):$(id -gn) /opt/MUMC
+   ```
+5. Create an empty config file using the following commands:
+   ```
+   touch /opt/MUMC/config/mumc_config.yaml
+   ```
+   ```
+   touch /opt/MUMC/config/mumc_DEBUG.log
+   ```
+   ```
+   touch /opt/MUMC/config/mumc_CRON_OUTPUT.log
+   ```
 
-      **Portainer:**
+6. Add current user to docker group using the following command:
+   ```bash
+   sudo usermod -aG docker $USER
+   ```
+7. Restart Docker to so the current user is able to execute Docker commands:
+   ```bash
+   sudo systemctl restart docker
+   ```
+   OR... restart the host machine.
+
+   **Portainer:**
       * Open your portainer instance and navigate to:
       * Home > Dashboard > Stacks
       * Select the "Add stack" button
@@ -132,7 +155,7 @@
       ```
       * Take note: The first half of the line underneath `volumes:` contains the path from step#3. Make the necessary changes if your path is different.
 
-      **Docker CLI:**
+   **Docker CLI:**
       * Open a terminal window.
       * Copy/Paste the docker command below (single line).
 
@@ -146,7 +169,7 @@
       * ~~`ghcr.io/terrelsa13/mumc:latest` - The latest stable release.~~ Not supported yet.
       * `ghcr.io/terrelsa13/mumc:MUMC_dev` - The latest beta release.
 
-6. Start the container.
+8. Start the container.
 
       **Portainer:**
       * Select the "Deploy the stack" button.
