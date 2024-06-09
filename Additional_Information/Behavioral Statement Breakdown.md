@@ -1,5 +1,11 @@
 ## Description
 - Specify the ```action``` MUMC will take when a ```behavioral_statement``` is evaluated.
+- The goal of a behavioral statement is to determine which of the 3 possible actions to take:
+   1. **Delete** - Add media_item to the list of items to be deleted.
+   2. **Keep** - Remove media_item from the list of items to be deleted.
+   3. **No Action** - Do nothing to the media_item.
+      1. Do not add media_item to the list of items to be deleted.
+      2. Do not remove media_item from the list of items to be deleted.
 
 ```yaml
 advance_settings:
