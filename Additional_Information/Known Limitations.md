@@ -15,10 +15,10 @@
   - media_items are queried per-user based on their played/unplayed status
   - each media_item is evaluated for last played date, created date, and/or played count
 
-## Query Delete/Keep vs True Delete/Keep
+## Per-User Query Delete/Keep vs True Delete/Keep
 - During the **querying** of media_items for each user; a best guess delete or keep state is shown for the specific user.
 - The **true** delete or keep state of a media_item cannot be known during the **querying** of media_items for each user.
-- During post-processing is when each media_items goes through [behavioral_controls]() and the **true** delete or keep state is determined using data from all specified users.
+- During post-processing is when each media_items goes through [behavioral_statementss](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and the **true** delete or keep state is determined using data from all specified users.
 
 ## Library Permissions vs Sub-Folder Permissions
 - Both Emby and Jellyfin allow libraries to include multiple sub-folders.
