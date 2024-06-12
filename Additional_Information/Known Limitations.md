@@ -27,7 +27,7 @@
 - Emby allows assigning individual users access to individual sub-folders within libraries.
    - **Jellyfin does NOT allow assigning individual users access to individual sub-folders within libraries.**
 
-When setting up and editing the `mumc_config.yaml`, there are [3 options](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder#description) for how users and libraries will be selected. When option `0 - Select users and libraries` or option `2 - Select libraries only` is chosen for a Jellyfin server, MUMC automatically links sub-folders within the same library together. (i.e. Selecting one sub-folder will select all sub-folders with the same library Id.)
+When setting up and editing the `mumc_config.yaml`, there are [3 options](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder#description) for how users and libraries will be selected. When option `0 - Select users and libraries` or option `2 - Select libraries only` are chosen for a Jellyfin server, MUMC automatically links sub-folders within the same library together. (i.e. Selecting one sub-folder will select all sub-folders with the same library Id.)
 
 For Jellyfin, if the `mumc_config.yaml` is manually modified to have sub-folders from the same library split across the `blacklist` and `whitelist` user library sections, media_items from both sub-folders will show as `blacklisted` and `whitelisted` in the console output. As mentioned, this should not happen unless the `mumc_config.yaml` is manually modified.
 
