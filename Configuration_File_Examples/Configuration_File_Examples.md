@@ -1,5 +1,9 @@
 # `mumc_config.yaml`
 * There are serveral configuration variables that can be used to customize MUMC to run exactly the way you want it to.
+* The configuration file can be in any of these locations:
+   1. `../MUMC/mumc_config.yaml`
+   2. `../MUMC/config/mumc_config.yaml`
+   3. When using the `-c` [commandline argument](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options) `/some/path/to/mumc_config.yaml`
 * MUMC [v5.8.0-beta](https://github.com/terrelsa13/MUMC/releases) and later no longer require having EVERY configuration variable in the `mumc_config.yaml`.
    * Moving forward MUMC will allow a subset of configuration variables.
    * Additional configuration variables can be added individually.
