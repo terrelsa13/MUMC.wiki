@@ -58,48 +58,48 @@ advanced_settings:
           favorited: false
           whitetagged: false
           blacktagged: true
-          whitelisted: false
+          played: false
         blacklisted:
           favorited: true
           whitetagged: false
           blacktagged: true
-          blacklisted: true
+          played: true
     episode:
       query_filter:
         whitelisted:
           favorited: false
           whitetagged: false
           blacktagged: true
-          whitelisted: false
+          played: false
         blacklisted:
           favorited: true
           whitetagged: false
           blacktagged: true
-          blacklisted: true
+          played: true
     audio:
       query_filter:
         whitelisted:
           favorited: false
           whitetagged: false
           blacktagged: true
-          whitelisted: false
+          played: false
         blacklisted:
           favorited: true
           whitetagged: false
           blacktagged: true
-          blacklisted: true
+          played: true
     audiobook:
       query_filter:
         whitelisted:
           favorited: false
           whitetagged: false
           blacktagged: true
-          whitelisted: false
+          played: false
         blacklisted:
           favorited: true
           whitetagged: false
           blacktagged: true
-          blacklisted: true
+          played: true
   behavioral_statements:
     movie:
       favorited:
