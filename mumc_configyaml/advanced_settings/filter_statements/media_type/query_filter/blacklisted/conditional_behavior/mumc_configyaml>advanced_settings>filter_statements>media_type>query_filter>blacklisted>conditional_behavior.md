@@ -19,7 +19,7 @@ advanced_settings:
   2. **whitetag**
   3. **blacktag**
   4. ~~**whitelist**~~ (not possible to have a blacklisted and whitelisted media_item)
-  5. **blacklist**
+  5. **blacklist** (i.e. played)
 
 * The ```conditional_behaviors``` have a priority as shown above; where **favorite** is the highest priority and **blacklist** is the lowest priority.
 
@@ -29,5 +29,5 @@ Example:
 favorited: true
 whitetagged: false
 blacktagged: true
-blacklisted: true
+played: true
 ```
