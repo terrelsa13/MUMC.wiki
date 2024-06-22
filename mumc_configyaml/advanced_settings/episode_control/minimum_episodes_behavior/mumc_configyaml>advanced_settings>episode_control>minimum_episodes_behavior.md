@@ -19,7 +19,7 @@ advanced_settings:
   * '**Min Unplayed**' - The first user with the lowest number of unplayed episodes to be deleted for each series.
 
 * The **Max**/**Min** **Played**/**Unplayed** values can be mixed and matched. For example...
-  * '**Max Unplayed Min Played**' - The number of played episodes to be deleted is based off the user with the highest number of unplayed episodes to be deleted for a specific tv series. The number of unplayed episodes to be deleted is based off the user with the lowest number of played episodes to be deleted for a specific series.
+  * '**Max Played Min Unplayed**' - The number of played episodes to be deleted is based off the first user with the highest number of played episodes to be deleted for a specific tv series. The number of unplayed episodes to be deleted is based off the first user with the lowest number of unplayed episodes to be deleted for a specific series.
 
 -------------
 Example:
