@@ -52,6 +52,7 @@
     * [users](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users)
     * [api_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls)
     * [cache](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-cache)
+    * [output_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls)
   * [DEBUG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-DEBUG)
 * [Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information)
   * [OS Permissions](https://github.com/terrelsa13/MUMC/wiki/OS-Permissions)

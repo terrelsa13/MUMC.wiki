@@ -483,6 +483,10 @@ admin_settings:
     size: 32
     fallback_behavior: LRU
     minimum_age: 200
+  output_controls:
+    character_limit:
+      print: 128
+      write: 128
 DEBUG: 0
 ...
 ```

@@ -10,9 +10,9 @@ advanced_settings:
 * Decide how **minimum_episodes** and **minimum_played_episodes** will behave.
 * The minimum number of played and unplayed episodes will vary for each user and for each series when multiple users are watching the same series at different paces.
 * The following options give a mechanism to control this in different ways.
-* The **minimum_episodes** and **minimum_played_episodes** will be based off:
-  * '**User's Name**' - The **username** specified; If a matching **username** is not found MUMC will assume 'Min Played Min Unplayed'.
-  * '**User's Id**' - The **userId** specified; If a matching **userId** is not found MUMC will assume 'Min Played Min Unplayed'.
+* The **minimum_episodes** and **minimum_played_episodes** can be based off:
+  * '**User's Name**' - The **username** specified; If a matching **username** is not found, MUMC will assume 'Min Played Min Unplayed'.
+  * '**User's Id**' - The **userId** specified; If a matching **userId** is not found, MUMC will assume 'Min Played Min Unplayed'.
   * '**Max Played**' - The first user with the highest number of played episodes to be deleted for each series.
   * '**Min Played**' - The first user with the lowest number of played episodes to be deleted for each series.
   * '**Max Unplayed**' - The first user with the highest number of unplayed episodes to be deleted for each series.

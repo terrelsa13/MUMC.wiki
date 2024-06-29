@@ -15,6 +15,11 @@
    ## Full Configuration Example
    * [See Full `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Full_Configuration_File_Example)
 
+   ## Configuration Examples
+   * Delete watched movies after 7 days
+   * Delete watched episodes after 14 days
+   * Delete watched movies after 7 days
+
 ###
 [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) - See what each configuration option does and how to use them.
 
