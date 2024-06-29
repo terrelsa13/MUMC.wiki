@@ -10,4 +10,4 @@ admin_settings:
 
 -------------
 * __Children__:
-    * [character_limit](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls-character_limit)
+    * [character_limit](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls-character_limit)
