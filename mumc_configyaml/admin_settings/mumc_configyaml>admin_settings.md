@@ -18,3 +18,4 @@ admin_settings: dictionary
   * [users](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users)
   * [api_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls)
   * [cache](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-cache)
+  * [output_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls)
