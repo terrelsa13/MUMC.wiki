@@ -12,4 +12,4 @@ admin_settings:
 -------------
 * __Children__:
     * [print](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls-character_limit-print)
-    * [write](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls-character_limit-wrtie)
+    * [write](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls-character_limit-write)
