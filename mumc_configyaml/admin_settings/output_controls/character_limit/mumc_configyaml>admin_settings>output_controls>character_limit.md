@@ -1,5 +1,5 @@
 * __Parent__
-  * [admin_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls)
+  * [output_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls)
 -------------
 * __Description__
 ```yaml

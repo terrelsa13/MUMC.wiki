@@ -1,5 +1,5 @@
 * __Parent__
-  * [admin_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls-character_limit)
+  * [character_limit](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls-character_limit)
 -------------
 * __Description__
 ```yaml
