@@ -133,14 +133,14 @@
    ```
    OR... restart the host machine.
 
-   **Image tags**
+   **Image tags:**
       * ~~`ghcr.io/terrelsa13/mumc:latest` - The latest stable release.~~ These install instructions do not apply for v5.7.3 and earlier.
       * ~~`ghcr.io/terrelsa13/mumc:MUMC-Latest` - The latest stable release.~~ These install instructions do not apply for v5.7.3 and earlier.
       * ~~`ghcr.io/terrelsa13/mumc:v#.#.#` - A specific stable release.~~ These install instructions do not apply for v5.7.3 and earlier.
       * `ghcr.io/terrelsa13/mumc:MUMC_dev` - The latest beta release.
       * `ghcr.io/terrelsa13/mumc:v#.#.#-beta` - A specific beta release.
       
-         The earliest tagged release version is: `v5.3.3`
+         ##### (INFORMATION ONLY: The earliest tagged release version is: `v5.3.3`)
 
    **Portainer:**
       * Open your portainer instance and navigate to:
@@ -179,7 +179,7 @@
       **Portainer:**
       * Select the "Deploy the stack" button.
 
-      **Docker CLI**
+      **Docker CLI:**
       * Wait for the images to finish downloading.
 
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run#docker)

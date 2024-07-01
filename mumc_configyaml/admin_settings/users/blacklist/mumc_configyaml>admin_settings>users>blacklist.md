@@ -15,4 +15,5 @@ admin_settings:
   * [collection_type](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist-collection_type)
   * [path](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist-path)
   * [network_path](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist-network_path)
+  * [subfolder_id](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist-subfolder_id)
   * [lib_enabled](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-blacklist-lib_enabled)

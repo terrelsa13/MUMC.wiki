@@ -20,7 +20,7 @@
 - The **true** delete or keep state of a media_item cannot be known during the **querying** of media_items for each user.
 - During post-processing is when each media_items goes through [behavioral_statementss](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and the **true** delete or keep state is determined using data from all specified users.
 
-## Jellyfin Library Sub-Folder Limits
+## Jellyfin Library Sub-Folder Limitations
 - Both Emby and Jellyfin allow multiple libraries
 - Both Emby and Jellyfin allow libraries to include multiple sub-folders.
 - Both Emby and Jellfyin allow assigning individual users access to individual libraries.
@@ -29,7 +29,7 @@
 
 When setting up and editing the `mumc_config.yaml`, there are [3 options](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder#description) for how users and libraries will be selected. When option `0 - Select users and libraries` or option `2 - Select libraries only` are chosen for a Jellyfin server, MUMC automatically links sub-folders within the same library together. (i.e. Selecting one sub-folder will select all sub-folders with the same library Id.)
 
-For Jellyfin, if the `mumc_config.yaml` is manually modified to have sub-folders from the same library split across the `blacklist` and `whitelist` user library sections, media_items from both sub-folders will be treated as `blacklisted` and `whitelisted`. As mentioned, this should not happen unless the `mumc_config.yaml` is manually modified.
+For Jellyfin, if the `mumc_config.yaml` is manually modified to have sub-folders from the same library, split across `blacklist` and `whitelist` user library sections; media_items from both sub-folders will be treated as `blacklisted` and `whitelisted`. As mentioned, this should not happen unless the `mumc_config.yaml` is manually modified.
 
 [Issue #105](https://github.com/terrelsa13/MUMC/issues/105#issuecomment-2058033007)
 

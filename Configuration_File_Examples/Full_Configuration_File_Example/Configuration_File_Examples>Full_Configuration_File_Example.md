@@ -469,12 +469,14 @@ admin_settings:
       collection_type: media_type00
       path: /path/to/media_type00
       network_path: smb://localhost/media_type00
+      subfolder_id: 'aa00aa00'
       lib_enabled: true
     blacklist:
     - lib_id: 01ab01ab01ab01ab01ab01ab01ab01ab
       collection_type: media_type01
       path: /path/to/media_type01
       network_path: smb://localhost/media_type01
+      subfolder_id: 'ab01ab01'
       lib_enabled: true
   api_controls:
     attempts: 4

@@ -5,7 +5,7 @@
 ```yaml
 admin_settings:
   users:
-     whitelist: list
+    whitelist: list
 ```
 * Specfic ```whitelisted``` library informaiton for each monitored user
 
@@ -15,4 +15,5 @@ admin_settings:
   * [collection_type](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-collection_type)
   * [path](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-path)
   * [network_path](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-network_path)
+  * [subfolder_id](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-subfolder_id)
   * [lib_enabled](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users-whitelist-lib_enabled)
