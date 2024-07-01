@@ -9,7 +9,7 @@ admin_settings:
       subfolder_id: string
 ```
 * Unique id for the specified subfolder of a library
-* See [Jellyfin Library Subfolder Limitations](https://github.com/terrelsa13/MUMC/wiki/Known-Limitations#jellyfin-library-sub-folder-limits)
+* See [Jellyfin Library Subfolder Limitations](https://github.com/terrelsa13/MUMC/wiki/Known-Limitations#jellyfin-library-sub-folder-limitations)
 
 -------------
 Example:
