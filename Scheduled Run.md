@@ -1,10 +1,11 @@
 ## Linux
-1. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
-2. In the terminal window type the following command:
+1. If MUMC has not been installed; first go to [Linux Install](https://github.com/terrelsa13/MUMC/wiki/Install#linux) and follow the steps.
+2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
+3. In the terminal window type the following command:
    ```
    crontab -e
    ```
-3. In the crontab file, type one of the following commands:
+4. In the crontab file, type one of the following commands:
 
    #### Example #1
    To run ```/opt/MUMC/mumc.py``` everyday at 03:21hrs (aka 3:21am)
@@ -25,6 +26,7 @@ The following links are a good starting point to learn the crontab syntax:
 [Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Terminology)
 
 ## Windows
+* If MUMC has not been installed; first go to [Windows Install](https://github.com/terrelsa13/MUMC/wiki/Install#windows) and follow the steps.
 * There are many pages online, [like this one](https://www.askpython.com/python/examples/execute-python-windows-task-scheduler), showing how to use the Windows Task Scheduler to run a Python script.
 
 ###
@@ -39,12 +41,13 @@ The following links are a good starting point to learn the crontab syntax:
 ##
 #### Crontab On Host Machine
 ##### Yes I know, hardcore Docker users won't like using the host machine's crontab.
-1. Open a terminal window on the host machine using the following keyboard shortcut: ```ctrl+alt+t```
-2. In the terminal window type the following commands:
+1. If MUMC has not been installed; first go to [Docker Install](https://github.com/terrelsa13/MUMC/wiki/Install#docker) and follow the steps.
+2. Open a terminal window on the host machine using the following keyboard shortcut: ```ctrl+alt+t```
+3. In the terminal window type the following commands:
    ```bash
    crontab -e
    ```
-3. In the crontab file, copy/paste one of the examples; or make your own custom command:
+4. In the crontab file, copy/paste one of the examples; or make your own custom command:
 
    #### Example #1
    To run the mumc container everyday at 03:21hrs (aka 3:21am)

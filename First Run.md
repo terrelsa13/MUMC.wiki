@@ -1,5 +1,5 @@
 ## Linux
-1. If MUMC has not been installed; first to to [Linux Install](https://github.com/terrelsa13/MUMC/wiki/Install#linux) and follow the steps for your OS.
+1. If MUMC has not been installed; first go to [Linux Install](https://github.com/terrelsa13/MUMC/wiki/Install#linux) and follow the steps.
 2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
 3. To run the script type the following command in the terminal window:
    ```
@@ -11,7 +11,7 @@
 [Run MUMC automatically](https://github.com/terrelsa13/MUMC/wiki/Scheduled-Run#linux)
 
 ## Windows
-1. If MUMC has not been installed; first to to [Windows Install](https://github.com/terrelsa13/MUMC/wiki/Install#windows) and follow the steps for your OS.
+1. If MUMC has not been installed; first go to [Windows Install](https://github.com/terrelsa13/MUMC/wiki/Install#windows) and follow the steps.
 2. Open a terminal window by selecting the **START** button, typing in ``cmd``, and pressing ```enter```.
 3. To run the script type the following command in the terminal window:
    ```
@@ -25,33 +25,35 @@
 [Run MUMC automatically](https://github.com/terrelsa13/MUMC/wiki/Scheduled-Run#windows)
 
 ## Docker
-1. Open a terminal window on the host machine (aka the machine with Docker and/or Portainer installed on it.)
+1. If MUMC has not been installed; first go to [Docker Install](https://github.com/terrelsa13/MUMC/wiki/Install#docker) and follow the steps.
 
-2. Type the following command into the terminal window:
+2. Open a terminal window on the host machine (aka the machine with Docker and/or Portainer installed on it.)
+
+3. Type the following command into the terminal window:
    ```bash
    docker ps
    ```
 
-3. You should see one row with name of ```mumc``` (or whatever name you chose) under the "Names" column.
+4. You should see one row with name of ```mumc``` (or whatever name you chose) under the "Names" column.
 
-4. Next we need to enter the container using its name and manually run the script.
+5. Next we need to enter the container using its name and manually run the script.
    ```bash
    docker exec -it mumc python ./mumc.py -c /usr/src/app/config/mumc_config.yaml
    ```
 
-5. First time the script is run, it will walk through creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
+6. First time the script is run, it will walk through creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
 
-6. Once the configuration builder is completed MUMC will close the current terminal session.
+7. Once the configuration builder is completed MUMC will close the current terminal session.
     1. In the background MUMC will find `mumc_config.yaml`, run twice, and stop.
 
-7. Stop and delete the container the container with the command below:
+8. Stop and delete the container the container with the command below:
    ```bash
    docker stop mumc
    ```
    ```bash
    docker rm mumc
    ```
-8. On the host machine; use your favorite text editor to finsih setting up the configuration file.
+9. On the host machine; use your favorite text editor to finsih setting up the configuration file.
     1. Remember is it located here on the host machine: ```/opt/MUMC/config/mumc_config.yaml``` (unless you chose a different path and/or file name).
 
 ###
