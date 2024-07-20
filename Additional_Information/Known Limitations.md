@@ -18,7 +18,7 @@
 ## Per-User Delete/Keep vs True Delete/Keep
 - During the querying of media_items for each user; a best guess delete or keep state is shown **per-user**.
 - The **true** delete or keep state of a media_item cannot be known during the **querying** of media_items for each user.
-- During post-processing is when each media_items goes through [behavioral_statementss](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and the **true** delete or keep state is determined using data from all specified users.
+- During post-processing is when each media_items goes through [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and the **true** delete or keep state is determined using data from all specified users.
 
 ## Jellyfin Library Sub-Folder Limitations
 - Both Emby and Jellyfin allow multiple libraries
