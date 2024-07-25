@@ -52,12 +52,12 @@ The following links are a good starting point to learn the crontab syntax:
    #### Example #1
    To run the mumc container everyday at 03:21hrs (aka 3:21am)
    ```bash
-   21 3 * * * docker run --rm --name mumc ghcr.io/terrelsa13/mumc:MUMC_dev python /usr/src/app/mumc.py
+   21 3 * * * docker run --rm --name mumc ghcr.io/terrelsa13/mumc:MUMC_beta python /usr/src/app/mumc.py
    ```
    #### Example #2
    To run ```/opt/MUMC/mumc.py``` every Monday at 01:23hrs (aka 1:23am) and save the output to log file ```/var/log/mumc.log```
    ```bash
-   23 1 * * 1 docker run --rm --name mumc ghcr.io/terrelsa13/mumc:MUMC_dev python /usr/src/app/mumc.py > /usr/src/app/config/mumc_CRON_OUTPUT.log 2>&1
+   23 1 * * 1 docker run --rm --name mumc ghcr.io/terrelsa13/mumc:MUMC_beta python /usr/src/app/mumc.py > /usr/src/app/config/mumc_CRON_OUTPUT.log 2>&1
    ```
 
 ###

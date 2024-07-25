@@ -4,24 +4,24 @@
 - It is assumed your user has ability to execute commands using ```sudo```.
   - If not, your system administrator will need to perform the install.
 ### Check Python Version:
-1. Python3.8 is the minimum required version
+1. Python3.10 is the minimum required version
 2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
 3. Find the installed python3 version by typing the following command in the terminal window:
    ```bash
-   python3.8 -V
+   python3.10 -V
    ```
    * You may need to try the above command with ```python3.9 -V```, ```python3.10 -V```, etc... depending on the version of Python already installed
 4. The output should look something like this: ```Pyton3.8.0```
 5. If your Python3 version is >= ```Python 3.8.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
 ### Install Alternate Python Version:
-1. There are numerous pages online, [like this one](https://askaholic.io/installing-python-from-source/), showing how to install python3.8 or later as an ```altinstall```
+1. There are numerous pages online, [like this one](https://askaholic.io/installing-python-from-source/), showing how to install python3.10 or later as an ```altinstall```
    * Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install additional Python versions as alternate installs
 ### Check Python3-pip Version:
 1. In a terminal window type the following command:
    ```bash
    pip3 -V
    ```
-2. The output should look something like this: ```pip #.#.# etc... (Python3.8)```; make sure the python version at the end is >= ```Python3.8```
+2. The output should look something like this: ```pip #.#.# etc... (Python3.10)```; make sure the python version at the end is >= ```Python3.10```
 3. If pip3 is installed jump to the [Install Git](https://github.com/terrelsa13/MUMC/wiki/Install#install-git) section
 ### Install Python3-pip
 1. There are numerous pages online, [like this one](https://linuxconfig.org/install-pip-on-linux) and [this one](https://pip.pypa.io/en/stable/installation/), showing how to install pip
@@ -62,7 +62,7 @@
 ##
 # Windows
 ### Install Latest Python Version:
-1. Python3.8 is the minimum required version
+1. Python3.10 is the minimum required version
 2. Download the lastest version from the [Python website](https://realpython.com/installing-python/).
 3. Run the installer.
    * **Unselect** 'Add python.exe to PATH'.
@@ -137,7 +137,7 @@
       * ~~`ghcr.io/terrelsa13/mumc:latest` - The latest stable release.~~ These install instructions do not apply for v5.7.3 and earlier.
       * ~~`ghcr.io/terrelsa13/mumc:MUMC-Latest` - The latest stable release.~~ These install instructions do not apply for v5.7.3 and earlier.
       * ~~`ghcr.io/terrelsa13/mumc:v#.#.#` - A specific stable release.~~ These install instructions do not apply for v5.7.3 and earlier.
-      * `ghcr.io/terrelsa13/mumc:MUMC_dev` - The latest beta release.
+      * `ghcr.io/terrelsa13/mumc:MUMC_beta` - The latest beta release.
       * `ghcr.io/terrelsa13/mumc:v#.#.#-beta` - A specific beta release.
       
          ##### (INFORMATION ONLY: The earliest tagged release version is: `v5.3.3`)
@@ -153,7 +153,7 @@
       version: "3.9"
       services:
          mumc:
-            image: ghcr.io/terrelsa13/mumc:MUMC_dev
+            image: ghcr.io/terrelsa13/mumc:MUMC_beta
             container_name: mumc
             restart: on-failure:1
             environment:
@@ -169,7 +169,7 @@
       * Copy/Paste the docker command below (single line).
 
       ```
-      docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e=CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:MUMC_dev
+      docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e=CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:MUMC_beta
       ```
 
       * Take note: The first half of the '-v' flag contains the path from step#3. Make the necessary changes if your path is different.
