@@ -488,7 +488,6 @@ admin_settings:
   output_controls:
     character_limit:
       print: 128
-      write: 128
 DEBUG: 0
 ...
 ```
