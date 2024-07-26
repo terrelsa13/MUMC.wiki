@@ -134,13 +134,15 @@
    OR... restart the host machine.
 
    **Image tags:**
-      * ~~`ghcr.io/terrelsa13/mumc:latest` - The latest stable release.~~ These install instructions do not apply for v5.7.3 and earlier.
-      * ~~`ghcr.io/terrelsa13/mumc:MUMC-Latest` - The latest stable release.~~ These install instructions do not apply for v5.7.3 and earlier.
-      * ~~`ghcr.io/terrelsa13/mumc:v#.#.#` - A specific stable release.~~ These install instructions do not apply for v5.7.3 and earlier.
+      * `ghcr.io/terrelsa13/mumc:latest` - The latest stable release. 
+      * `ghcr.io/terrelsa13/mumc:MUMC-Latest` - The latest stable release. 
+      * `ghcr.io/terrelsa13/mumc:v#.#.#` - A specific stable release. 
       * `ghcr.io/terrelsa13/mumc:MUMC_beta` - The latest beta release.
       * `ghcr.io/terrelsa13/mumc:v#.#.#-beta` - A specific beta release.
       
-         ##### (INFORMATION ONLY: The earliest tagged release version is: `v5.3.3`)
+         ##### Docker install instructions do not apply for `v5.7.3` and earlier.
+         ##### (INFORMATION ONLY: The earliest stable tagged release version is: `v5.3.3`)
+         ##### (INFORMATION ONLY: The earliest beta tagged release version is: `v5.3.16`)
 
    **Portainer:**
       * Open your portainer instance and navigate to:
@@ -153,7 +155,7 @@
       version: "3.9"
       services:
          mumc:
-            image: ghcr.io/terrelsa13/mumc:MUMC_beta
+            image: ghcr.io/terrelsa13/mumc:latest
             container_name: mumc
             restart: on-failure:1
             environment:
@@ -169,7 +171,7 @@
       * Copy/Paste the docker command below (single line).
 
       ```
-      docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e=CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:MUMC_beta
+      docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e=CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:latest
       ```
 
       * Take note: The first half of the '-v' flag contains the path from step#3. Make the necessary changes if your path is different.
