@@ -20,6 +20,19 @@
 - The **true** delete or keep state of a media_item cannot be known during the **querying** of media_items for each user.
 - During post-processing is when each media_items goes through [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and the **true** delete or keep state is determined using data from all specified users.
 
+## Emby Library Sub-Folder Limitations
+- Series, seasons, and episodes do not all share the same subfolder Id returned from Emby during setup
+- This means a recursive query at the parent level will not return children
+   - **Example:**
+      - Series-A is favorited
+      - The expectation is all children of Series-A (_i.e. Seasons-A.x and Episodes-A.x.y_) are also considered favorited
+      - However, when querying the sub-folder for child media_items no Seasons or Episodes will be returned
+      - This is due to the disconnect in sub-folder Ids returned from Emby
+        - The Series-A sub-folder Id is 12345678
+        - The Season-A.x subfolder Id is 24680246
+        - The Episode-A.x.y sub-folder Id is 97531975
+        - None of the sub-folders are related
+
 ## Jellyfin Library Sub-Folder Limitations
 - Both Emby and Jellyfin allow multiple libraries
 - Both Emby and Jellyfin allow libraries to include multiple sub-folders.
@@ -84,6 +97,3 @@ For Jellyfin, if the `mumc_config.yaml` is manually modified to have sub-folders
 - **User3**
   - [ ] **Movie Library**
   - [ ] **TV Library**
-
-###
-[Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.
