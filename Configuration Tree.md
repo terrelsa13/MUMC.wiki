@@ -1,6 +1,7 @@
 * # [version](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-version)
 * # [basic_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings)
   * ## [filter_statements (basic)](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_statements)
+  * ## [filter_tags](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-basic_settings-filter_tags)
 * # [advanced_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings)
   * ## [REMOVE_FILES](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-REMOVE_FILES)
 * # [admin_settings](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings)

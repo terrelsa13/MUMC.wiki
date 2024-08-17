@@ -14,12 +14,25 @@
   * A single ```audiobook``` track is considered a ```media_item```.
 ## conditional_behavior
 * There are five types of ```conditional_behaviors``` for each ```media_type```:
-  1. ```favorite```
-  2. ```whitetag```
-  3. ```blacktag```
-  4. ```whitelist```
-  5. ```blacklist```
-* The ```conditional_behaviors``` have a priority as shown above; where ```favorite``` is the highest priority and ```blacklist``` is the lowest priority.
+  1. ```whitetag```
+     1. ```behavioral whitetag```
+  2. ```blacktag```
+     1. ```behavioral blacktag```
+  3. ```favorite```
+  4. ```whitetag```
+     1. ```behavioral whitetag```
+     2. ```normal whitetag```
+  5. ```blacktag```
+     1. ```behavioral blacktag```
+     2. ```normal blacktag```
+  6. ```whitelist```
+  7. ```blacklist```
+
+* The ```conditional_behaviors``` have a priority as shown above
+  * Where ```favorite``` is the highest priority by default
+  * ```behavioral whitetag``` and ```behavioral blacktag``` can be individually configured to have a higher or lower priority than ```favorite```
+  * And ```blacklist``` is the lowest priority.
+
 ## admin_user
 * The ```admin_user``` is needed to request an authentication key from the media server.
 * The ```admin_user``` needs to have the "Allow this user to manage the server" option enabled.

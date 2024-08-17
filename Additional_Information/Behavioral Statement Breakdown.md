@@ -86,7 +86,7 @@ BehavioralControl = (user_conditional and played_conditional)
 ```
 
 ## Usage
-- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **0**
+- When action is **delete**, BehavioralControl evaluates to ```true```, and action_control is **0**
   - **No action taken on True**; No action taken on False (disabled)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -94,7 +94,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **1**
+- When action is **delete**, BehavioralControl evaluates to ```true```, and action_control is **1**
   - **No action taken on True**; Action taken on False
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -102,7 +102,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **2**
+- When action is **delete**, BehavioralControl evaluates to ```true```, and action_control is **2**
   - **No action taken on True**; Opposite action taken on False
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -110,7 +110,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **3**
+- When action is **delete**, BehavioralControl evaluates to ```true```, and action_control is **3**
   - **Action taken on True**; No action taken on False (recommended)
     - Action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -118,7 +118,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **4**
+- When action is **delete**, BehavioralControl evaluates to ```true```, and action_control is **4**
   - **Action taken on True**; Action taken on False
     - Action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -126,7 +126,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **5**
+- When action is **delete**, BehavioralControl evaluates to ```true```, and action_control is **5**
   - **Action taken on True**; Opposite action taken on False (recommended)
     - Action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -134,7 +134,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **6**
+- When action is **delete**, BehavioralControl evaluates to ```true```, and action_control is **6**
   - **Opposite action taken on True**; No action taken on False
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -142,7 +142,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **7**
+- When action is **delete**, BehavioralControl evaluates to ```true```, and action_control is **7**
   - **Opposite action taken on True**; Action taken on False
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -150,7 +150,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **true**, and action_control is **8**
+- When action is **delete**, BehavioralControl evaluates to ```true```, and action_control is **8**
   - **Opposite action taken on True**; Opposite action taken on False
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -158,7 +158,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **0**
+- When action is **delete**, BehavioralControl evaluates to ```false```, and action_control is **0**
   - No action taken on True; **No action taken on False** (disabled)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -166,7 +166,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **1**
+- When action is **delete**, BehavioralControl evaluates to ```false```, and action_control is **1**
   - No action taken on True; **Action taken on False**
     - Action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -174,7 +174,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **2**
+- When action is **delete**, BehavioralControl evaluates to ```false```, and action_control is **2**
   - No action taken on True; **Opposite action taken on False**
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -182,7 +182,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **3**
+- When action is **delete**, BehavioralControl evaluates to ```false```, and action_control is **3**
   - Action taken on True; **No action taken on False** (recommended)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -190,7 +190,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **4**
+- When action is **delete**, BehavioralControl evaluates to ```false```, and action_control is **4**
   - Action taken on True; **Action taken on False**
     - Action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -198,7 +198,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **5**
+- When action is **delete**, BehavioralControl evaluates to ```false```, and action_control is **5**
   - Action taken on True; **Opposite action taken on False** (recommended)
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -206,7 +206,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **6**
+- When action is **delete**, BehavioralControl evaluates to ```false```, and action_control is **6**
   - Opposite action taken on True; **No action taken on False**
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -214,7 +214,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **7**
+- When action is **delete**, BehavioralControl evaluates to ```false```, and action_control is **7**
   - Opposite action taken on True; **Action taken on False**
     - Action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -222,7 +222,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **delete**, BehavioralControl evaluates to **false**, and action_control is **8**
+- When action is **delete**, BehavioralControl evaluates to ```false```, and action_control is **8**
   - Opposite action taken on True; **Opposite action taken on False**
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -230,7 +230,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **0**
+- When action is **keep**, BehavioralControl evaluates to ```true```, and action_control is **0**
   - **No action taken on True**; No action taken on False (disabled)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -238,7 +238,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **1**
+- When action is **keep**, BehavioralControl evaluates to ```true```, and action_control is **1**
   - **No action taken on True**; Action taken on False
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -246,7 +246,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **2**
+- When action is **keep**, BehavioralControl evaluates to ```true```, and action_control is **2**
   - **No action taken on True**; Opposite action taken on False
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -254,7 +254,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **3**
+- When action is **keep**, BehavioralControl evaluates to ```true```, and action_control is **3**
   - **Action taken on True**; No action taken on False (recommended)
     - Action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -262,7 +262,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **4**
+- When action is **keep**, BehavioralControl evaluates to ```true```, and action_control is **4**
   - **Action taken on True**; Action taken on False
     - Action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -270,7 +270,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **5**
+- When action is **keep**, BehavioralControl evaluates to ```true```, and action_control is **5**
   - **Action taken on True**; Opposite action taken on False (recommended)
     - Action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -278,7 +278,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **6**
+- When action is **keep**, BehavioralControl evaluates to ```true```, and action_control is **6**
   - **Opposite action taken on True**; No action taken on False
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -286,7 +286,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **7**
+- When action is **keep**, BehavioralControl evaluates to ```true```, and action_control is **7**
   - **Opposite action taken on True**; Action taken on False
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -294,7 +294,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **true**, and action_control is **8**
+- When action is **keep**, BehavioralControl evaluates to ```true```, and action_control is **8**
   - **Opposite action taken on True**; Opposite action taken on False
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -302,7 +302,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **0**
+- When action is **keep**, BehavioralControl evaluates to ```false```, and action_control is **0**
   - No action taken on True; **No action taken on False** (disabled)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -310,7 +310,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **1**
+- When action is **keep**, BehavioralControl evaluates to ```false```, and action_control is **1**
   - No action taken on True; **Action taken on False**
     - Action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -318,7 +318,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **2**
+- When action is **keep**, BehavioralControl evaluates to ```false```, and action_control is **2**
   - No action taken on True; **Opposite action taken on False**
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -326,7 +326,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **3**
+- When action is **keep**, BehavioralControl evaluates to ```false```, and action_control is **3**
   - Action taken on True; **No action taken on False** (recommended)
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -334,7 +334,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **4**
+- When action is **keep**, BehavioralControl evaluates to ```false```, and action_control is **4**
   - Action taken on True; **Action taken on False**
     - Action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -342,7 +342,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **5**
+- When action is **keep**, BehavioralControl evaluates to ```false```, and action_control is **5**
   - Action taken on True; **Opposite action taken on False** (recommended)
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -350,7 +350,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **6**
+- When action is **keep**, BehavioralControl evaluates to ```false```, and action_control is **6**
   - Opposite action taken on True; **No action taken on False**
     - No action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
@@ -358,7 +358,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **7**
+- When action is **keep**, BehavioralControl evaluates to ```false```, and action_control is **7**
   - Opposite action taken on True; **Action taken on False**
     - Action taken on media_item
       - If media_item is in the delete list; it will be removed from the delete list
@@ -366,7 +366,7 @@ BehavioralControl = (user_conditional and played_conditional)
 
 ##
 
-- When action is **keep**, BehavioralControl evaluates to **false**, and action_control is **8**
+- When action is **keep**, BehavioralControl evaluates to ```false```, and action_control is **8**
   - Opposite action taken on True; **Opposite action taken on False**
     - Opposite action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list

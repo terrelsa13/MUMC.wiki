@@ -9,8 +9,8 @@ advanced_settings:
       series: boolean
 ```
 * Decide if empty ```series``` folders should be deleted
-  * **false** - Do not delete empty ```series``` folders
-  * **true** - Delete empty ```series``` folders
+  * ```false``` - Do not delete empty ```series``` folders
+  * ```true``` - Delete empty ```series``` folders
 
 -------------
 Example:

@@ -14,7 +14,7 @@ advanced_settings:
   3. **blacktag**
   4. **whitelist**
   5. **blacklist**
-* The ```conditional_behavior```s have a priority as shown above; where **favorite** is the highest priority and **blacklist** is the lowest priority.
+* The ```conditional_behavior```s have a [priority as described here](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities).
 
 -------------
 * __Children__:

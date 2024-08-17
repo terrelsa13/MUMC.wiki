@@ -9,7 +9,7 @@ advanced_settings:
       conditional_behavior:
         action: string
 ```
-* ```Action``` : Specify which ```action``` should be taken when (**user_conditional** ```and``` **played_conditional**) is True.
+* ```Action``` : Specify which ```action``` should be taken when (**user_conditional** ```and``` **played_conditional**) evaluates to ```true```.
   * **delete** - Delete media_item
   * **keep** - Do NOT delete media_item
 

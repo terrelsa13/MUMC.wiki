@@ -50,6 +50,23 @@ basic_settings:
         count_equality: '>='
         count: 1
         behavioral_control: true
+  filter_tags:
+    movie:
+      played:
+      - played:21:<:1
+      created: [created:9998:<:8:true]
+    episode:
+      played: [created:9997:<:7:false]
+      created:
+      - played:22:<:2
+    audio:
+      played:
+      - played:23:<:3
+      created: [created:9996:<:6:false]
+    audiobook:
+      played: [created:9995:<:5:true]
+      created:
+      - played:24:<:4
 advanced_settings:
   filter_statements:
     movie:
@@ -255,6 +272,59 @@ advanced_settings:
         user_conditional: any
         played_conditional: any_played
         action_control: 3
+        dynamic_behavior: false
+  behavioral_tags:
+    movie:
+      played:21:<:1:
+        action: delete
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+      created:9998:<:8:true:
+        action: keep
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+    episode:
+      played:22:<:2:
+        action: delete
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+      created:9997:<:7:false:
+        action: keep
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+    audio:
+      played:23:<:3:
+        action: delete
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+      created:9996:<:6:false:
+        action: keep
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+    audiobook:
+      played:24:<:4:
+        action: delete
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
+        dynamic_behavior: false
+      created:9995:<:5:true:
+        action: keep
+        user_conditional: all
+        played_conditional: ignore
+        action_control: 0
         dynamic_behavior: false
   whitetags: []
   blacktags: []

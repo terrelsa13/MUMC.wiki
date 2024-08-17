@@ -11,8 +11,8 @@ advanced_settings:
           conditional_behavior: boolean
 ```
 * Enable or disable ```conditional_behavior```s to query the media server for each media_type.
-  * **false** - Disable querying the media server for the specific ```conditional_behavior```
-  * **true** - Enable querying the media server for the specific ```conditional_behavior```
+  * ```false``` - Disable querying the media server for the specific ```conditional_behavior```
+  * ```true``` - Enable querying the media server for the specific ```conditional_behavior```
 
 * There are five types of ```conditional_behavior```s for each media_type:
   1. **favorite**
@@ -21,7 +21,7 @@ advanced_settings:
   4. ~~**whitelist**~~ (not possible to have a blacklisted and whitelisted media_item)
   5. **blacklist** (i.e. played)
 
-* The ```conditional_behaviors``` have a priority as shown above; where **favorite** is the highest priority and **blacklist** is the lowest priority.
+* The ```conditional_behavior```s have a [priority as described here](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities).
 
 -------------
 Example:

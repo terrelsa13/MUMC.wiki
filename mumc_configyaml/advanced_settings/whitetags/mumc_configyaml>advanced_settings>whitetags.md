@@ -8,6 +8,7 @@ advanced_settings:
 ```
 * Find media_items matching the defined ```tag```(s)
   * Backslash '\\' not allowed
+  * Filter tags must be formatted correctly
 * ```Tag```(s) defined here apply to all media_types
 
 -------------

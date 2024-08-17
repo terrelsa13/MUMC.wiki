@@ -15,8 +15,8 @@ advanced_settings:
   * The categories with the most data printing to **console** are:
     * **advanced_settings > console_control > media_type > keep**
     * **advanced_settings > console_control > media_type > delete**
-  * **False** - Do not print this output type to the **console**
-  * **True** - Print this output type to the **console**
+  * ```false``` - Do not print this output type to the **console**
+  * ```true``` - Print this output type to the **console**
 
 -------------
 Example:

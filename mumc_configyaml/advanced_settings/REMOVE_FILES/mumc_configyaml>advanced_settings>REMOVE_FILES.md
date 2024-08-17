@@ -8,8 +8,8 @@ advanced_settings:
 ```
 * Enable/Disable the ```dry-run``` mode.
 * Recommend keeping ```REMOVE_FILES: false``` until MUMC is configured as desired.
-    * **false** - Disables the ability to delete media (```dry-run``` mode enabled)
-    * **true** - Enable the ability to delete media (```dry-run``` mode disabled)
+    * ```false``` - Disables the ability to delete media (```dry-run``` mode enabled)
+    * ```true``` - Enable the ability to delete media (```dry-run``` mode disabled)
 
 -------------
 Example:

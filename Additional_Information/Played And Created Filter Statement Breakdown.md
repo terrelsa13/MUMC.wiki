@@ -143,12 +143,12 @@ else
 ## Usage
 
 - ```media_item```s returned from the query are evaluated to find the following:
-  - **True** or **False**: Was the ```media_item``` played at least played ```condition_days``` ago?
-  - **True** or **False**: Does the ```media_item``` meet the played ```count_equality``` and played ```count```?
-    - If both are **True** the ```media_item``` is added to the _played_items_delete_list_
-  - **True** or **False**: Was the ```media_item``` created at least created ```condition_days``` ago?
-  - **True** or **False**: Does the ```media_item``` meet the created ```count_equality``` and created ```count```?
-    - If both are **True** the ```media_item``` is added to the _created_items_delete_list_
+  - ```true``` or ```false```: Was the ```media_item``` played at least played ```condition_days``` ago?
+  - ```true``` or ```false```: Does the ```media_item``` meet the played ```count_equality``` and played ```count```?
+    - If both are ```true``` the ```media_item``` is added to the _played_items_delete_list_
+  - ```true``` or ```false```: Was the ```media_item``` created at least created ```condition_days``` ago?
+  - ```true``` or ```false```: Does the ```media_item``` meet the created ```count_equality``` and created ```count```?
+    - If both are ```true``` the ```media_item``` is added to the _created_items_delete_list_
 
 - During post-processing:
   - When ```behavioral_control: true```

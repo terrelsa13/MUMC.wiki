@@ -11,8 +11,8 @@ advanced_settings:
 * Remove old usrs
 * Add libraries to users
 * Remove libaries from users
-  * **false** - Operate normally
-  * **true**  - Enable configuration editor mode (will NOT look for media_items)
+  * ```false``` - Operate normally
+  * ```true```  - Enable configuration editor mode (will NOT look for media_items)
 
 * Resets ```REMOVE_FILES:``` to ```false```
 

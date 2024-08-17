@@ -9,8 +9,8 @@ advanced_settings:
       season: boolean
 ```
 * Decide if empty ```season``` folders should be deleted
-  * **false** - Do not delete empty ```season``` folders
-  * **true** - Delete empty ```season``` folders
+  * ```false``` - Do not delete empty ```season``` folders
+  * ```true``` - Delete empty ```season``` folders
 
 -------------
 Example:

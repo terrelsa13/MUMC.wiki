@@ -9,8 +9,8 @@ admin_settings:
 ```
 * Control whether MUMC will ```monitor_disabled``` users.
 * Users can be disabled in the Emby/Jellyfin server GUI.
-  * **false** - Disabled users are **not** monitored and their media items are **not** taken into account when MUMC runs
-  * **true** - Disabled users are monitored and their media items are taken into account when MUMC runs
+  * ```false``` - Disabled users are **not** monitored and their media items are **not** taken into account when MUMC runs
+  * ```true``` - Disabled users are monitored and their media items are taken into account when MUMC runs
 
 -------------
 Example:
