@@ -55,6 +55,6 @@
 
 ##
 
-- A **behavioral tag**'s priority amongst its sibling **behavioral tags**, with the same ```high_priority``` value, is determined by their relative position in the configuration file.
+- A **behavioral tag**'s priority amongst its sibling **behavioral tags**, with the same ```high_priority``` value, is determined by its relative position in the configuration file.
    - Higher relative position means higher priority.
    - **whitetags** always have a higher priority than **blacktags** with the same ```high_priority``` value
