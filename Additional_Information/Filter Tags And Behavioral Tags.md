@@ -98,10 +98,10 @@ advanced_settings:
 - **behavioral_tags** can be used as a substitute to setting the [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) variables.
 - **behavioral_tags** with matching whitetags have a higher priority than **behavioral_tags** with matching blacktags
 - **behavioral_tags** have a higher priority than their **normal_tag** siblings.
-- **behavioral_tags** can be individually configured to have (or not have [default]) a higher priority than favorites, with the `high_priority` variable.
-- **behavioral_tag** priority amongst their sibling **behavioral_tags**, is determined by their relative position in the configuration file.
+- **behavioral_tags** can be individually configured to have (or not have [default]) a higher [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities) than favorites, with the `high_priority` variable.
+- **behavioral_tag** [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities) amongst their sibling **behavioral_tags**, is determined by their relative position in the configuration file.
    - Higher relative position means higher priority.
-- Setting `high_priority: true` for a lower priority **behavioral_tag** will give it the highest priority.
+- Setting `high_priority: true` for a lower [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities) **behavioral_tag** will give it the highest [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities).
    - Higher than favorites.
    - Higher than all other tags.
 - If a **filter_tag** does not have a matching **behavioral_tag**, the configured (or [default]) blacktag/whitetag [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) will be used.
