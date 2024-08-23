@@ -47,23 +47,13 @@ advanced_settings:
 
 ### Played Filter_Tag
 
-- A played **filter_tag** contains the same information as a [played filter_statement](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown)
+- A played **filter_tag** contains the same information as a [played filter_statement](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown).
 
-  ```yaml
-  basic_settings:
-    filter_statements:
-      media_type:
-        played:
-          condition_days: integer
-          count_equality: string
-          count: integer
-  ```
+  - Formatted horizontally, put into a "string", and seperated by colons `:`, played **filter_tags** look like this:
 
-- Formatted horizontally, put into a "string", and seperated by colons `:`, played **filter_tags** look like this:
-  
-  ```yaml
-  played:condition_days:count_equality:count
-  ```
+    ```yaml
+    played:condition_days:count_equality:count
+    ```
 
 - Example played **filter_tags**
 
@@ -79,26 +69,15 @@ advanced_settings:
 
 ### Created Filter_Tag
 
-- A created **filter_tag** contains the same information as a [created filter_statement](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown)
+- A created **filter_tag** contains the same information as a [created filter_statement](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown).
 
-  ```yaml
-  basic_settings:
-    filter_statements:
-      media_type:
-        created:
-          condition_days: integer
-          count_equality: string
-          count: integer
-          behavioral_control: boolean
-  ```
-  
-- Formatted horizontally, put into a "string", and seperated by colons `:`, created **filter_tags** look like this:
+  - Formatted horizontally, put into a "string", and seperated by colons `:`, created **filter_tags** look like this:
 
-  ```yaml
-  created:condition_days:count_equality:count:behavioral_control
-  ```
+    ```yaml
+    created:condition_days:count_equality:count:behavioral_control
+    ```
 
-- Example played **filter_tags**
+- Example created **filter_tags**
 
   ```yaml
   basic_settings:
