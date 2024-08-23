@@ -110,7 +110,7 @@ advanced_settings:
 
 - A **played behavioral_tag** contains the same information as a [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown); plus a `high_priority` variable to control if it has a higher or lower priority than favorites.
 
-- Example formatted for a **played behavioral_tag**, looks like this:
+- Example formatted for **played behavioral_tags**, looks like this:
 
   ```yaml
   advanced_settings:
@@ -136,7 +136,7 @@ advanced_settings:
 
 - A **created behavioral_tag** contains the same information as a [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown); plus a `high_priority` variable to control if it has a higher or lower priority than favorites.
 
-- Example formatted for a **created behavioral_tag**, looks like this:
+- Example formatted for **created behavioral_tags**, looks like this:
 
   ```yaml
   advanced_settings:
