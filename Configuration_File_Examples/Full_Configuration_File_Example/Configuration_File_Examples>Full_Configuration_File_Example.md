@@ -134,14 +134,12 @@ advanced_settings:
         played_conditional: ignore
         action_control: 0
         dynamic_behavior: false
-        tags: []
       blacktagged:
         action: delete
         user_conditional: all
         played_conditional: any_played
         action_control: 0
         dynamic_behavior: false
-        tags: []
       whitelisted:
         action: keep
         user_conditional: any
@@ -174,14 +172,12 @@ advanced_settings:
         played_conditional: ignore
         action_control: 0
         dynamic_behavior: false
-        tags: []
       blacktagged:
         action: delete
         user_conditional: all
         played_conditional: any_played
         action_control: 0
         dynamic_behavior: false
-        tags: []
       whitelisted:
         action: keep
         user_conditional: any
@@ -213,14 +209,12 @@ advanced_settings:
         played_conditional: ignore
         action_control: 0
         dynamic_behavior: false
-        tags: []
       blacktagged:
         action: delete
         user_conditional: all
         played_conditional: any_played
         action_control: 0
         dynamic_behavior: false
-        tags: []
       whitelisted:
         action: keep
         user_conditional: any
@@ -253,14 +247,12 @@ advanced_settings:
         played_conditional: ignore
         action_control: 0
         dynamic_behavior: false
-        tags: []
       blacktagged:
         action: delete
         user_conditional: all
         played_conditional: any_played
         action_control: 0
         dynamic_behavior: false
-        tags: []
       whitelisted:
         action: keep
         user_conditional: any
@@ -326,8 +318,18 @@ advanced_settings:
         played_conditional: ignore
         action_control: 0
         dynamic_behavior: false
-  whitetags: []
-  blacktags: []
+  whitetags:
+    global: []
+    movie: []
+    episode: []
+    audio: []
+    audiobook: []
+  blacktags:
+    global: []
+    movie: []
+    episode: []
+    audio: []
+    audiobook: []
   delete_empty_folders:
     episode:
       season: false

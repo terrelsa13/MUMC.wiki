@@ -4,22 +4,11 @@
 * __Description__
 ```yaml
 advanced_settings:
-  whitetags: list
+  whitetags: dictionary
 ```
-* Find media_items matching the defined ```tag```(s)
-  * Backslash '\\' not allowed
-  * Filter tags must be formatted correctly
-* ```Tag```(s) defined here apply to all media_types
+* Specify ```whitetags``` MUMC should query the media server for.
 
 -------------
-Example:
-```yaml
-whitetags: [my-tag,your tag,ourtag]
-```
-Example:
-```yaml
-whitetags:
-- your-tag
-- our tag
-- mytag
-```
+* __Children__:
+  * [global](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-whitetags-global)
+  * [media_type](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-whitetags-media_type)

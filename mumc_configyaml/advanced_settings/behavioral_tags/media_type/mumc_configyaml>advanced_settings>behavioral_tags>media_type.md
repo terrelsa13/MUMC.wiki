@@ -7,13 +7,7 @@ advanced_settings:
   behavioral_tags:
     media_type: dictionary
 ```
-* There are four different ```media_type```s:
-  * **episodes**
-  * **movies**
-  * **audio**
-* Jellyfin has a fourth ```media_type```s:
-  * **audiobooks**
-* Emby also supports the **audiobooks** ```media_type```s but classifies them as **audio**.
+* There are four different [```media_type```s:](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type)
 
 -------------
 * __Children__:

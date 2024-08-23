@@ -4,22 +4,11 @@
 * __Description__
 ```yaml
 advanced_settings:
-  blacktags: list
+  blacktags: dictionary
 ```
-* Find media_items matching the defined ```tag```(s)
-  * Backslash '\\' not allowed
-  * Filter tags must be formatted correctly
-* ```Tag```(s) defined here apply to all media_types
+* Specify ```blacktags``` MUMC should query the media server for.
 
 -------------
-Example:
-```yaml
-blacktags: [my-tag,your tag,ourtag]
-```
-Example:
-```yaml
-blacktags:
-- your-tag
-- our tag
-- mytag
-```
+* __Children__:
+  * [global](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-blacktags-global)
+  * [media_type](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-blacktags-media_type)

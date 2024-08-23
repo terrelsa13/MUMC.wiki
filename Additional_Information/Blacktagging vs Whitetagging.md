@@ -1,40 +1,34 @@
 ## Tagging Options During Setup
 - During creation of the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml), MUMC will give the option to enter a comma separated list of blacktags and/or whitetags.
-  - **blacktags** entered during setup are global and apply to all ```media_type```s
-  - **whitetags** entered during setup are global and apply to all ```media_type```s
+  - **blacktags** entered during setup are global and apply to all [```media_type```s](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type)
+  - **whitetags** entered during setup are global and apply to all [```media_type```s](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type)
   - The same tag cannot be used for both a **blacktag** and a **whitetag**
   - Backslash '\\' is not an allowed character
 
 ```yaml
-advanced_settings:
-  whitetags: [list,of,string(s)] #yaml lists can be on one line like this
-  blacktags: #yaml lists can also be over multiple lines like this
-  - list
-  - of
-  - string(s)
+basic_settings:
+  filter_tags:
+    media_type:
+      whitetags: #yaml lists can also be over multiple lines like this
+      - played:1:<:2
+      - created:9999:<:8:true]
+      blacktags:  [played:1:<:2,created:9999:<:8:true] #yaml lists can be on one line like this
 ```
 
 ```yaml
 advanced_settings:
-  behavioral_statements:
-    media_type:
-      whitetagged:
-        action: ...
-        user_conditional: ...
-        played_conditional: ...
-        action_control: ...
-        dynamic_behavior: 
-        tags:
-        - list
-        - of
-        - string(s)
-      blacktagged:
-        action: ...
-        user_conditional: ...
-        played_conditional: ...
-        action_control: ...
-        dynamic_behavior: ...
-        tags: [list,of,string(s)]
+  whitetags:
+    global: [list,of,string(s)] #yaml lists can be on one line like this
+    media_type: #yaml lists can also be over multiple lines like this
+    - list
+    - of
+    - string(s)
+  blacktags:
+    global: #yaml lists can also be over multiple lines like this
+    - list
+    - of
+    - string(s)
+    media_type: [list,of,string(s)] #yaml lists can be on one line like this
 ```
 
 ### Use Blacktagging When
@@ -47,8 +41,8 @@ advanced_settings:
    * Is optional
    * Multiple tags can be used
    * Tags must be in yaml list format
-   * Global tags apply to all ```media_type```s
-   * Media specific tags apply only to the ```media_type```s they are specified under
+   * Global tags apply to all [```media_type```s](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type)
+   * Media specific tags apply only to the [```media_type```s](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type) they are specified under
    * Tags apply to all ```monitored_user```s
    * **Whitetags** have a higher priorty than **Blacktags**
 
@@ -57,11 +51,11 @@ advanced_settings:
 
 ```yaml
 advanced_settings:
-  whitetags: [keeptag,keep tag,keep-tag] #yaml lists can be on one line like this
-  blacktags: #yaml lists can also be over multiple lines like this
-  - deletetag
-  - delete tag
-  - delete-tag
+  blacktags:
+    global:
+    - deletetag
+    - delete tag
+    - delete-tag
 .
 .
 .
@@ -93,11 +87,11 @@ admin_settings:
 
 ```yaml
 advanced_settings:
-  whitetags: #yaml lists can be over multiple lines like this
-  - keeptag
-  - keep tag
-  - keep-tag
-  blacktags: [deletetag,delete tag,delete-tag] #yaml lists can also be on one line like this
+  whitetags:
+    global:
+    - keeptag
+    - keep tag
+    - keep-tag
 .
 .
 .

@@ -1,7 +1,7 @@
 ## media_type
 * There are four different ```media_types```:
-  * ```episodes```
   * ```movies```
+  * ```episodes```
   * ```audio```
 * Jellyfin has a fourth ```media_type```:
   * ```audiobooks```

@@ -1,3 +1,5 @@
+# Applies only to >=v5.9.x-beta
+
 ## Filter Tags
 - **filter_tags** are a combination of [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown) and [blacktags/whitetags](https://github.com/terrelsa13/MUMC/wiki/Blacktagging-vs-Whitetagging).
 - **filter_tags** use a reserved format to define specific [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown).
@@ -20,27 +22,27 @@ basic_settings:
 #### Location 2
 ```yaml
 advanced_settings:
-  behavioral_statements:
-    media_type:
-      whitetagged:
-        tags: [string,string,etc...,string] #yaml lists can be on one line like this
-      blacktagged:
-        tags: #yaml lists can also be over multiple lines like this
-        - string
-        - string
-        - etc...
-        - string
+  whitetags:
+    media_type: [string,string,etc...,string] #yaml lists can also be on one line like this
+  blacktags:
+    media_type: #yaml lists can be over multiple lines like this
+    - string
+    - string
+    - etc...
+    - string
 ```
 
 #### Location 3
 ```yaml
 advanced_settings:
-  whitetags: #yaml lists can be over multiple lines like this
-  - string
-  - string
-  - etc...
-  - string
-  blacktags: [string,string,etc...,string] #yaml lists can also be on one line like this
+  whitetags:
+    global: #yaml lists can be over multiple lines like this
+    - string
+    - string
+    - etc...
+    - string
+  blacktags:
+    global: [string,string,etc...,string] #yaml lists can also be on one line like this
 ```
 
 ### Played Filter_Tag

@@ -7,13 +7,7 @@ basic_settings:
   filter_tags:
     media_type: dictionary
 ```
-* There are four different ```media_type```s:
-  * **episodes**
-  * **movies**
-  * **audio**
-* Jellyfin has a fourth ```media_type```:
-  * **audiobooks**
-* Emby also supports the **audiobooks** ```media_type``` but classifies it as **audio**.
+* There are four different [```media_type```s:](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type)
 
 -------------
 * __Children__:
