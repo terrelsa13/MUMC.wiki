@@ -84,9 +84,9 @@ advanced_settings:
     filter_tags:
       media_type:
         whitetags:
-        - created:9999:<:8:true
-        - created:8765:not >=:4:false
-        blacktags: [created:55555:==:0:false,created:56789:>=:2:true]
+        - created:99999:<:8:true
+        - created:77777:not >=:6:false
+        blacktags: [created:55555:==:4:false,created:33333:>=:2:true]
   ```
 
 ## Behavioral Tags
@@ -101,7 +101,7 @@ advanced_settings:
 - **behavioral_tags** can be individually configured to have (or not have [default]) a higher [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities) than favorites, with the `high_priority` variable.
 - **behavioral_tag** [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities) amongst their sibling **behavioral_tags**, is determined by their relative position in the configuration file.
    - Higher relative position means higher priority.
-- Setting `high_priority: true` for a lower [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities) **behavioral_tag** will give it the highest [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities).
+- Setting `high_priority: true` for a **behavioral_tag** will give it the highest [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities).
    - Higher than favorites.
    - Higher than all other tags.
 - If a **filter_tag** does not have a matching **behavioral_tag**, the configured (or [default]) blacktag/whitetag [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) will be used.
@@ -142,14 +142,14 @@ advanced_settings:
   advanced_settings:
     behavioral_tags:
       media_type:
-        created:9999:<:8:true:
+        created:99999:<:8:true:
           action: keep
           user_conditional: all
           played_conditional: any
           action_control: 3
           dynamic_behavior: true
           high_priority: false
-        created:56789:>=:2:true:
+        created:77777:>=:6:true:
           action: delete
           user_conditional: all
           played_conditional: all
