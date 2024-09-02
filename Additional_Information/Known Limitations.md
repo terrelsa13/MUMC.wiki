@@ -27,11 +27,15 @@
       - Series-A is favorited
       - The expectation is all children of Series-A (_i.e. Seasons-A.x and Episodes-A.x.y_) are also considered favorited
       - However, when querying the sub-folder for child media_items no Seasons or Episodes will be returned
-      - This is due to the disconnect in sub-folder Ids returned from Emby
-        - The Series-A sub-folder Id is 12345678
-        - The Season-A.x subfolder Id is 24680246
-        - The Episode-A.x.y sub-folder Id is 97531975
-        - None of the sub-folders are related
+      - This is due to the disconnect in sub-folder Ids returned from Emby for each media_type and/or media_item
+        - For Series-A, one folder level up:
+           - The sub-folder Id is 12345678
+        - For Season-A.x, two folder levels up:
+           - The sub-folder Id is 24680246
+        - For Episode-A.x.y, three folder levels up:
+           - The sub-folder Id is 97531975
+      - The expectation is all children return the same parent library sub-folder Id; similar to the "regular" library Id
+      - Until this is fixed in Emby, MUMC will continue to use library Ids
 
 ## Jellyfin Library Sub-Folder Limitations
 - Both Emby and Jellyfin allow multiple libraries
