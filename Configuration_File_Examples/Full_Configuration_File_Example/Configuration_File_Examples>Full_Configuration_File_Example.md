@@ -564,8 +564,9 @@ DEBUG: 0
 ...
 ```
 
-###
+##
+
 [See Minimum Configuration File Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Minimum_Configuration_File_Example)
 
 ###
-[Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples) - Go back
+[Configuration File Examples](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples)

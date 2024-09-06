@@ -15,6 +15,18 @@
    ## Full Configuration Example
    * [See Full `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Full_Configuration_File_Example)
 
+   ## General Configuration Examples
+   * basic_settings > [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Basic_Filter_Statement_Examples)
+   * basic_settings > [filter_tags](https://github.com/terrelsa13/MUMC/wiki/Basic_Filter_Tag_Examples)
+
+   ####
+
+   * advanced_settings > [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Advanced_Filter_Statement_Examples)
+   * advanced_settings > [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Advanced_Behavioral_Statement_Examples)
+   * advanced_settings > [blacktags](https://github.com/terrelsa13/MUMC/wiki/Advanced_Blacktag_Examples)
+   * advanced_settings > [whitetags](https://github.com/terrelsa13/MUMC/wiki/Advanced_Whitetag_Examples)
+   * advanced_settings > [behavioral_tags](https://github.com/terrelsa13/MUMC/wiki/Advanced_Behavioral_Tag_Examples)
+
 ###
 [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) - See what each configuration option does and how to use them.
 
