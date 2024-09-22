@@ -46,7 +46,7 @@ advanced_settings:
 ## What Now
 
 The next time MUMC is run you will notice two things.
-   1. The `DELETE` AND `KEEP` status for individual media_items will not longer be shown.
+   1. The `DELETE` AND `KEEP` status for individual media_items will no longer be shown.
    2. MUMC will finish in less time.
 
 ## How Did These Configuration Settings Make MUMC Faster
