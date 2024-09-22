@@ -43,17 +43,17 @@ advanced_settings:
       keep:
         show: false
 ```
-## What Now
+## What Now?
 
 The next time MUMC is run you will notice two things.
    1. The `DELETE` AND `KEEP` status for individual media_items will no longer be shown.
    2. MUMC will finish in less time.
 
-## How Did These Configuration Settings Make MUMC Faster
+## How Did These Configuration Settings Make MUMC Faster?
 
 Because we are not printing individual media_items to the console, behind the scenes MUMC will enable multiprocessing. This allows MUMC to filter for each media type (_i.e. movies, episodes, audio, and audiobooks_) in parallel for each user. The same happens in the post-processing stage of the script.
 
-## Why Not Always Use Multiprocessing
+## Why Not Always Use Multiprocessing?
 
 When mulitprocessing is used, there is no easy way to control the order individual media items are printed to the console. There would be a seemingly random output of movies, epsidoes, audio, and audiobooks. Becaue of this, certain critera must be met for MUMC to enable multiprocessing.
 
