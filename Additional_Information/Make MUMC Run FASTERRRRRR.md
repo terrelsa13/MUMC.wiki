@@ -61,7 +61,7 @@ When mulitprocessing is used, there is no easy way to control the order individu
 
 Not always. But, you do you.
 
-In this case less information is considered acceptable because the assumption is MUMC is run during off-peak hours and the script is run periodically using something like cron in Linux.
+In this case less information is considered acceptable because the assumption is MUMC will be run during off-peak hours and the script is run periodically using something like cron in Linux.
 
 ## Don't Worry
 
