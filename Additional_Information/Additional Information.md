@@ -11,6 +11,7 @@
 * [Minimum Episodes vs Minium Played Episodes](https://github.com/terrelsa13/MUMC/wiki/Minimum-Episodes-vs-Minium-Played-Episodes)
 * [Conditional Behavior Priorities](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities)
 * [Command-Line Options](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options)
+* [Make MUMC Run FASTERRRRRR!!!](https://github.com/terrelsa13/MUMC/wiki/Make_MUMC_Run_FASTERRRRRR)
 * [Known Limitations](https://github.com/terrelsa13/MUMC/wiki/Known-Limitations)
 
 ###
