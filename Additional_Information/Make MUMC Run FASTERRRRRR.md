@@ -55,7 +55,7 @@ Because we are not printing individual media_items to the console, behind the sc
 
 ## Why Not Always Use Multiprocessing?
 
-When mulitprocessing is used, there is no easy way to control the order individual media items are printed to the console. There would be a seemingly random output of movies, epsidoes, audio, and audiobooks. Becaue of this, certain critera must be met for MUMC to enable multiprocessing.
+When mulitprocessing is used, there is no easy way to control the order individual media items are printed to the console. There would be a seemingly random output of movies, episodes, audio, and audiobooks displayed. Becaue of this, certain critera must be met for MUMC to enable multiprocessing.
 
 ## But, More Information Is Better
 
@@ -67,4 +67,4 @@ In this case less information is considered acceptable because the assumption is
 
 The `Summary Of Deleted Media` is still shown to allow those who log the output of MUMC to keep a history of which media_items were deleted.
 
-And if you do not like seeing less information. You can set all of the `show: false` values to `show: true`. Or delete the entire `console_controls` section.
+If you do not like seeing less information. You can set all of the `show: false` values to `show: true`. Or delete the entire `console_controls` section. This will again show all of the sweet sweet information you crave.
