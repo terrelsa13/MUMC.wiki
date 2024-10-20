@@ -5,14 +5,15 @@
   - If not, your system administrator will need to perform the install.
 ### Check Python Version:
 1. Python3.10 is the minimum required version
+   1. A more recently released version will also work until their are breaking changes in the Python package
 2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
 3. Find the installed python3 version by typing the following command in the terminal window:
    ```bash
    python3.10 -V
    ```
-   * You may need to try the above command with ```python3.9 -V```, ```python3.10 -V```, etc... depending on the version of Python already installed
-4. The output should look something like this: ```Pyton3.8.0```
-5. If your Python3 version is >= ```Python 3.8.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
+   * You may need to try the above command with ```python3.10 -V```, ```python3.11 -V```, etc... depending on the version of Python already installed
+4. The output should look something like this: ```python3.10.0```
+5. If your Python3 version is >= ```Python 3.10.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
 ### Install Alternate Python Version:
 1. There are numerous pages online, [like this one](https://askaholic.io/installing-python-from-source/), showing how to install python3.10 or later as an ```altinstall```
    * Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install additional Python versions as alternate installs
@@ -55,6 +56,13 @@
    ```bash
    cd /opt/MUMC && pip3 install -r requirements.txt
    ```
+#### Alternate: Installed MUMC Dependencies Globallly
+1. In a terminal window type the following commands: 
+   ```bash
+   cd /opt/MUMC
+   apt install python3-dateutil python3-six python3-emoji python3-PyYAML
+   ```
+
 
 [First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run#linux)
 
@@ -62,7 +70,8 @@
 ##
 # Windows
 ### Install Latest Python Version:
-1. Python3.10 is the minimum required version
+1. Python3.10 is the minimum version
+   1. A more recently released version will also work until their are breaking changes in the Python package
 2. Download the lastest version from the [Python website](https://realpython.com/installing-python/).
 3. Run the installer.
    * **Unselect** 'Add python.exe to PATH'.

@@ -10,7 +10,7 @@ basic_settings:
 * There are two types of basic ```filter_statements```:
   * played
   * created
-* Each media_type has **played** ```filter_statements``` and **created** ```filter statements```.
+* Each media_type has **played** ```filter_statements``` and **created** ```filter_statements```.
 
 -------------
 * __Children__:
