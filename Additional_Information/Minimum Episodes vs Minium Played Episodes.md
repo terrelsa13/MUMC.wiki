@@ -34,22 +34,22 @@ advanced_settings:
 ### ```minimum_episodes```
 * Setting ```minimum_episodes=0``` disables this feature
 * Setting ```minimum_episodes```=# (between 1 and 730500) will delete episodes meeting the criteria for deletion:
-  - Unless the number of remaining episodes is less than ```minimum_episodes```=#
-  - When this happens one or more of the episodes are removed from the deletion list until the number of remaining episodes is equal to ```minimum_episodes```=#
-    - The season number and episode number are used to determine which episodes on the deletion list are removed first (aka kept):
-        - Episodes are kept according to the highest sequential season number and episode number
-          - This means; the second episode of season four will be removed from the deletion list (aka kept) before the first episode of season four
-          - This means; the first episode of season four will be removed from the deletion list (aka kept) before the last episode of season three
+   - Unless the number of remaining episodes is less than ```minimum_episodes```=#
+   - When this happens one or more of the episodes are removed from the deletion list until the number of remaining episodes is equal to ```minimum_episodes```=#
+      - The season number and episode number are used to determine which episodes on the deletion list are removed first (aka kept):
+         - Episodes are kept according to the highest sequential season number and episode number
+            - This means; the second episode of season four will be removed from the deletion list (aka kept) before the first episode of season four
+            - This means; the first episode of season four will be removed from the deletion list (aka kept) before the last episode of season three
 
 ### minimum_played_episodes
 * Setting ```minimum_played_episodes=0``` disables this feature
 * Setting ```minimum_played_episodes```=# (between 1 and 730500) will delete watched episodes meeting the criteria for deletion:
-    - Unless the number of remaining played episodes is less than ```minimum_played_episodes```=#
-    - When this happens one or more of the played episodes are removed from the deletion list until the number of remaining played episodes is equal to ```minimum_played_episodes```=#
-    - The season number and episode number are used to determine which episodes on the deletion list are removed first (aka kept):
-        - Episodes are kept according to the highest sequential season number and episode number
-          - This means; the second episode of season four will be removed from the deletion list (aka kept) before the first episode of season four
-          - This means; the first episode of season four will be removed from the deletion list (aka kept) before the last episode of season three
+   - Unless the number of remaining episodes is less than ```minimum_played_episodes```=#
+   - When this happens one or more of the episodes are removed from the deletion list until the number of remaining episodes is equal to ```minimum_played_episodes```=#
+      - The season number and episode number are used to determine which episodes on the deletion list are removed first (aka kept):
+         - Episodes are kept according to the highest sequential season number and episode number
+            - This means; the second episode of season four will be removed from the deletion list (aka kept) before the first episode of season four
+            - This means; the first episode of season four will be removed from the deletion list (aka kept) before the last episode of season three
 
 ## Usage
 
@@ -280,8 +280,8 @@ advanced_settings:
       - Episode14 - Watched
       - Episode15 - Watched
    - Season2
-      - Episode1 - Watched
-      - Episode2 - Watched
+      - **Episode1 - Watched**
+      - **Episode2 - Watched**
       - **Episode3 - Unwatched**
       - **Episode4 - Unwatched**
       - **Episode5 - Unwatched**
