@@ -53,20 +53,20 @@ basic_settings:
   filter_tags:
     movie:
       played:
-      - played:21:<:1
+      - played:21:<=:1
       created: [created:9998:<:8:true]
     episode:
-      played: [created:9997:<:7:false]
+      played: [played:22:<:2]
       created:
-      - played:22:<:2
+      - created:9997:<:7:false
     audio:
       played:
       - played:23:<:3
       created: [created:9996:<:6:false]
     audiobook:
-      played: [created:9995:<:5:true]
+      played: [played:24:<:4]
       created:
-      - played:24:<:4
+      - created:9995:<:5:true
 advanced_settings:
   filter_statements:
     movie:
@@ -267,7 +267,7 @@ advanced_settings:
         dynamic_behavior: false
   behavioral_tags:
     movie:
-      played:21:<:1:
+      played:21:<=:1:
         action: delete
         user_conditional: all
         played_conditional: ignore
@@ -319,17 +319,43 @@ advanced_settings:
         action_control: 0
         dynamic_behavior: false
   whitetags:
-    global: []
-    movie: []
-    episode: []
-    audio: []
-    audiobook: []
+    global: [global,whitetags,go,here]
+    movie:
+    - movie
+    - specific
+    - whitetags
+    - go
+    - here
+    episode: [series,season,episode,specific,whitetags,go,here]
+    audio:
+    - audio
+    - specific
+    - whitetags
+    - go
+    - here
+    audiobook: [audiobook,specific,whitetags,go,here]
   blacktags:
-    global: []
-    movie: []
-    episode: []
-    audio: []
-    audiobook: []
+    global:
+    - global
+    - blacktags
+    - go
+    - here
+    movie: [movie,specific,blacktags,go,here]
+    episode:
+    - series
+    - season
+    - episode
+    - specific
+    - blacktags
+    - go
+    - here
+    audio: [audio,specific,blacktags,go,here]
+    audiobook:
+    - audiobook
+    - specific
+    - blacktags
+    - go
+    - here
   delete_empty_folders:
     episode:
       season: false
@@ -543,12 +569,46 @@ admin_settings:
       network_path: smb://localhost/media_type00
       subfolder_id: 'aa00aa00'
       lib_enabled: true
+    - lib_id: 01ab01ab01ab01ab01ab01ab01ab01ab
+      collection_type: media_type01
+      path: /path/to/media_type01
+      network_path: smb://localhost/media_type01
+      subfolder_id: 'ab01ab01'
+      lib_enabled: true
+    blacklist:
+    - lib_id: 02ab02ab02ab02ab02ab02ab02ab02ab
+      collection_type: media_type02
+      path: /path/to/media_type02
+      network_path: smb://localhost/media_type02
+      subfolder_id: 'ab02ab02'
+      lib_enabled: true
+    - lib_id: 03ac03ac03ac03ac03ac03ac03ac03ac
+      collection_type: media_type03
+      path: /path/to/media_type03
+      network_path: smb://localhost/media_type03
+      subfolder_id: 'ac03ac03'
+      lib_enabled: true
+  - user_id: ee88ee88ee88ee88ee88ee88ee88ee88
+    user_name: username88
+    whitelist:
+    - lib_id: 00aa00aa00aa00aa00aa00aa00aa00aa
+      collection_type: media_type00
+      path: /path/to/media_type00
+      network_path: smb://localhost/media_type00
+      subfolder_id: 'aa00aa00'
+      lib_enabled: true
     blacklist:
     - lib_id: 01ab01ab01ab01ab01ab01ab01ab01ab
       collection_type: media_type01
       path: /path/to/media_type01
       network_path: smb://localhost/media_type01
       subfolder_id: 'ab01ab01'
+      lib_enabled: true
+    - lib_id: 02ab02ab02ab02ab02ab02ab02ab02ab
+      collection_type: media_type02
+      path: /path/to/media_type02
+      network_path: smb://localhost/media_type02
+      subfolder_id: 'ab02ab02'
       lib_enabled: true
   api_controls:
     attempts: 4
