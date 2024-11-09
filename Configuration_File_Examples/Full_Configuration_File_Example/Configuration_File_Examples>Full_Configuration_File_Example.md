@@ -364,6 +364,16 @@ advanced_settings:
     minimum_episodes: 0
     minimum_played_episodes: 0
     minimum_episodes_behavior: Max Played Min Unplayed
+  radarr:
+    movie:
+      unmonitor: true
+      remove: false
+  sonarr:
+    series:
+      unmonitor: true
+      remove: false
+    episode:
+      unmonitor: true
   trakt_fix:
     set_missing_last_played_date:
       movie: true
@@ -610,7 +620,16 @@ admin_settings:
       network_path: smb://localhost/media_type02
       subfolder_id: 'ab02ab02'
       lib_enabled: true
-  api_controls:
+  media_managers:
+    radarr:
+      enabled: true
+      url: http://localhost:7878
+      api_key: abc87def78787878abc87def78787878
+    sonarr:
+      enabled: true
+      url: http://localhost:8989
+      api_key: abc98def89898989abc98def89898989
+api_controls:
     attempts: 4
     item_limit: 25
   cache:

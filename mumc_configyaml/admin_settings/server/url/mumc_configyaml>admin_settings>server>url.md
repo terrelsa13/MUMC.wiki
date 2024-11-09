@@ -12,15 +12,15 @@ admin_settings:
 -------------
 Example:
 ```yaml
-url: http://10.9.8.7:8096/basename
+url: http://10.9.8.7:7878/basename
 ```
 Example:
 ```yaml
-url: http://localhost:8096/basename
+url: http://localhost:7878/basename
 ```
 Example:
 ```yaml
-url: http://MyMediaServer.abc:8096/basename
+url: http://MyMediaServer.abc:7878/basename
 ```
 Example:
 ```yaml
