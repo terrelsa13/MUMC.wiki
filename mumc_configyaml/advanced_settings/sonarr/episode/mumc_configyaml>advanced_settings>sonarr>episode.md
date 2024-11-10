@@ -7,7 +7,7 @@ advanced_settings:
   sonarr:
     episode: dictionary
 ```
-* Control media manager unmonitor and remove functionality for this media type
+* Control media manager unmonitor functionality for this media type
 
 -------------
 * __Children__:
