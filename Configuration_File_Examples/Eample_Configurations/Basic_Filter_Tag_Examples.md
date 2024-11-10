@@ -24,7 +24,7 @@ basic_settings:
 ```
 ##
 
-### Filter for both; movies played 30 or m0re days ago with a played count of 1 or more and filter for movies created 563 or more days ago with a played count less than 1.
+### Filter for both; movies played 30 or more days ago with a played count of 1 or more and filter for movies created 563 or more days ago with a played count less than 1.
 
 ###
 

@@ -33,12 +33,12 @@ advanced_settings:
           favorited: false
           whitetagged: false
           blacktagged: false
-          played: false
+          played: true
         blacklisted:
           favorited: false
           whitetagged: false
           blacktagged: false
-          played: true
+          played: false
 ```
 ##
 
