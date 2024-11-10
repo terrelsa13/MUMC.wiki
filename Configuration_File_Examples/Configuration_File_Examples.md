@@ -8,6 +8,7 @@
    * Moving forward MUMC will allow a subset of configuration variables.
    * Additional configuration variables can be added individually.
    * Any missing configuration variables will assume their default value.
+   * Setting `DEBUG: 1` will print the full config as MUMC uses it, at the top of the debug file.
 
    ## Minimum Configuration Example
    * [See Minimum `mumc_config.yaml` Example](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples-Minimum_Configuration_File_Example)
