@@ -12,5 +12,5 @@ admin_settings:
 -------------
 Example:
 ```yaml
-auth_key: abc98def89898989abc98def89898989
+api_key: abc98def89898989abc98def89898989
 ```
