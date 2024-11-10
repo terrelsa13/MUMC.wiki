@@ -364,6 +364,8 @@ advanced_settings:
     minimum_episodes: 0
     minimum_played_episodes: 0
     minimum_episodes_behavior: Max Played Min Unplayed
+    series_ended:
+      delete_episodes: false
   radarr:
     movie:
       unmonitor: true
