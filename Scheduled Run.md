@@ -1,5 +1,5 @@
 ## Linux
-1. If MUMC has not been installed; first go to [Linux Install](https://github.com/terrelsa13/MUMC/wiki/Install#linux) and follow the steps.
+1. If the configuraiton file has not been created; go to [Linux First Run](https://github.com/terrelsa13/MUMC/wiki/First-Run#Linux) and follow the steps.
 2. Open a terminal window using the following keyboard shortcut: ```ctrl+alt+t```
 3. In the terminal window type the following command:
    ```
@@ -26,7 +26,7 @@ The following links are a good starting point to learn the crontab syntax:
 [Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Terminology)
 
 ## Windows
-* If MUMC has not been installed; first go to [Windows Install](https://github.com/terrelsa13/MUMC/wiki/Install#windows) and follow the steps.
+* If the configuraiton file has not been created; go to [Windows First Run](https://github.com/terrelsa13/MUMC/wiki/First-Run#Windows) and follow the steps.
 * There are many pages online, [like this one](https://www.askpython.com/python/examples/execute-python-windows-task-scheduler), showing how to use the Windows Task Scheduler to run a Python script.
 
 ###
