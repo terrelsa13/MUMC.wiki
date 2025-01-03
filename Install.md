@@ -177,6 +177,7 @@
                - "/opt/MUMC/config:/usr/src/app/config"
       ```
       * [List of timezone identifiers](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+      * [Command line arguments](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options).
 
    **Docker CLI:**
       * Open a terminal window.
@@ -186,9 +187,10 @@
       docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e=CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:latest
       ```
 
-      * TZ - Change to your timezone [required]
+      * `TZ` - Change to your timezone [required]
          * [List of timezone identifiers](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
-      * CMDLINE_ARGS - command line options [optional]
+      * `CMDLINE_ARGS` - command line options [optional]
+         * [Command line arguments](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options).
 
 10. Start the container.
 
