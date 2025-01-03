@@ -36,12 +36,12 @@ The following links are a good starting point to learn the crontab syntax:
 #### Seperate Container With Crontab
 - TBD
 ##
-#### Crontab Inside Of mumc Container
+#### Crontab Inside Of MUMC Container
 - TBD
 ##
 #### Crontab On Host Machine
 ##### Yes I know, hardcore Docker users won't like using the host machine's crontab.
-1. If MUMC has not been installed; first go to [Docker Install](https://github.com/terrelsa13/MUMC/wiki/Install#docker) and follow the steps.
+1. If the configuraiton file has not been created; go to [Docker First Run](https://github.com/terrelsa13/MUMC/wiki/First-Run#Docker) and follow the steps.
 2. Open a terminal window on the host machine using the following keyboard shortcut: ```ctrl+alt+t```
 3. In the terminal window type the following commands:
    ```bash

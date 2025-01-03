@@ -113,34 +113,37 @@
    1. [Install Docker Engine](https://docs.docker.com/engine/install/) on your host machine.
    2. [Docker Desktop](https://docs.docker.com/desktop/) on your host machine.
 2. [Install Portainer](https://docs.portainer.io/start/install-ce/server/docker/linux) on your host machine.
-3. On the host machine create a blank config file using the following command:
+3. On the host machine create a blank config directory using the following command:
    ```bash
    sudo mkdir -p /opt/MUMC/config
    ```
+   * Make changes where necessary if you are not using the path `/opt/MUMC/config` on the host machine.
 4. Give the current user permissions to the config directory using the following command:
    ```bash
    sudo chown -R $(id -un):$(id -gn) /opt/MUMC
    ```
-5. Create an empty config file using the following commands:
+5. Create an empty config file using the following command:
    ```
    touch /opt/MUMC/config/mumc_config.yaml
    ```
+6. Create an empty DEBUG file using the following command:
    ```
    touch /opt/MUMC/config/mumc_DEBUG.log
    ```
+7. Create an empty CRON OUTPUT file using the following command:
    ```
    touch /opt/MUMC/config/mumc_CRON_OUTPUT.log
    ```
 
-6. Add current user to docker group using the following command:
+8. Add current user to docker group using the following command:
    ```bash
    sudo usermod -aG docker $USER
    ```
-7. Restart Docker to so the current user is able to execute Docker commands:
+9. Restart Docker to allow the current user to execute Docker commands:
    ```bash
    sudo systemctl restart docker
    ```
-   OR... restart the host machine.
+   OR... reboot the host machine.
 
    **Image tags:**
       * `ghcr.io/terrelsa13/mumc:latest` - The latest stable release. 
@@ -149,7 +152,7 @@
       * `ghcr.io/terrelsa13/mumc:MUMC_beta` - The latest beta release.
       * `ghcr.io/terrelsa13/mumc:v#.#.#-beta` - A specific beta release.
       
-         ##### Docker install instructions do not apply for `v5.7.3` and earlier.
+         ##### Docker install instructions do not apply to `v5.7.3` and earlier.
          ##### (INFORMATION ONLY: The earliest stable tagged release version is: `v5.3.3`)
          ##### (INFORMATION ONLY: The earliest beta tagged release version is: `v5.3.16`)
 
@@ -168,12 +171,12 @@
             container_name: mumc
             restart: on-failure:1
             environment:
-               TZ: America/New_York
-               CMDLINE_ARGS: ""
+               TZ: America/New_York # change to your timezone [required]
+               CMDLINE_ARGS: "" # command line options [optional]
             volumes:
                - "/opt/MUMC/config:/usr/src/app/config"
       ```
-      * Take note: The first half of the line underneath `volumes:` contains the path from step#3. Make the necessary changes if your path is different.
+      * [List of timezone identifiers](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 
    **Docker CLI:**
       * Open a terminal window.
@@ -183,9 +186,11 @@
       docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e=CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:latest
       ```
 
-      * Take note: The first half of the '-v' flag contains the path from step#3. Make the necessary changes if your path is different.
+      * TZ - Change to your timezone [required]
+         * [List of timezone identifiers](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+      * CMDLINE_ARGS - command line options [optional]
 
-8. Start the container.
+10. Start the container.
 
       **Portainer:**
       * Select the "Deploy the stack" button.

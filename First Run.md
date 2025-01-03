@@ -46,7 +46,7 @@
 7. Once the configuration builder is completed MUMC will close the current terminal session.
     1. In the background MUMC will find `mumc_config.yaml`, run twice, and stop.
 
-8. Stop and delete the container the container with the command below:
+8. Stop and delete the container with the command below:
    ```bash
    docker stop mumc
    ```
