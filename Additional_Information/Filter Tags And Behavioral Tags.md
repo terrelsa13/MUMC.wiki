@@ -1,5 +1,3 @@
-# Applies only to >=v5.9.x-beta
-
 ## Filter Tags
 - **filter_tags** are a combination of [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown) and [blacktags/whitetags](https://github.com/terrelsa13/MUMC/wiki/Blacktagging-vs-Whitetagging).
 - **filter_tags** use a reserved format to define specific [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown).
