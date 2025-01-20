@@ -6,7 +6,7 @@
 admin_settings: dictionary
 ```
 #### These configuration options are **not** meant to be manually modified.
-* If these configuration option are modified incorrectly, MUMC will fail to run.
+* If these configuration options are modified incorrectly, MUMC will fail to run.
 * The only way to recover from a incorrectly modified configuration is to:
   * Revert back to the way it was before modification OR...
   * Rebuilding a new configuration

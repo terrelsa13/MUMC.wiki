@@ -631,7 +631,7 @@ admin_settings:
       enabled: true
       url: http://localhost:8989
       api_key: abc98def89898989abc98def89898989
-api_controls:
+  api_controls:
     attempts: 4
     item_limit: 25
   cache:
