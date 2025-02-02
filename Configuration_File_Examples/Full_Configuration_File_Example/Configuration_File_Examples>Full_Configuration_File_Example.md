@@ -52,20 +52,20 @@ basic_settings:
         behavioral_control: true
   filter_tags:
     movie:
-      played:
+      whitetags:
       - played:21:<=:1
-      created: [created:9998:<:8:true]
+      blacktags: [created:9998:<:8:true]
     episode:
-      played: [played:22:<:2]
-      created:
+      whitetags: [played:22:<:2]
+      blacktags:
       - created:9997:<:7:false
     audio:
-      played:
+      whitetags:
       - played:23:<:3
-      created: [created:9996:<:6:false]
+      blacktags: [created:9996:<:6:false]
     audiobook:
-      played: [played:24:<:4]
-      created:
+      whitetags: [played:24:<:4]
+      blacktags:
       - created:9995:<:5:true
 advanced_settings:
   filter_statements:

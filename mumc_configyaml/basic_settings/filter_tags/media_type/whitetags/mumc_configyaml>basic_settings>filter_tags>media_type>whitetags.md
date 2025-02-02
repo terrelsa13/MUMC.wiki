@@ -4,7 +4,7 @@
 * __Description__
 ```yaml
 basic_settings:
-  filter_statements:
+  filter_tags:
     media_type:
       whitetags: list
 ```
