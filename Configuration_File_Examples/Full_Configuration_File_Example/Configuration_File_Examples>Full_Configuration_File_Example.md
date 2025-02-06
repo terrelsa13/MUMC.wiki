@@ -319,43 +319,38 @@ advanced_settings:
         action_control: 0
         dynamic_behavior: false
   whitetags:
-    global: [global,whitetags,go,here]
+    global: [global,whitetags,go here]
     movie:
     - movie
     - specific
     - whitetags
-    - go
-    - here
-    episode: [series,season,episode,specific,whitetags,go,here]
+    - go here
+    episode: [series,season,episode,specific,whitetags,go here]
     audio:
     - audio
     - specific
     - whitetags
-    - go
-    - here
-    audiobook: [audiobook,specific,whitetags,go,here]
+    - go here
+    audiobook: [audiobook,specific,whitetags,go here]
   blacktags:
     global:
     - global
     - blacktags
-    - go
-    - here
-    movie: [movie,specific,blacktags,go,here]
+    - go here
+    movie: [movie,specific,blacktags,go here]
     episode:
     - series
     - season
     - episode
     - specific
     - blacktags
-    - go
-    - here
-    audio: [audio,specific,blacktags,go,here]
+    - go here
+    audio: [audio,specific,blacktags,go here]
     audiobook:
     - audiobook
     - specific
     - blacktags
-    - go
-    - here
+    - go here
   delete_empty_folders:
     episode:
       season: false
