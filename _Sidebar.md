@@ -60,6 +60,7 @@
     * [server](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server)
     * [behavior](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior)
     * [users](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-users)
+    * [media_managers](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-media_managers)
     * [api_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-api_controls)
     * [cache](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-cache)
     * [output_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-output_controls)
