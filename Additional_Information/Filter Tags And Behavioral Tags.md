@@ -4,7 +4,7 @@
 - **filter_tags** can be used as a substitue to setting the [filter_statement](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown) variables.
 - **filter_tags** can be added to any combination of the three locations shown below.
 
-#### Location 1 \*RECOMMENDED\*
+#### Location 1 \*RECOMMENDED\* - Formatting Verified
 ```yaml
 basic_settings:
   filter_tags:
@@ -17,7 +17,7 @@ basic_settings:
       blacktags: [string,string,etc...,string] #yaml lists can also be on one line like this
 ```
 
-#### Location 2
+#### Location 2 \*NOT RECOMMENDED\* - Formatting Not Verified
 ```yaml
 advanced_settings:
   whitetags:
@@ -30,7 +30,7 @@ advanced_settings:
     - string
 ```
 
-#### Location 3
+#### Location 3 \*NOT RECOMMENDED\* - Formatting Not Verified
 ```yaml
 advanced_settings:
   whitetags:

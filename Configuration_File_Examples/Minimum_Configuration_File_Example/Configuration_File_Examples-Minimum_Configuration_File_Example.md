@@ -37,7 +37,6 @@ admin_settings:
     brand: emby
     url: http://localhost:8096
     auth_key: 0123456789abcdef0123456789abcdef
-    admin_id: fedcba9876543210fedcba9876543210
   users:
   - user_id: ff99ff99ff99ff99ff99ff99ff99ff99
     user_name: username99
