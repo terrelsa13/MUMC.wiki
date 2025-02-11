@@ -3,6 +3,8 @@
 - **filter_tags** use a reserved format to define specific [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown).
 - **filter_tags** can be used as a substitue to setting the [filter_statement](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown) variables.
 - **filter_tags** can be added to any combination of the three locations shown below.
+   - Only _Location 1_ verifies the **filter_tags** formatting is correct
+   - _Location 2_ and _Location 3_ do NOT verify the **filter_tags** formatting is correct
 
 #### Location 1 \*RECOMMENDED\* - Formatting Verified
 ```yaml
