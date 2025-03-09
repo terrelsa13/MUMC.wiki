@@ -3,10 +3,8 @@
 - **filter_tags** use a reserved format to define specific [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown).
 - **filter_tags** can be used as a substitue to setting the [filter_statement](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown) variables.
 - **filter_tags** can be added to any combination of the three locations shown below.
-   - Only _Location 1_ verifies the **filter_tags** formatting is correct
-   - _Location 2_ and _Location 3_ do NOT verify the **filter_tags** formatting is correct
 
-#### Location 1 \*RECOMMENDED\* - Formatting Verified
+#### Location 1 \*RECOMMENDED\*
 ```yaml
 basic_settings:
   filter_tags:
@@ -19,7 +17,7 @@ basic_settings:
       blacktags: [string,string,etc...,string] #yaml lists can also be on one line like this
 ```
 
-#### Location 2 \*NOT RECOMMENDED\* - Formatting Not Verified
+#### Location 2 \*NOT RECOMMENDED\*
 ```yaml
 advanced_settings:
   whitetags:
@@ -32,7 +30,7 @@ advanced_settings:
     - string
 ```
 
-#### Location 3 \*NOT RECOMMENDED\* - Formatting Not Verified
+#### Location 3 \*NOT RECOMMENDED\*
 ```yaml
 advanced_settings:
   whitetags:
@@ -55,7 +53,7 @@ advanced_settings:
     played:condition_days:count_equality:count
     ```
 
-- Example played **filter_tags**
+- Example of x4 played **filter_tags**
 
   ```yaml
   basic_settings:
@@ -77,7 +75,7 @@ advanced_settings:
     created:condition_days:count_equality:count:behavioral_control
     ```
 
-- Example created **filter_tags**
+- Example of x4 created **filter_tags**
 
   ```yaml
   basic_settings:
@@ -110,7 +108,7 @@ advanced_settings:
 
 - A **played behavioral_tag** contains the same information as a [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown); plus a `high_priority` variable to control if it has a higher or lower priority than favorites.
 
-- Example formatted for **played behavioral_tags**, looks like this:
+- Example of x2 **played behavioral_tags**, looks like this:
 
   ```yaml
   advanced_settings:
@@ -136,7 +134,7 @@ advanced_settings:
 
 - A **created behavioral_tag** contains the same information as a [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown); plus a `high_priority` variable to control if it has a higher or lower priority than favorites.
 
-- Example formatted for **created behavioral_tags**, looks like this:
+- Example of x2 **created behavioral_tags**, looks like this:
 
   ```yaml
   advanced_settings:

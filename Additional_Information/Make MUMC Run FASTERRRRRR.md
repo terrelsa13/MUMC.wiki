@@ -1,7 +1,7 @@
 ## Yes We Can Run Faster
 
 - As mentioned here: [DEBUG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-DEBUG)
-   - The more we print to the console the slower the script runs
+   - The more we print to the console the slower MUMC runs
    - MUMC will run faster and process all media types for each user in parallel if we "mute" the two noisiest console outputs.
       - `DEBUG`
       - `console_controls` for media_items
@@ -51,17 +51,17 @@ The next time MUMC is run you will notice two things.
 
 ## How Did These Configuration Settings Make MUMC Faster?
 
-Because we are not printing individual media_items to the console, behind the scenes MUMC will enable multiprocessing. This allows MUMC to filter for each media type (_i.e. movies, episodes, audio, and audiobooks_) in parallel for each user. The same happens in the post-processing stage of the script.
+Because we are not printing individual media_items to the console, behind the scenes MUMC will enable multiprocessing. This allows MUMC to filter for each media type (_i.e. movies, episodes, audio, and audiobooks_) in parallel for each user. The same happens in the post-processing stage of MUMC.
 
 ## Why Not Always Use Multiprocessing?
 
-When mulitprocessing is used, there is no easy way to control the order individual media items are printed to the console. There would be a seemingly random output of movies, episodes, audio, and audiobooks displayed. Becaue of this, certain critera must be met for MUMC to enable multiprocessing.
+When mulitprocessing is used, there is no easy way to control the order individual media items are printed to the console. There would be a seemingly random output of movies, episodes, audio, and audiobooks displayed. Because of this, certain critera must be met for MUMC to enable multiprocessing.
 
 ## But, More Information Is Better
 
 Not always. But, you do you.
 
-In this case less information is considered acceptable because the assumption is MUMC will be run during off-peak hours and the script is run periodically using something like cron in Linux.
+In this case less information is considered acceptable because the assumption is MUMC will be run during off-peak hours and MUMC is run periodically using something like cron in Linux.
 
 ## Don't Worry
 

@@ -1,7 +1,7 @@
 ## Trakt Imports
 * When importing played states from Trakt, the ```days since played``` shown in the console output will not show the correct value.
   - This is an issue with the ```last played date``` not being populated when played states are imported from Trakt to Emby/Jellyfin.
-  - The script is able to compensate for this using the [```_set_missing_last_played_date```](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-trakt_fix-set_missing_last_played_date) options.
+  - MUMC is able to compensate for this using the [```_set_missing_last_played_date```](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-trakt_fix-set_missing_last_played_date) options.
 
 ## Querying By Date Or Number Of Days Ago
 - I am unable to find API methods to query media_items the following way:

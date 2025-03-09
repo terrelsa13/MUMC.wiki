@@ -118,28 +118,33 @@
    sudo mkdir -p /opt/MUMC/config
    ```
    * Make changes where necessary if you are not using the path `/opt/MUMC/config` on the host machine.
-4. Give the current user permissions to the config directory using the following command:
+4. On the host machine create a blank logs directory using the following command:
+   ```bash
+   sudo mkdir -p /opt/MUMC/logs
+   ```
+   * Make changes where necessary if you are not using the path `/opt/MUMC/logs` on the host machine.
+5. Give the current user permissions to the config and logs directories using the following command:
    ```bash
    sudo chown -R $(id -un):$(id -gn) /opt/MUMC
    ```
-5. Create an empty config file using the following command:
+6. Create an empty config file using the following command:
    ```
    touch /opt/MUMC/config/mumc_config.yaml
    ```
-6. Create an empty DEBUG file using the following command:
+7. Create an empty DEBUG file using the following command:
    ```
    touch /opt/MUMC/config/mumc_DEBUG.log
    ```
-7. Create an empty CRON OUTPUT file using the following command:
+8. Create an empty CRON OUTPUT file using the following command:
    ```
    touch /opt/MUMC/config/mumc_CRON_OUTPUT.log
    ```
 
-8. Add current user to docker group using the following command:
+9. Add current user to docker group using the following command:
    ```bash
    sudo usermod -aG docker $USER
    ```
-9. Restart Docker to allow the current user to execute Docker commands:
+10. Restart Docker to allow the current user to execute Docker commands:
    ```bash
    sudo systemctl restart docker
    ```
@@ -175,6 +180,7 @@
                CMDLINE_ARGS: "" # command line options [optional]
             volumes:
                - "/opt/MUMC/config:/usr/src/app/config"
+               - "/opt/MUMC/logs:/usr/src/app/logs"
       ```
       * [List of timezone identifiers](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
       * [Command line arguments](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options).
@@ -192,7 +198,7 @@
       * `CMDLINE_ARGS` - command line options [optional]
          * [Command line arguments](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options).
 
-10. Start the container.
+11. Start the container.
 
       **Portainer:**
       * Select the "Deploy the stack" button.

@@ -7,7 +7,7 @@ admin_settings:
   behavior:
     matching: string
 ```
-* Decide how the script will be ```matching``` media items to libraries
+* Decide how MUMC will be ```matching``` media items to libraries
   * **byId** - Media items will be matched to libraries using _LibraryIds_
   * **byPath** - Media items will be matched to libraries using _Paths_
   * **byNetworkPath** - Media items will be matched to libraries using _NetworkPaths_

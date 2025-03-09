@@ -10,8 +10,8 @@ advanced_settings:
         show: boolean
 ```
 * Suppress or ```show``` the different **console summary media_type** outputs.
-* Anytime something is printed to the **console** the script has to wait for the print to finish.
-* The more being printed to **console**, the _slower_ the script will run.
+* Anytime something is printed to the **console** MUMC has to wait for the print to finish.
+* The more being printed to **console**, the _slower_ MUMC will run.
   * The categories with the most data printing to **console** are:
     * **advanced_settings > console_control > media_type > keep**
     * **advanced_settings > console_control > media_type > delete**

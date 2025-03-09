@@ -15,7 +15,7 @@ advanced_settings:
 ## Notes
 
 - If **minimum_episodes** is greater than zero and less than **minimum_played_episodes**; **minimum_episodes** will be adjusted to equal **minimum_played_episodes**.
-  - It is not possible to have less combined played and unplayed episodes compared to played episodes.
+  - This is because it is not possible to have less combined played and unplayed episodes compared to played episodes.
 
 ## Definitions
 
@@ -33,7 +33,7 @@ advanced_settings:
 
 ### ```minimum_episodes```
 * Setting ```minimum_episodes=0``` disables this feature
-* Setting ```minimum_episodes```=# (between 1 and 730500) will delete episodes meeting the criteria for deletion:
+* Setting ```minimum_episodes```=# (1 and 730500) will delete episodes meeting the criteria for deletion:
    - Unless the number of remaining episodes is less than ```minimum_episodes```=#
    - When this happens one or more of the episodes are removed from the deletion list until the number of remaining episodes is equal to ```minimum_episodes```=#
       - The season number and episode number are used to determine which episodes on the deletion list are removed first (aka kept):
@@ -43,7 +43,7 @@ advanced_settings:
 
 ### minimum_played_episodes
 * Setting ```minimum_played_episodes=0``` disables this feature
-* Setting ```minimum_played_episodes```=# (between 1 and 730500) will delete watched episodes meeting the criteria for deletion:
+* Setting ```minimum_played_episodes```=# (1 and 730500) will delete watched episodes meeting the criteria for deletion:
    - Unless the number of remaining episodes is less than ```minimum_played_episodes```=#
    - When this happens one or more of the episodes are removed from the deletion list until the number of remaining episodes is equal to ```minimum_played_episodes```=#
       - The season number and episode number are used to determine which episodes on the deletion list are removed first (aka kept):

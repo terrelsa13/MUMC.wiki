@@ -6,7 +6,7 @@
 admin_settings:
   output_controls: dictionary
 ```
-* Control how script handles outputs.
+* Control how MUMC handles outputs.
 
 -------------
 * __Children__:

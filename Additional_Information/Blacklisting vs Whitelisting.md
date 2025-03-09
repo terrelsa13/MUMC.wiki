@@ -11,9 +11,11 @@ admin_settings:
 
 ### Choose Blacklist During The Setup When
 - In general, you want to select libraries MUMC should delete ```media_items``` from.
+  - This can be changed with [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and/or [behavioral_tags](https://github.com/terrelsa13/MUMC/wiki/Filter-Tags-And-Behavioral-Tags#Behavioral-Tags)
 
 ### Choose Whitelist During The Setup When
-- In general, you want to select libraries the script should not delete ```media_items``` from.
+- In general, you want to select libraries MUMC should not delete ```media_items``` from.
+  - This can be changed with [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and/or [behavioral_tags](https://github.com/terrelsa13/MUMC/wiki/Filter-Tags-And-Behavioral-Tags#Behavioral-Tags)
 
 ## Whitelisting Examples; Assume x4 Libraries
 - Examples of how libraries are organized when **whitelisting** is chosen during setup:
