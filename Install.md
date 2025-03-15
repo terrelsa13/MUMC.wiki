@@ -150,16 +150,16 @@
    ```
    OR... reboot the host machine.
 
-   **Image tags:**
-      * `ghcr.io/terrelsa13/mumc:latest` - The latest stable release. 
-      * `ghcr.io/terrelsa13/mumc:MUMC-Latest` - The latest stable release. 
-      * `ghcr.io/terrelsa13/mumc:v#.#.#` - A specific stable release. 
-      * `ghcr.io/terrelsa13/mumc:MUMC_beta` - The latest beta release.
-      * `ghcr.io/terrelsa13/mumc:v#.#.#-beta` - A specific beta release.
+**Image tags:**
+   * `ghcr.io/terrelsa13/mumc:latest` - The latest stable release. 
+   * `ghcr.io/terrelsa13/mumc:MUMC-Latest` - The latest stable release. 
+   * `ghcr.io/terrelsa13/mumc:v#.#.#` - A specific stable release. 
+   * `ghcr.io/terrelsa13/mumc:MUMC_beta` - The latest beta release.
+   * `ghcr.io/terrelsa13/mumc:v#.#.#-beta` - A specific beta release.
       
-         ##### Docker install instructions do not apply to `v5.7.3` and earlier.
-         ##### (INFORMATION ONLY: The earliest stable tagged release version is: `v5.3.3`)
-         ##### (INFORMATION ONLY: The earliest beta tagged release version is: `v5.3.16`)
+   ##### Docker install instructions do not apply to `v5.7.3` and earlier.
+   ##### (INFORMATION ONLY: The earliest stable tagged release version is: `v5.3.3`)
+   ##### (INFORMATION ONLY: The earliest beta tagged release version is: `v5.3.16`)
 
    **Portainer:**
       * Open your portainer instance and navigate to:
@@ -168,7 +168,7 @@
       * In the "name" textbox enter: ```mumc```
       * In the "Web editor" textbox copy/paste the docker compose commands below.
 
-      ```yaml
+   ```yaml
       version: "3.9"
       services:
          mumc:
@@ -181,22 +181,22 @@
             volumes:
                - "/opt/MUMC/config:/usr/src/app/config"
                - "/opt/MUMC/logs:/usr/src/app/logs"
-      ```
-      * [List of timezone identifiers](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
-      * [Command line arguments](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options).
+   ```
+   * [List of timezone identifiers](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+   * [Command line arguments](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options).
 
    **Docker CLI:**
       * Open a terminal window.
       * Copy/Paste the docker command below (single line).
 
-      ```
-      docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e=CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:latest
-      ```
+   ```bash
+   docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e TZ=America/New_York -e=CMDLINE_ARGS "" ghcr.io/terrelsa13/mumc:latest
+   ```
 
-      * `TZ` - Change to your timezone [required]
-         * [List of timezone identifiers](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
-      * `CMDLINE_ARGS` - command line options [optional]
-         * [Command line arguments](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options).
+   * `TZ` - Change to your timezone [required]
+      * [List of timezone identifiers](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+   * `CMDLINE_ARGS` - command line options [optional]
+      * [Command line arguments](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options).
 
 11. Start the container.
 
