@@ -4,7 +4,7 @@
 |`-brand`, `-server_brand` | `BRAND`, `SERVER_BRAND` | `string` | Specify server brand| [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-brand)|
 |`-url `, `-server_url ` | `URL `, `SERVER_URL ` | `string` | Specify server IP address or FQDN | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)|
 |`-port `, `-server_port ` | `PORT `, `SERVER_PORT ` | `integer` | Specify server port | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)|
-|`base `, `-server_base_url ` | `BASE `, `SERVER_BASE_URL ` | `string` | Specify server base name | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)|
+|`-base `, `-server_base_url ` | `BASE `, `SERVER_BASE_URL ` | `string` | Specify server base name | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)|
 |`-username `,`-admin_username ` | `USERNAME `, `ADMIN_USERNAME ` | `string` | Specify admin user's username|-|
 |`-password `,`-admin_password ` | `PASSWORD `, `ADMIN_PASSWORD ` | `string` | Specify admin user's password|-|
 |`-authkey `,`-server_auth_key ` | `AUTHKEY `, `SERVER_AUTH_KEY ` | `string` | Specify a server authentication key (i.e. API key); if specified `-admin_username` and `-admin_password` are ignored|[link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-auth_key)|
@@ -27,6 +27,7 @@
 |`-c `, `-config ` | `C `, `CONFIG ` | `string` | Specify alternate *.yaml configuration file | -|
 |`-d`, `-container` | `D`, `CONTAINER` | - | MUMC is running in a docker container | -|
 |`-u`, `-config-updater` | `U`, `CONFIG_UPDATER` | - | Modify configuration by adding/removing users or adding/removing libraries | -|
+|- | `TZ` | `string` | Specify a timezone | [link](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)|
 |`-h`, `-help` | - | - | Show this help menu; will override all other options | -|
 
 ## Command Line Usage
@@ -35,7 +36,7 @@
 ```
 ## Docker Environmental Variable Usage
 ```bash
-docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e ENV [arg] -e ENV [arg] -e etc [etc]..
+docker run -d --name mumc --restart=on-failure:1 -v /opt/MUMC/config:/usr/src/app/config -e ENV=[arg] -e ENV=[arg] -e etc=[etc]..
 ```
 ## Docker Compose Environmental Variable Usage
 ```yaml
