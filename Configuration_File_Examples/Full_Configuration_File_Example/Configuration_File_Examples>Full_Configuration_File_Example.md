@@ -52,21 +52,17 @@ basic_settings:
         behavioral_control: true
   filter_tags:
     movie:
-      whitetags:
-      - played:21:<=:1
-      blacktags: [created:9998:<:8:true]
+      whitetags: []
+      blacktags: []
     episode:
-      whitetags: [played:22:<:2]
-      blacktags:
-      - created:9997:<:7:false
+      whitetags: []
+      blacktags: []
     audio:
-      whitetags:
-      - played:23:<:3
-      blacktags: [created:9996:<:6:false]
+      whitetags: []
+      blacktags: []
     audiobook:
-      whitetags: [played:24:<:4]
-      blacktags:
-      - created:9995:<:5:true
+      whitetags: []
+      blacktags: []
 advanced_settings:
   filter_statements:
     movie:
@@ -267,90 +263,49 @@ advanced_settings:
         dynamic_behavior: false
   behavioral_tags:
     movie:
-      played:21:<=:1:
-        action: delete
-        user_conditional: all
-        played_conditional: ignore
-        action_control: 0
-        dynamic_behavior: false
-      created:9998:<:8:true:
-        action: keep
-        user_conditional: all
-        played_conditional: ignore
-        action_control: 0
-        dynamic_behavior: false
+      #null:-1:>=:1
+        #action: delete
+        #user_conditional: all
+        #played_conditional: ignore
+        #action_control: 0
+        #dynamic_behavior: false
+        #high_priority: false
     episode:
-      played:22:<:2:
-        action: delete
-        user_conditional: all
-        played_conditional: ignore
-        action_control: 0
-        dynamic_behavior: false
-      created:9997:<:7:false:
-        action: keep
-        user_conditional: all
-        played_conditional: ignore
-        action_control: 0
-        dynamic_behavior: false
+      #null:-1:>=:1
+        #action: delete
+        #user_conditional: all
+        #played_conditional: ignore
+        #action_control: 0
+        #dynamic_behavior: false
+        #high_priority: false
     audio:
-      played:23:<:3:
-        action: delete
-        user_conditional: all
-        played_conditional: ignore
-        action_control: 0
-        dynamic_behavior: false
-      created:9996:<:6:false:
-        action: keep
-        user_conditional: all
-        played_conditional: ignore
-        action_control: 0
-        dynamic_behavior: false
+      #null:-1:>=:1
+        #action: delete
+        #user_conditional: all
+        #played_conditional: ignore
+        #action_control: 0
+        #dynamic_behavior: false
+        #high_priority: false
     audiobook:
-      played:24:<:4:
-        action: delete
-        user_conditional: all
-        played_conditional: ignore
-        action_control: 0
-        dynamic_behavior: false
-      created:9995:<:5:true:
-        action: keep
-        user_conditional: all
-        played_conditional: ignore
-        action_control: 0
-        dynamic_behavior: false
+      #null:-1:>=:1
+        #action: delete
+        #user_conditional: all
+        #played_conditional: ignore
+        #action_control: 0
+        #dynamic_behavior: false
+        #high_priority: false
   whitetags:
-    global: [global,whitetags,go here]
-    movie:
-    - movie
-    - specific
-    - whitetags
-    - go here
-    episode: [series,season,episode,specific,whitetags,go here]
-    audio:
-    - audio
-    - specific
-    - whitetags
-    - go here
-    audiobook: [audiobook,specific,whitetags,go here]
+    global: []
+    movie: []
+    episode: []
+    audio: []
+    audiobook: []
   blacktags:
-    global:
-    - global
-    - blacktags
-    - go here
-    movie: [movie,specific,blacktags,go here]
-    episode:
-    - series
-    - season
-    - episode
-    - specific
-    - blacktags
-    - go here
-    audio: [audio,specific,blacktags,go here]
-    audiobook:
-    - audiobook
-    - specific
-    - blacktags
-    - go here
+    global: []
+    movie: []
+    episode: []
+    audio: []
+    audiobook: []
   delete_empty_folders:
     episode:
       season: false
@@ -557,81 +512,47 @@ advanced_settings:
   REMOVE_FILES: false
 admin_settings:
   server:
-    brand: emby
-    url: http://localhost:8096
-    auth_key: 0123456789abcdef0123456789abcdef
-    admin_id: fedcba9876543210fedcba9876543210
+    brand: null
+    url: null
+    auth_key: null
+    admin_id: null
   behavior:
-    list: blacklist
     matching: byId
+    list: blacklist
     users:
       monitor_disabled: true
-  users:
-  - user_id: ff99ff99ff99ff99ff99ff99ff99ff99
-    user_name: username99
-    whitelist:
-    - lib_id: 00aa00aa00aa00aa00aa00aa00aa00aa
-      collection_type: media_type00
-      path: /path/to/media_type00
-      network_path: smb://localhost/media_type00
-      subfolder_id: 'aa00aa00'
-      lib_enabled: true
-    - lib_id: 01ab01ab01ab01ab01ab01ab01ab01ab
-      collection_type: media_type01
-      path: /path/to/media_type01
-      network_path: smb://localhost/media_type01
-      subfolder_id: 'ab01ab01'
-      lib_enabled: true
-    blacklist:
-    - lib_id: 02ab02ab02ab02ab02ab02ab02ab02ab
-      collection_type: media_type02
-      path: /path/to/media_type02
-      network_path: smb://localhost/media_type02
-      subfolder_id: 'ab02ab02'
-      lib_enabled: true
-    - lib_id: 03ac03ac03ac03ac03ac03ac03ac03ac
-      collection_type: media_type03
-      path: /path/to/media_type03
-      network_path: smb://localhost/media_type03
-      subfolder_id: 'ac03ac03'
-      lib_enabled: true
-  - user_id: ee88ee88ee88ee88ee88ee88ee88ee88
-    user_name: username88
-    whitelist:
-    - lib_id: 00aa00aa00aa00aa00aa00aa00aa00aa
-      collection_type: media_type00
-      path: /path/to/media_type00
-      network_path: smb://localhost/media_type00
-      subfolder_id: 'aa00aa00'
-      lib_enabled: true
-    blacklist:
-    - lib_id: 01ab01ab01ab01ab01ab01ab01ab01ab
-      collection_type: media_type01
-      path: /path/to/media_type01
-      network_path: smb://localhost/media_type01
-      subfolder_id: 'ab01ab01'
-      lib_enabled: true
-    - lib_id: 02ab02ab02ab02ab02ab02ab02ab02ab
-      collection_type: media_type02
-      path: /path/to/media_type02
-      network_path: smb://localhost/media_type02
-      subfolder_id: 'ab02ab02'
-      lib_enabled: true
+  users: []
+  #- user_id: null
+    #user_name: null
+    #whitelist:
+    #- lib_id: null
+      #collection_type: null
+      #path: null
+      #network_path: null
+      #subfolder_id: null
+      #lib_enabled: true
+    #blacklist:
+    #- lib_id: null
+      #collection_type: null
+      #path: null
+      #network_path: null
+      #subfolder_id: null
+      #lib_enabled: true
   media_managers:
     radarr:
       enabled: true
-      url: http://localhost:7878
-      api_key: abc87def78787878abc87def78787878
+      url: null
+      api_key: null
     sonarr:
       enabled: true
-      url: http://localhost:8989
-      api_key: abc98def89898989abc98def89898989
+      url: null
+      api_key: null
   api_controls:
     attempts: 4
     item_limit: 25
   cache:
     size: 32
-    fallback_behavior: LRU
+    fallback_behavior: 'LRU'
     minimum_age: 200
   output_controls:
     character_limit:
