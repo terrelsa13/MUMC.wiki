@@ -186,7 +186,11 @@
                PORT: 8096 #if no port; comment out this env
                BASE: '' #emby/jellyfin server url base name
                USERNAME: 'admin_username'
-               PASSWORD: 'admin_pa$$word123'
+               PASSWORD: 'admin_pa$$word123' #can be removed after configuratoin file is created
+               ############################################
+               #AUTHKEY: '0123456789ABCDEFFEDCBA9876543210' #USERNAME and PASSWORD ignored if used
+               #This is not an API created in the GUI
+               ############################################
                LIST_BEHAVIOR: 'blacklist' #or 'whitelist'
                MATCHING_BEHAVIOR: 'byId' #or 'byPath' or 'byNetworkPath'
                BLACKTAGS: 'blacktag1','blacktag 2','blacktag_3','blacktag-4' #if no blacktags use ''
@@ -195,11 +199,11 @@
                USER_LIBRARY_SELECTION: 0 #or 1 or 2
                RADARR_URL: 'http://localhost' #or 'https://example.domain.com' or ip address
                RADARR_PORT: 7878 #if no port; comment out this env
-               RADARR_BASE_URL: '' #radarr server url base name
+               RADARR_BASE_URL: '' #radarr server url
                RADARR_API_KEY: 'abcdef01234567899876543210fedcba'
                SONARR_URL: 'http://localhost' #or 'https://example.domain.com' or ip address
                SONARR_PORT: 8989 #if no port; comment out this env
-               SONARR_BASE_URL: '' #sonarr server url base name
+               SONARR_BASE_URL: '' #sonarr server url
                SONARR_API_KEY: '9786543210fedcbaabcdef0123456789'
    ```
 
@@ -209,7 +213,7 @@
 
    **Docker CLI:**
    * Open a terminal window.
-   * Copy/Paste the docker command below.
+   * Copy/Paste the docker command below may cause MUMC to run more slowly.
       * Modify the environmental variables as needed
 
    ```bash
