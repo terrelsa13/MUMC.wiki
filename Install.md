@@ -3,6 +3,7 @@
 # Linux
 - It is assumed your user has ability to execute commands using ```sudo```.
   - If not, your system administrator will need to perform the install.
+
 ### Check Python Version:
 1. Python3.10 is the minimum required version
    1. A more recently released version will also work until their are breaking changes in the Python package
@@ -14,9 +15,34 @@
    * You may need to try the above command with ```python3.10 -V```, ```python3.11 -V```, etc... depending on the version of Python already installed
 4. The output should look something like this: ```python3.10.0```
 5. If your Python3 version is >= ```Python 3.10.0``` jump to the [Check Python3-pip Version](https://github.com/terrelsa13/MUMC/wiki/Install#check-python3-pip-version) section
+
 ### Install Alternate Python Version:
-1. There are numerous pages online, [like this one](https://askaholic.io/installing-python-from-source/), showing how to install python3.10 or later as an ```altinstall```
-   * Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install additional Python versions as alternate installs
+1. Change to the `/usr/src/` directory:
+   ```bash
+   cd /usr/src/
+   ```
+2. Download Python3.10:
+   ```bash
+   sudo wget https://www.python.org/ftp/python/3.10.0/Python-3.10.0.tgz
+   ```
+3. Extract the downloaded package:
+   ```bash
+   sudo tar xzf Python-3.10.0.tgz
+   ```
+4. Change to the newly extracted `Python3.10` package directory:
+   ```bash
+   cd /usr/src/Python3.10
+   ```
+5. Compile `Python3.10` from the source files:
+   ```bash
+   sudo ./configure --enable-optimizations --with-lto
+   ```
+6. Install `Python3.10` as an alternate Python version; without overwritting the default Python version:
+   ```bash
+   sudo make -j altinstall
+   ```
+   * Unless you know what you are doing, do **NOT** overwrite the default Python version installed on your OS; install additional Python versions using `altinstall`
+
 ### Check Python3-pip Version:
 1. In a terminal window type the following command:
    ```bash
@@ -24,8 +50,10 @@
    ```
 2. The output should look something like this: ```pip #.#.# etc... (Python3.10)```; make sure the python version at the end is >= ```Python3.10```
 3. If pip3 is installed jump to the [Install Git](https://github.com/terrelsa13/MUMC/wiki/Install#install-git) section
+
 ### Install Python3-pip
 1. There are numerous pages online, [like this one](https://linuxconfig.org/install-pip-on-linux) and [this one](https://pip.pypa.io/en/stable/installation/), showing how to install pip
+
 ### Install git
 * You can also select your OS and follow ```git```'s installation [instructions](https://git-scm.com/downloads).
 * Or perform the step below
@@ -33,6 +61,7 @@
       ```bash
       sudo apt update && sudo apt install git -y
       ```
+
 ### Clone MUMC Repo
 * The example will install **MUMC** to the ```/opt/MUMC``` directory.
    * **MUMC** may be installed to a different directory if desired.
@@ -45,6 +74,7 @@
    ```bash
    sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
    ```
+
 ### Installing MUMC Dependencies
 1. MUMC requires the following Python3 packages:
    * ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log``` [issue#86](https://github.com/terrelsa13/MUMC/issues/86)
@@ -56,11 +86,11 @@
    ```bash
    cd /opt/MUMC && pip3 install -r requirements.txt
    ```
+
 #### Alternate: Installed MUMC Dependencies Globallly
 1. In a terminal window type the following commands: 
    ```bash
-   cd /opt/MUMC
-   apt install python3-dateutil python3-six python3-emoji python3-PyYAML
+   cd /opt/MUMC && apt install python3-dateutil python3-six python3-emoji python3-PyYAML
    ```
 
 
@@ -69,6 +99,7 @@
 ##
 ##
 # Windows
+
 ### Install Latest Python Version:
 1. Python3.10 is the minimum version
    1. A more recently released version will also work until their are breaking changes in the Python package
@@ -79,8 +110,10 @@
    * On Windows10 the install path is: ```C:\Users\[your_user_name]\AppData\Local\Programs\Python\Python3.x```
 5. Select 'Install Now'
 6. Step through any remaining steps until the install is complete.
+
 ### Install git
 1. Select your OS and follow the [instructions](https://git-scm.com/downloads) for installing ```git``` on Windows.
+
 ### Clone MUMC Repo
 1. Navigate to ```C:\Users```
 2. Hold shift and right click the folder with your username.
@@ -91,6 +124,7 @@
    ```
 5. Once the clone is completed, navigate to ```C:\Users\[your_user_name]\MUMC```
    * ([your_user_name] is the username you are logged in as.)
+
 ### Installing MUMC Dependencies
 1. MUMC requires the following Python3 packages:
    * ```emoji``` - Used to remove emojis from text printed to the ```mumc_debug.log``` [issue#86](https://github.com/terrelsa13/MUMC/issues/86)
@@ -108,6 +142,7 @@
 ##
 ##
 # Docker
+
 #### Docker Engine + Portainer is the recommended way to run MUMC
 1. Install either Docker Engine or Docker Desktop on your host machine.
    1. [Install Docker Engine](https://docs.docker.com/engine/install/) on your host machine.
