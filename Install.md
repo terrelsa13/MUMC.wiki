@@ -54,6 +54,12 @@
 ### Install Python3-pip
 1. There are numerous pages online, [like this one](https://linuxconfig.org/install-pip-on-linux) and [this one](https://pip.pypa.io/en/stable/installation/), showing how to install pip
 
+### Upgrade pip
+
+```bash
+/usr/local/bin/python3.10 -m pip install --upgrade pip
+```
+
 ### Install git
 * You can also select your OS and follow ```git```'s installation [instructions](https://git-scm.com/downloads).
 * Or perform the step below

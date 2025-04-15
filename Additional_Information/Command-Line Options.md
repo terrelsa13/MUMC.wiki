@@ -1,12 +1,12 @@
 ## Command Line Options and Docker Environmental Variables
 |Command Line Options|Environmental Variables|Argument|Description|Relavent Configuration Variable|
 |--------------------|-----------------------|--------|-----------|-------------------------------|
-|`-brand`, `-server_brand` | `BRAND`, `SERVER_BRAND` | `string` | Specify server brand| [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-brand)|
+|`-brand`, `-server_brand` | `BRAND`, `SERVER_BRAND` | `string` | Specify server brand | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-brand)|
 |`-url`, `-server_url ` | `URL`, `SERVER_URL ` | `string` | Specify server IP address or FQDN | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)|
 |`-port`, `-server_port ` | `PORT`, `SERVER_PORT ` | `integer` | Specify server port | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)|
 |`-base`, `-server_base_url ` | `BASE`, `SERVER_BASE_URL ` | `string` | Specify server base name | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)|
-|`-username`,`-admin_username ` | `USERNAME`, `ADMIN_USERNAME ` | `string` | Specify admin user's username|-|
-|`-password`,`-admin_password ` | `PASSWORD`, `ADMIN_PASSWORD ` | `string` | Specify admin user's password|-|
+|`-username`,`-admin_username ` | `USERNAME`, `ADMIN_USERNAME ` | `string` | Specify admin user's username| - |
+|`-password`,`-admin_password ` | `PASSWORD`, `ADMIN_PASSWORD ` | `string` | Specify admin user's password| - |
 |`-authkey`,`-server_auth_key ` | `AUTHKEY`, `SERVER_AUTH_KEY ` | `string` | Specify a server authentication key (i.e. API key); if specified `-admin_username` and `-admin_password` are ignored|[link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-auth_key)|
 |`-adminid`, `-server_admin_id ` | `ADMINID`, `SERVER_ADMIN_ID ` | `string` | Specify the admin user's identification number | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-admin_id)|
 |`-lstbeh`, `-list_behavior ` | `LSTBEH`, `LIST_BEHAVIOR ` | `string` | Specify blacklist or whitelist behavior when choosing libraries | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-behavior-list)|
@@ -26,7 +26,7 @@
 |`-a`, `-attrs`, `-attributes` | `A`, `ATTRS`, `ATTRIBUTES` | - | Show console attribute test output; will override all other options | -|
 |`-c`, `-config ` | `C`, `CONFIG ` | `string` | Specify alternate *.yaml configuration file | -|
 |`-d`, `-container` | `D`, `CONTAINER` | - | MUMC is running in a docker container | -|
-|`-u`, `-config-updater` | `U`, `CONFIG_UPDATER` | - | Modify configuration by adding/removing users or adding/removing libraries | -|
+|`-u`, `-config_updater` | `U`, `CONFIG_UPDATER` | - | Modify configuration by adding/removing users or adding/removing libraries | -|
 |- | `TZ` | `string` | Specify a timezone | [link](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)|
 |`-h`, `-help` | - | - | Show this help menu; will override all other options | -|
 
