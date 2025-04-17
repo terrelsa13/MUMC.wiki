@@ -10,5 +10,5 @@
 ```/opt/MUMC/mumc_DEBUG.log``` only exists when [DEBUG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-DEBUG) is enabled. Each time MUMC is run in [DEBUG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-DEBUG) the previous version of ```/opt/MUMC/mumc_DEBUG.log``` is deleted and a new one is made in its place.
 ## requirements.txt
 ```/opt/MUMC/requirements.txt``` is a file used to make installing Python dependencies easier for you; the end user.
-## Docker
+## Docker/
 ```/opt/MUMC/docker/``` is a directory with the ```Dockerfile``` and Docker ```requirements.txt```.

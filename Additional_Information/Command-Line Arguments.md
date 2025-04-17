@@ -27,7 +27,7 @@
 |`-a`, `-attrs`, `-attributes` | `A`, `ATTRS`, `ATTRIBUTES` | - | Show console attribute test output; will override all other options, except `-h` | - | -|
 |`-c`, `-config ` | `C`, `CONFIG ` | `string` | Specify alternate *.yaml configuration file | `'/path/to/your/mumc_config.yaml'`, `'c:\path\to\your\mumc_config.yaml'` | -|
 |`-d`, `-container` | `D`, `CONTAINER` | - | MUMC is running in a docker container | - | -|
-|`-u`, `-config_updater` | `U`, `CONFIG_UPDATER` | - | Modify configuration by editing users and their libraries; will override all other options, except `-h` and `-a` | - | -|
+|`-u`, `-config_updater` | `U`, `CONFIG_UPDATER` | - | Modify configuration by editing users and their libraries; will override all other options, except `-h` and `-a` | - | [link](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder)|
 |- | `TZ` | `string` | Specify a timezone | - | [link](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)|
 |`-h`, `-help`, `-?` | - | - | Show this help menu; will override all other options | - | -|
 
