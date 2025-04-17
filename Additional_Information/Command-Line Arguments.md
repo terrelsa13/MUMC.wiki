@@ -1,7 +1,7 @@
 ## Command Line Arguments and Docker Environmental Variables
 
 |Command Line Arguments|Environmental Variables|Data Type|Description|Example Values|Configuration Tree|
-|--------------------|-----------------------|--------|-----------|-|-------------------------------|
+|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|
 |`-brand`, `-server_brand` | `BRAND`, `SERVER_BRAND` | `string` | Specify server brand | `'emby'`, `'jellyfin'` | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-brand)|
 |`-url`, `-server_url ` | `URL`, `SERVER_URL ` | `string` | Specify server IP address or FQDN | `'http://192.168.1.234'`, `'https://server0.example.com'` | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)|
 |`-port`, `-server_port ` | `PORT`, `SERVER_PORT ` | `integer` | Specify server port | `8096` | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)|
