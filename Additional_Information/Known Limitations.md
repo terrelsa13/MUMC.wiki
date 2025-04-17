@@ -36,6 +36,7 @@
            - The sub-folder Id is 97531975
       - The expectation is all children return the same parent library sub-folder Id; similar to the "regular" library Id
       - Until this is fixed in Emby, MUMC will continue to use library Ids
+      - Per-subfolder blacklisting/whitelisting can still be achieved by using `byPath` or `byNetworkPath` as the [library matching behavior](https://github.com/terrelsa13/MUMC/wiki/Library-Matching-byId-vs-byPath-vs-byNetworkPath)
 
 ## Jellyfin Library Sub-Folder Limitations
 - Both Emby and Jellyfin allow multiple libraries
@@ -44,9 +45,11 @@
 - Emby allows assigning individual users access to individual sub-folders within libraries.
    - **Jellyfin does NOT allow assigning individual users access to individual sub-folders within libraries.**
 
-When setting up and editing the `mumc_config.yaml`, there are [3 options](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder#description) for how users and libraries will be selected. When option `0 - Select users and libraries` or option `2 - Select libraries only` are chosen for a Jellyfin server, MUMC automatically links sub-folders within the same library together. (i.e. Selecting one sub-folder will select all sub-folders with the same library Id.)
+When setting up and editing the `mumc_config.yaml`, there are [4 options](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder#description) for how users and libraries will be selected. When option `0 - Select users and libraries` or option `2 - Select libraries only` are chosen for a Jellyfin server, MUMC automatically links sub-folders within the same library together. (i.e. Selecting one sub-folder will select all sub-folders with the same library Id.)
 
 For Jellyfin, if the `mumc_config.yaml` is manually modified to have sub-folders from the same library, split across `blacklist` and `whitelist` user library sections; media_items from both sub-folders will be treated as `blacklisted` and `whitelisted`. As mentioned, this should not happen unless the `mumc_config.yaml` is manually modified.
+
+Per-subfolder blacklisting/whitelisting can still be achieved by using `byPath` or `byNetworkPath` as the [library matching behavior](https://github.com/terrelsa13/MUMC/wiki/Library-Matching-byId-vs-byPath-vs-byNetworkPath)
 
 [Issue #105](https://github.com/terrelsa13/MUMC/issues/105#issuecomment-2058033007)
 

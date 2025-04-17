@@ -227,17 +227,17 @@
                PORT: 8096 #if no port; comment out this env
                BASE: '' #emby/jellyfin server url base name
                USERNAME: 'admin_username'
-               PASSWORD: 'admin_pa$$word123' #can be removed after configuratoin file is created
+               PASSWORD: 'admin_pa$$word123' #can be removed after configuration file is created
                ############################################
                #AUTHKEY: '0123456789ABCDEFFEDCBA9876543210' #USERNAME and PASSWORD ignored if used
-               #This is not an API created in the GUI
+               #Hint - API keys created in the GUI cannot delete media
                ############################################
                LIST_BEHAVIOR: 'blacklist' #or 'whitelist'
                MATCHING_BEHAVIOR: 'byId' #or 'byPath' or 'byNetworkPath'
                BLACKTAGS: 'blacktag1','blacktag 2','blacktag_3','blacktag-4' #if no blacktags use ''
                WHITETAGS: 'whitetag1','whitetag 2','whitetag_3','whitetag-4' #if no whitetags use ''
                MONITOR_DISABLED_USERS: true #or false
-               USER_LIBRARY_SELECTION: 0 #or 1 or 2
+               USER_LIBRARY_SELECTION: 3 #or 1 or 2 or 3
                RADARR_URL: 'http://localhost' #or 'https://example.domain.com' or ip address
                RADARR_PORT: 7878 #if no port; comment out this env
                RADARR_BASE_URL: '' #radarr server url
@@ -248,7 +248,7 @@
                SONARR_API_KEY: '9786543210fedcbaabcdef0123456789'
    ```
 
-   * `environment:` - [Environmental Variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options)
+   * `environment:` - [Environmental Variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments)
       * `TZ:` - Change to your timezone [required]
       * `All others` [optional]
 
@@ -272,7 +272,7 @@
    -e BLACKTAGS='blacktag1','blacktag 2','blacktag_3','blacktag-4' \
    -e WHITETAGS='whitetag1','whitetag 2','whitetag_3','whitetag-4' \
    -e MONITOR_DISABLED_USERS=true \
-   -e USER_LIBRARY_SELECTION=0 \
+   -e USER_LIBRARY_SELECTION=3 \
    -e RADARR_URL='http://localhost' \
    -e RADARR_PORT=7878 \
    -e RADARR_BASE_URL='' \
@@ -283,7 +283,7 @@
    -e SONARR_API_KEY='9786543210fedcbaabcdef0123456789'
    ```
 
-   * `-e:` - [Environmental Variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Options)
+   * `-e:` - [Environmental Variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments)
       * `TZ:` - Change to your timezone [required]
       * `All others` [optional]
 
