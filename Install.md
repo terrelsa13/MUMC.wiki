@@ -237,7 +237,7 @@
                BLACKTAGS: 'blacktag1','blacktag 2','blacktag_3','blacktag-4' #if no blacktags use ''
                WHITETAGS: 'whitetag1','whitetag 2','whitetag_3','whitetag-4' #if no whitetags use ''
                MONITOR_DISABLED_USERS: true #or false
-               USER_LIBRARY_SELECTION: 3 #or 1 or 2 or 3
+               USER_LIBRARY_SELECTION: 3 #or 0 or 1 or 2
                RADARR_URL: 'http://localhost' #or 'https://example.domain.com' or ip address
                RADARR_PORT: 7878 #if no port; comment out this env
                RADARR_BASE_URL: '' #radarr server url
