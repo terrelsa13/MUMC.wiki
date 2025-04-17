@@ -1,4 +1,5 @@
 ## Command Line Arguments and Docker Environmental Variables
+
 |Command Line Arguments|Environmental Variables|Data Type|Description|Example Values|Configuration Tree|
 |--------------------|-----------------------|--------|-----------|-|-------------------------------|
 |`-brand`, `-server_brand` | `BRAND`, `SERVER_BRAND` | `string` | Specify server brand | `'emby'`, `'jellyfin'` | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-brand)|
