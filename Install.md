@@ -211,41 +211,41 @@
       * Modify the environmental variables as needed
 
    ```yaml
-      version: "3.9"
-      services:
-         mumc:
-            container_name: mumc
-            restart: on-failure:1
-            image: ghcr.io/terrelsa13/mumc:latest
-            volumes:
-               - "/opt/MUMC/config:/usr/src/app/config"
-               - "/opt/MUMC/logs:/usr/src/app/logs"
-            environment:
-               TZ: 'America/New_York' # change to your timezone
-               BRAND: 'emby' #or 'jellyfin'
-               URL: 'http://localhost' #or 'https://example.domain.com' or ip address
-               PORT: 8096 #if no port; comment out this env
-               BASE: '' #emby/jellyfin server url base name
-               USERNAME: 'admin_username'
-               PASSWORD: 'admin_pa$$word123' #can be removed after configuration file is created
-               ############################################
-               #AUTHKEY: '0123456789ABCDEFFEDCBA9876543210' #USERNAME and PASSWORD ignored if used
-               #Hint - API keys created in the GUI cannot delete media
-               ############################################
-               LIST_BEHAVIOR: 'blacklist' #or 'whitelist'
-               MATCHING_BEHAVIOR: 'byId' #or 'byPath' or 'byNetworkPath'
-               BLACKTAGS: 'blacktag1','blacktag 2','blacktag_3','blacktag-4' #if no blacktags use ''
-               WHITETAGS: 'whitetag1','whitetag 2','whitetag_3','whitetag-4' #if no whitetags use ''
-               MONITOR_DISABLED_USERS: true #or false
-               USER_LIBRARY_SELECTION: 3 #or 0 or 1 or 2
-               RADARR_URL: 'http://localhost' #or 'https://example.domain.com' or ip address
-               RADARR_PORT: 7878 #if no port; comment out this env
-               RADARR_BASE_URL: '' #radarr server url
-               RADARR_API_KEY: 'abcdef01234567899876543210fedcba'
-               SONARR_URL: 'http://localhost' #or 'https://example.domain.com' or ip address
-               SONARR_PORT: 8989 #if no port; comment out this env
-               SONARR_BASE_URL: '' #sonarr server url
-               SONARR_API_KEY: '9786543210fedcbaabcdef0123456789'
+   version: "3.9"
+   services:
+      mumc:
+         container_name: mumc
+         restart: on-failure:1
+         image: ghcr.io/terrelsa13/mumc:latest
+         volumes:
+            - "/opt/MUMC/config:/usr/src/app/config"
+            - "/opt/MUMC/logs:/usr/src/app/logs"
+         environment:
+            TZ: 'America/New_York' # change to your timezone
+            BRAND: 'emby' #or 'jellyfin'
+            URL: 'http://localhost' #or 'https://example.domain.com' or ip address
+            PORT: 8096 #if no port; comment out this env
+            BASE: '' #emby/jellyfin server url base name
+            USERNAME: 'admin_username'
+            PASSWORD: 'admin_pa$$word123' #can be removed after configuration file is created
+            ############################################
+            #AUTHKEY: '0123456789ABCDEFFEDCBA9876543210' #USERNAME and PASSWORD ignored if used
+            #Hint - API keys created in the GUI cannot delete media
+            ############################################
+            LIST_BEHAVIOR: 'blacklist' #or 'whitelist'
+            MATCHING_BEHAVIOR: 'byId' #or 'byPath' or 'byNetworkPath'
+            #BLACKTAGS: ['blacktag1','blacktag 2','blacktag_3','blacktag-4'] #if no blacktags use ''
+            #WHITETAGS: ['whitetag1','whitetag 2','whitetag_3','whitetag-4'] #if no whitetags use ''
+            MONITOR_DISABLED_USERS: True #or false
+            USER_LIBRARY_SELECTION: 3 #or 0 or 1 or 2
+            RADARR_URL: 'http://localhost' #or 'https://example.domain.com' or ip address
+            RADARR_PORT: 7878 #if no port; comment out this env
+            RADARR_BASE_URL: '' #radarr server url
+            RADARR_API_KEY: 'abcdef01234567899876543210fedcba'
+            SONARR_URL: 'http://localhost' #or 'https://example.domain.com' or ip address
+            SONARR_PORT: 8989 #if no port; comment out this env
+            SONARR_BASE_URL: '' #sonarr server url
+            SONARR_API_KEY: '9786543210fedcbaabcdef0123456789'
    ```
 
    * `environment:` - [Environmental Variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments)
