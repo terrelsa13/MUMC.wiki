@@ -260,6 +260,7 @@
    ```bash
    docker run -d --name mumc --restart=on-failure:1 ghcr.io/terrelsa13/mumc:latest \
    -v /opt/MUMC/config:/usr/src/app/config \
+   -v /opt/MUMC/logs:/usr/src/app/logs \
    -e TZ='America/New_York' \
    -e BRAND='emby' \
    -e URL='http://localhost' \
