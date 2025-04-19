@@ -149,11 +149,10 @@
 ##
 # Docker
 
-#### Docker Engine + Portainer is the recommended way to run MUMC
 1. Install either Docker Engine or Docker Desktop on your host machine.
-   1. [Install Docker Engine](https://docs.docker.com/engine/install/) on your host machine.
+   1. [Install Docker Engine](https://docs.docker.com/engine/install/) on your host machine. Or...
    2. [Docker Desktop](https://docs.docker.com/desktop/) on your host machine.
-2. [Install Portainer](https://docs.portainer.io/start/install-ce/server/docker/linux) on your host machine.
+   2. **Optional:** [Install Portainer](https://docs.portainer.io/start/install-ce/server/docker/linux) on your host machine.
 3. On the host machine create a blank config directory using the following command:
       ```bash
       sudo mkdir -p /opt/MUMC/config
@@ -164,7 +163,7 @@
       sudo mkdir -p /opt/MUMC/logs
       ```
    * Make changes where necessary if you are not using the path `/opt/MUMC/logs` on the host machine.
-5. Give the current user permissions to the config and logs directories using the following command:
+5. Give the current user permissions to the `/opt/MUMC` directory and everything inside of it, using the following command:
       ```bash
       sudo chown -R $(id -un):$(id -gn) /opt/MUMC
       ```
@@ -174,11 +173,7 @@
       ```
 7. Create an empty DEBUG file using the following command:
       ```
-      touch /opt/MUMC/config/mumc_DEBUG.log
-      ```
-8. Create an empty CRON OUTPUT file using the following command:
-      ```
-      touch /opt/MUMC/config/mumc_CRON_OUTPUT.log
+      touch /opt/MUMC/logs/mumc_DEBUG.log
       ```
 9. Add current user to docker group using the following command:
       ```bash
@@ -188,9 +183,9 @@
       ```bash
       sudo systemctl restart docker
       ```
-      OR... reboot the host machine.
+      OR... reboot the host machine if necessary.
 
-**Image tags:**
+### Image tags:
 
    * `ghcr.io/terrelsa13/mumc:latest` - The latest stable release. 
    * `ghcr.io/terrelsa13/mumc:MUMC-Latest` - The latest stable release. 
@@ -202,13 +197,47 @@
    ##### (INFORMATION ONLY: The earliest stable tagged release version is: `v5.3.3`)
    ##### (INFORMATION ONLY: The earliest beta tagged release version is: `v5.3.16`)
 
-**Portainer:**
+### Docker CLI: _(preferred method)_
+
+   * Open a terminal window.
+   * Copy/Paste the docker command below.
+   * Modify the environmental variables as needed.
+
+   ```bash
+   docker run --rm- --name mumc \
+   -v '/opt/MUMC/config/mumc_config.yaml':'/usr/src/app/config/mumc_config.yaml' \
+   -v '/opt/MUMC/logs/mumc_DEBUG.log':'/usr/src/app/logs/mumc_DEBUG.log' \
+   -e TZ='America/New_York' \
+   -e BRAND='emby' \
+   -e URL='http://localhost.com:8096' \
+   -e ADMIN_USERNAME='admin_username' \
+   -e ADMIN_PASSWORD='admin_pa$$word123' \
+   -e LIST_BEHAVIOR='blacklist' \
+   -e MATCHING_BEHAVIOR='byId' \
+   -e BLACKTAGS='' \
+   -e WHITETAGS='' \
+   -e MONITOR_DISABLED_USERS=true \
+   -e USER_LIBRARY_SELECTION=3 \
+   -e RADARR_URL='http://localhost:7878' \
+   -e RADARR_API_KEY='abcdef01234567899876543210fedcba' \
+   -e SONARR_URL='http://localhost:8989' \
+   -e SONARR_API_KEY='9786543210fedcbaabcdef0123456789' \
+   --restart=on-failure:1 \
+   ghcr.io/terrelsa13/mumc:latest
+   ```
+
+   * `-e` - [Environmental Variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments)
+
+### Portainer:
+
    * Open your portainer instance and navigate to:
    * Home > Dashboard > Stacks
    * Select the "Add stack" button
-   * In the "name" textbox enter: ```mumc```
+   * In the "name" textbox enter: `mumc`
    * In the "Web editor" textbox copy/paste the docker compose commands below.
       * Modify the environmental variables as needed
+      * Do not remove any environmental variables
+         * If any are missing; MUMC will stop and wait for console input
 
    ```yaml
    version: "3.9"
@@ -218,84 +247,47 @@
          restart: on-failure:1
          image: ghcr.io/terrelsa13/mumc:latest
          volumes:
-            - "/opt/MUMC/config:/usr/src/app/config"
-            - "/opt/MUMC/logs:/usr/src/app/logs"
+            - '/opt/MUMC/config/mumc_config.yaml:/usr/src/app/config/mumc_config.yaml' #specify the config file location on the host
+            - '/opt/MUMC/logs/mumc_DEBUG.log:/usr/src/app/logs/mumc_DEBUG.log' #specify the debug log location on the host
          environment:
             TZ: 'America/New_York' # change to your timezone
             BRAND: 'emby' #or 'jellyfin'
-            URL: 'http://localhost' #or 'https://example.domain.com' or ip address
-            PORT: 8096 #if no port; comment out this env
-            BASE: '' #emby/jellyfin server url base name
+            URL: 'http://localhost:8096' #or 'https://example.domain.com' or htttp://192.168.1.234:8096/emby
             USERNAME: 'admin_username'
             PASSWORD: 'admin_pa$$word123' #can be removed after configuration file is created
             ############################################
-            #AUTHKEY: '0123456789ABCDEFFEDCBA9876543210' #USERNAME and PASSWORD ignored if used
+            #AUTHKEY: '0123456789ABCDEFFEDCBA9876543210' #USERNAME and PASSWORD ignored if AUTHKEY is used
             #Hint - API keys created in the GUI cannot delete media
             ############################################
             LIST_BEHAVIOR: 'blacklist' #or 'whitelist'
             MATCHING_BEHAVIOR: 'byId' #or 'byPath' or 'byNetworkPath'
-            #BLACKTAGS: ['blacktag1','blacktag 2','blacktag_3','blacktag-4'] #if no blacktags use ''
-            #WHITETAGS: ['whitetag1','whitetag 2','whitetag_3','whitetag-4'] #if no whitetags use ''
+            BLACKTAGS: '' #['blacktag1','blacktag 2','blacktag_3','blacktag-4']
+            WHITETAGS: '' #['whitetag1','whitetag 2','whitetag_3','whitetag-4']
             MONITOR_DISABLED_USERS: True #or false
-            USER_LIBRARY_SELECTION: 3 #or 0 or 1 or 2
-            RADARR_URL: 'http://localhost' #or 'https://example.domain.com' or ip address
-            RADARR_PORT: 7878 #if no port; comment out this env
-            RADARR_BASE_URL: '' #radarr server url
+            USER_LIBRARY_SELECTION: 3 #set to auto select all users and all libraries; if changed you will have to figure out how to run this with the -it docker option
+            RADARR_URL: 'http://localhost:7878' #or 'https://example.domain.com' or https://192.168.1.234:7878/radarr
             RADARR_API_KEY: 'abcdef01234567899876543210fedcba'
-            SONARR_URL: 'http://localhost' #or 'https://example.domain.com' or ip address
-            SONARR_PORT: 8989 #if no port; comment out this env
-            SONARR_BASE_URL: '' #sonarr server url
+            SONARR_URL: 'http://localhost:8989' #or 'https://example.domain.com' or https://192.168.1.234:8989/sonarr
             SONARR_API_KEY: '9786543210fedcbaabcdef0123456789'
    ```
 
    * `environment:` - [Environmental Variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments)
-      * `TZ:` - Change to your timezone [required]
-      * `All others` [optional]
-
-   **Docker CLI:**
-   * Open a terminal window.
-   * Copy/Paste the docker command below may cause MUMC to run more slowly.
-      * Modify the environmental variables as needed
-
-   ```bash
-   docker run -d --name mumc --restart=on-failure:1 ghcr.io/terrelsa13/mumc:latest \
-   -v /opt/MUMC/config:/usr/src/app/config \
-   -v /opt/MUMC/logs:/usr/src/app/logs \
-   -e TZ='America/New_York' \
-   -e BRAND='emby' \
-   -e URL='http://localhost' \
-   -e PORT=8096 \
-   -e BASE='' \
-   -e USERNAME='admin_username' \
-   -e PASSWORD='admin_pa$$word123' \
-   -e LIST_BEHAVIOR='blacklist' \
-   -e MATCHING_BEHAVIOR='byId' \
-   -e BLACKTAGS='blacktag1','blacktag 2','blacktag_3','blacktag-4' \
-   -e WHITETAGS='whitetag1','whitetag 2','whitetag_3','whitetag-4' \
-   -e MONITOR_DISABLED_USERS=true \
-   -e USER_LIBRARY_SELECTION=3 \
-   -e RADARR_URL='http://localhost' \
-   -e RADARR_PORT=7878 \
-   -e RADARR_BASE_URL='' \
-   -e RADARR_API_KEY='abcdef01234567899876543210fedcba' \
-   -e SONARR_URL='http://localhost' \
-   -e SONARR_PORT=8989 \
-   -e SONARR_BASE_URL='' \
-   -e SONARR_API_KEY='9786543210fedcbaabcdef0123456789'
-   ```
-
-   * `-e:` - [Environmental Variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments)
-      * `TZ:` - Change to your timezone [required]
-      * `All others` [optional]
 
 11. Start the container.
 
-      **Portainer:**
-      * Select the "Deploy the stack" button.
-
-      **Docker CLI:**
+      ### Docker CLI:
       * Press ENTER.
       * Wait for the images to finish downloading.
 
-[First Run and mumc_config.yaml creation](https://github.com/terrelsa13/mumc/wiki/First-Run#docker)
+      ### Portainer:
+      * Select the "Deploy the stack" button.
+
+11. Check the `mumc_Config.yaml` file has been written to, using the following commands:
+      ```bash
+      cat /opt/MUMC/config/mumc_config.yaml
+      ```
+
+12. Notice all users are blacklisted/whitelisted (depending on the value of `LIST_BEHAVIOR`) in the `mumc_config.yaml`. In the next section we will run the configuration updater to allow modifying users and which of their libraries are blacklisted/whitelisted in the `mumc_config.yaml`.
+
+[Update mumc_config.yaml](https://github.com/terrelsa13/mumc/wiki/First-Run#docker)
 ##

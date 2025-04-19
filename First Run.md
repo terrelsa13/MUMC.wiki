@@ -27,32 +27,21 @@
 ## Docker
 1. If MUMC has not been installed; first go to [Docker Install](https://github.com/terrelsa13/MUMC/wiki/Install#docker) and follow the steps.
 
-2. Open a terminal window on the host machine (aka the machine with Docker and/or Portainer installed on it.)
+2. Open a terminal window on the host machine using the following keyboard shortcut: ```ctrl+alt+t```
 
-3. Type the following command into the terminal window:
+5. Next we will manually run the container using the `U`/`CONFIG_UPDATER` [Environmental Variable](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments).
    ```bash
-   docker ps
+   docker run --rm --name mumc -it \
+   -v '/opt/MUMC/config/mumc_config.yaml:/usr/src/app/config/mumc_config.yaml' \
+   -v '/opt/MUMC/logs/mumc_DEBUG.log':'/usr/src/app/logs/mumc_DEBUG.log' \
+   -e CONFIG_UPDATER=True \
+   ghcr.io/terrelsa13/mumc:latest
    ```
 
-4. You should see one row with name of ```mumc``` (or whatever name you chose) under the "Names" column.
+6. MUMC will then walk thru updating the users and libraries used in `mumc_config.yaml`. You can make changes if necessary. Else click through the configuration updater if changes are not necessary.
 
-5. Next we need to enter the container using its name and manually run MUMC.
-   ```bash
-   docker exec -it mumc python ./mumc.py -c /usr/src/app/config/mumc_config.yaml
-   ```
+7. Once the configuration updater is completed, MUMC will close the current terminal session.
 
-6. First time MUMC is run, it will walk through creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
-
-7. Once the configuration builder is completed MUMC will close the current terminal session.
-    1. In the background MUMC will find `mumc_config.yaml`, run twice, and stop.
-
-8. Stop and delete the container with the command below:
-   ```bash
-   docker stop mumc
-   ```
-   ```bash
-   docker rm mumc
-   ```
 9. On the host machine; use your favorite text editor to finsih setting up the configuration file.
     1. Remember is it located here on the host machine: ```/opt/MUMC/config/mumc_config.yaml``` (unless you chose a different path and/or file name).
 
