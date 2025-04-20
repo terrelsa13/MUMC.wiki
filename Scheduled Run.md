@@ -33,27 +33,63 @@ The following links are a good starting point to learn the crontab syntax:
 [Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Terminology)
 
 ## Docker
+
 #### Seperate Container With Crontab
+
 - TBD
+
 ##
+
 #### Crontab Inside Of MUMC Container
+
 - TBD
+
 ##
+
 #### Crontab On Host Machine
+
 ##### Yes I know, hardcore Docker users won't like using the host machine's crontab.
+
 1. If the configuraiton file has not been created; go to [Docker First Run](https://github.com/terrelsa13/MUMC/wiki/First-Run#Docker) and follow the steps.
 2. Open a terminal window on the host machine using the following keyboard shortcut: ```ctrl+alt+t```
 3. In the terminal window type the following commands:
    ```bash
    crontab -e
    ```
-4. In the crontab file, copy/paste one of the examples; or make your own custom command:
+4. In the crontab file, copy/paste the examples; or make your own custom command:
 
-   #### Example
+### Docker CLI:
+
+   ##### Example
    To run the mumc container everyday at 03:21hrs (aka 3:21am)
    ```bash
-   21 3 * * * docker run --rm --name mumc -v '/opt/MUMC/config/mumc_config.yaml':'/usr/src/app/config/mumc_config.yaml' -v '/opt/MUMC/logs/mumc_DEBUG.log':'/usr/src/app/logs/mumc_DEBUG.log' ghcr.io/terrelsa13/mumc:latest
+   21 3 * * * docker start mumc
    ```
+
+### Portainer:
+
+- Portainer's **Host Management Features** needs to be enabled.
+- Before that can happen the following steps need to be completed:
+   - Stop/Remove/Start portainer and add the following volume to the run command: `-v /:/host`
+      ```
+      docker stop portainer
+      ```
+      ```
+      docker rm portainer
+      ```
+      ```bash
+      docker run -d -p 9000:9000 -p 8000:8000 -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data -v /:/host portainer/portainer-ce:latest
+      ```
+   - Install the **Edge Standard Agent** environment to Portainer
+      - Start here: https://docs.portainer.io/start/agent
+         - Select your existing Portainer/Docker environment type (most likley "Docker Standalone")
+         - On the next page select "Edge Agent Standard"
+         - Follow the instructions
+         - When finish you should be able to enabled Portainer's **Host Management Features**
+      - Once Portainer's **Host Management Features** are enabled
+         - You should be able to shchedule tasks
+   - When I have the time I will try to work my way through this to confirm it works
+
 
 ###
 [Learn MUMC terminology](https://github.com/terrelsa13/MUMC/wiki/Terminology)
