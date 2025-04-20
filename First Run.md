@@ -40,8 +40,8 @@
 
       ```bash
       docker run --rm -it --name mumc \
-      -v '/opt/MUMC/config/mumc_config.yaml':'/usr/src/app/config/mumc_config.yaml' \
-      -v '/opt/MUMC/logs/mumc_DEBUG.log':'/usr/src/app/logs/mumc_DEBUG.log' \
+      -v '/opt/MUMC/config/mumc_config.yaml:/usr/src/app/config/mumc_config.yaml' \
+      -v '/opt/MUMC/logs/mumc_DEBUG.log:/usr/src/app/logs/mumc_DEBUG.log' \
       -e TZ='America/New_York' \
       -e CONFIG_UPDATER=true \
       -e LIST_BEHAVIOR='blacklist' \

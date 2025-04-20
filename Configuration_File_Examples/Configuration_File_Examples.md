@@ -3,7 +3,7 @@
 * The configuration file holding these variables can be in any of these locations:
    1. `../MUMC/config/mumc_config.yaml`
    2. When using the [command line argument](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments) `-c '/path/to/your/config.yaml'`
-   3. When using Docker `-v '/path/to/your/config.yaml':'/usr/src/app/config/mumc_config.yaml'`
+   3. When using Docker `-v '/path/to/your/config.yaml:/usr/src/app/config/mumc_config.yaml'`
 * MUMC [v5.8.0-beta](https://github.com/terrelsa13/MUMC/releases) and later no longer require having EVERY configuration variable in the `mumc_config.yaml`.
    * Moving forward MUMC will allow a subset of configuration variables.
    * Additional configuration variables can be added individually.

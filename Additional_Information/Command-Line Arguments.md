@@ -18,11 +18,11 @@
 |`-rdapi`, `-radarr_api_key ` | `RDAPI`, `RADARR_API_KEY ` | `string` | Specify API key for Radarr | `'0123456789fedcbaabcdef9876543210'` | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-media_managers-radarr-api_key)|
 |`-snurl`, `-sonarr_url ` | `SNURL`, `SONARR_URL ` | `string` | Specify IP address or FQDN for Radarr | `'http://192.168.1.234:8989'`, `'http://localhost.com:8989/sonarr'` | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-media_managers-sonarr-url)|
 |`-snapi`, `-sonarr_api_key ` | `SNAPI`, `SONARR_API_KEY ` | `string` | Specify API key for Radarr | `'9876543210abcdeffedbca0123456789'` | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-media_managers-sonarr-api_key)|
-|`-a`, `-attrs`, `-attributes` | `A`, `ATTRS`, `ATTRIBUTES` | - | Show console attribute test output; will override all other options, except `-h` | - | -|
-|`-c`, `-config ` | - | `string` | Specify alternate *.yaml configuration file. Do **NOT** use this in Docker; instead use `-v` to mount a config file from the host into the container. | `'/path/to/your/mumc_config.yaml'`, `'c:\path\to\your\mumc_config.yaml'` | -|
-|`-u`, `-config_updater` | `U`, `CONFIG_UPDATER` | `boolean` env only | Modify configuration by editing users and their libraries; will override all other options, except `-h` and `-a` | `True`, `False` | [link](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder)|
+|`-a`, `-attrs`, `-attributes` | `A`, `ATTRS`, `ATTRIBUTES` | boolean | Show console attribute test output; will override all other options, except `-h` | `True`, `False` | -|
+|`-c`, `-config ` | - | `string` | Specify alternate *.yaml configuration file. Do **NOT** use this in Docker; instead use `-v` to mount a config file from the host into the container. | `'/path/to/your/config.yaml'`, `'c:\path\to\your\config.yaml'` | -|
+|`-u`, `-config_updater` | `U`, `CONFIG_UPDATER` | `boolean` | Modify configuration by editing users and their libraries; will override all other options, except `-h` and `-a` | `True`, `False` | [link](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder)|
 |- | `TZ` | `string` | Specify a timezone | - | [link](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)|
-|`-h`, `-help`, `-?` | - | - | Show this help menu; will override all other options | - | -|
+|`-h`, `-help`, `-?` | - | - | Show the help menu; will override all other options | - | -|
 
 ## Command Line Argument Priority vs Environmental Variable Priority
 * `command line arguments` will overwrite `environmental variables`
@@ -34,21 +34,32 @@
 ```
 ## Docker Environmental Variable Usage
 ```bash
-docker run --rm --name mumc -v '/path/to/your/config.yaml':'/usr/src/app/config/mumc_config.yaml' -v '/path/to/your/debug.log':'/usr/src/app/logs/mumc_DEBUG.log' -e ENV=[arg] -e ENV=[arg] -e ETC=[etc]... --restart=on-failure:1
+docker run --rm -it --name mumc \
+-v '/opt/MUMC/config/mumc_config.yaml:/usr/src/app/config/mumc_config.yaml' \
+-v '/opt/MUMC/logs/mumc_DEBUG.log:/usr/src/app/logs/mumc_DEBUG.log' \
+-e ENV=[arg] \
+-e ENV=[arg] \
+-e ETC=[etc]... \
+ghcr.io/terrelsa13/mumc:latest
 ```
+
 ## Docker Compose Environmental Variable Usage
 ```yaml
-      version: "3.9"
-      services:
-         mumc:
-            image: ghcr.io/terrelsa13/mumc:latest
-            container_name: mumc
-            restart: on-failure:1
-            environment:
-                ENV: [arg]
-                ENV: [arg]
-                ETC: [etc]
-                ...
+version: '3.9'
+services:
+   mumc:
+      container_name: 'mumc'
+      image: ghcr.io/terrelsa13/mumc:latest
+      environment:
+         ENV: [arg]
+         ENV: [arg]
+         ETC: [etc]
+         ...
+      volumes:
+         - '/opt/MUMC/config/mumc_config.yaml:/usr/src/app/config/mumc_config.yaml'
+         - '/opt/MUMC/logs/mumc_DEBUG.log:/usr/src/app/logs/mumc_DEBUG.log'
+      stdin_open: true
+      tty: true
 ```
 
 ###
