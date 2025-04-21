@@ -61,17 +61,5 @@
       * With Jellyfin a user either has access to all sub-folders within a library OR access to none of the sub-folders within a library.
       * See [Library Permissions vs Sub-Folder Permissions](https://github.com/terrelsa13/MUMC/wiki/Known-Limitations#jellyfin-library-sub-folder-limitations)
 
-
-
-
-Add ability to remove users.
-    The "counter library" behavior can no longer exist.
-        This means if you choose blacklist but select no libraries; all libraries will no longer be whitelisted.
-        If you want to whitelist; select whitelist as the list behavior.
-        Same applies for the opposing; no more lazy blacklisting by choosing whitelist and not choosing any libraries
-    Example: When list behavior is blacklist and a user has all libraries unselected (i.e. whitelisted) the user is considered "removed" and will show as unselected
-    Example: When list behavior is blacklist and all users have all libraries unselected (i.e. whitelisted) MUMC will prompt you to select one user (i.e. at least one user must have one library selected [aka blacklisted])
-
-
 ###
 [Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.
