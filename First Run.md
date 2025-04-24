@@ -39,7 +39,7 @@
         * `USER_LIBRARY_SELECTION=0` or `1` or `2` or `3`
 
       ```bash
-      docker run --rm -it --name mumc \
+      docker run -it --name mumc \
       -v '/opt/MUMC/config/mumc_config.yaml:/usr/src/app/config/mumc_config.yaml' \
       -v '/opt/MUMC/logs/mumc_DEBUG.log:/usr/src/app/logs/mumc_DEBUG.log' \
       -e TZ='America/New_York' \
