@@ -74,7 +74,9 @@ The following links are a good starting point to learn the crontab syntax:
    - https://docs.portainer.io/user/edge/jobs
    - From the edge jobs webpage:
       ```
-      Edge jobs run by modifying the crontab on the underlying host, not in a container. This means that Edge jobs can make changes to the host directly, which is very powerful but also very dangerous, so use with caution.
+      Edge jobs run by modifying the crontab on the underlying host, not in a container.
+      This means that Edge jobs can make changes to the host directly, which is very 
+      powerful but also very dangerous, so use with caution.
       ```
       - This is exactly what is done above in [Docker CLI (Recommended Option For Portainer)](https://github.com/terrelsa13/MUMC/wiki/Scheduled-Run#docker-cli-recommended-option-for-portainer)
 
