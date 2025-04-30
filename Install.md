@@ -197,7 +197,7 @@
    ##### (INFORMATION ONLY: The earliest stable tagged release version is: `v5.3.3`)
    ##### (INFORMATION ONLY: The earliest beta tagged release version is: `v5.3.16`)
 
-### Docker CLI: (Faster and Eaiser To Setup)
+### Docker CLI: (_Recommended_ - Faster and Eaiser To Setup)
 
    * Open a terminal window.
    * Copy/Paste the docker command below.
@@ -228,7 +228,7 @@
 
    * `-e` - [Environmental Variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments)
 
-### Portainer: (GUI; scheduled runs complicated)
+### Portainer: (Scheduled Runs Same As Docker CLI)
 
    * Open your portainer instance and navigate to:
    * Home > Dashboard > Stacks

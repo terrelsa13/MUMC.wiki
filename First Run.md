@@ -28,7 +28,7 @@
 
 1. If MUMC has not been installed; first go to [Docker Install](https://github.com/terrelsa13/MUMC/wiki/Install#docker) and follow the steps.
 
-2. Next we will learn how to run the container using the `U`/`CONFIG_UPDATER` [Environmental Variable](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments).
+2. Next we will learn how to run MUMC using the `U` or `CONFIG_UPDATER` [Environmental Variable](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments).
 
    ### Docker CLI:
    * Copy/Paste the docker command below into the terminal.
@@ -112,7 +112,6 @@
 
    ### Docker CLI:
    * Copy/Paste the docker command below into the terminal.
-     * Change these [environmental variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments) as needed:
         * `CONFIG_UPDATER=false` or `true` when you want to update users and/or libraries in the configuratoin file
 
       ```bash
@@ -127,6 +126,7 @@
    * Select "mumc".
    * Select the "Editor" tab.
    * In the editor textbox copy/paste the docker compose commands below.
+     * Change these [environmental variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments) as needed:
 
       ```yaml
       version: '3.9'
