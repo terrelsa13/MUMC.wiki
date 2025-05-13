@@ -20,13 +20,9 @@
 |`-snapi`, `-sonarr_api_key ` | `SNAPI`, `SONARR_API_KEY ` | `string` | Specify API key for Radarr | `'9876543210abcdeffedbca0123456789'` | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-media_managers-sonarr-api_key)|
 |`-a`, `-attrs`, `-attributes` | `A`, `ATTRS`, `ATTRIBUTES` | boolean | Show console attribute test output; will override all other options, except `-h` | `True`, `False` | -|
 |`-c`, `-config ` | - | `string` | Specify alternate *.yaml configuration file. Do **NOT** use this in Docker; instead use `-v` to mount a config file from the host into the container. | `'/path/to/your/config.yaml'`, `'c:\path\to\your\config.yaml'` | -|
-|`-u`, `-config_updater` | `U`, `CONFIG_UPDATER` | `boolean` | Modify configuration by editing users and their libraries; will override all other options, except `-h` and `-a` | `True`, `False` | [link](https://github.com/terrelsa13/MUMC/wiki/User-And-Library-Builder)|
+|`-u`, `-config_updater` | `U`, `CONFIG_UPDATER` | `boolean` | Modify configuration by editing users and their libraries; will override all other options, except `-h` and `-a` | `True`, `False` | [link](https://github.com/terrelsa13/MUMC/wiki/Configuration_File_Examples)|
 |- | `TZ` | `string` | Specify a timezone | - | [link](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)|
 |`-h`, `-help`, `-?` | - | - | Show the help menu; will override all other options | - | -|
-
-## Command Line Argument Priority vs Environmental Variable Priority
-* `command line arguments` will overwrite `environmental variables`
-
 
 ## Command Line Usage
 ```bash
@@ -61,6 +57,9 @@ services:
       stdin_open: true
       tty: true
 ```
+
+## Command Line Argument Priority vs Environmental Variable Priority
+* `command line arguments` will overwrite `environmental variables`
 
 ###
 [Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.
