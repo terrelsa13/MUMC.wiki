@@ -1,3 +1,12 @@
+## For all OSes
+The user Emby/Jellyfin runs as; needs to have permissions to delete the media files from the disk they live on. MUMC sends an API request to Emby/Jellyfin to delete the media from the disk.
+
+* If Emby/Jellyfin do not have permissions to delete media files from the disk:
+   * You will NOT get errors when `REMOVE_FILES: false`.
+      * No delete API calls is sent to Emby/Jellfin.
+   * You will get errors errors when `REMOVE_FILES: true`.
+      * A delete API call is sent to Emby/Jellfin for each `media_item` to be deleted.
+
 # This only applies to Linux
 [Original Issue Posting](https://github.com/clara-j/media_cleaner/issues/2#issuecomment-547319398)
 
