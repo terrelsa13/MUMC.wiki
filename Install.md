@@ -239,7 +239,6 @@
       * TZ is the only required environmental variable
 
    ```yaml
-   version: '3.9'
    services:
       mumc:
          container_name: 'mumc'

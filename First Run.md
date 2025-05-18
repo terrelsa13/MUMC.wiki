@@ -68,7 +68,6 @@
          * `USER_LIBRARY_SELECTION: 0` or `1` or `2` or `3`
 
       ```yaml
-      version: '3.9'
       services:
          mumc:
             container_name: 'mumc'
@@ -129,7 +128,6 @@
      * Change these [environmental variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments) as needed:
 
       ```yaml
-      version: '3.9'
       services:
          mumc:
             container_name: 'mumc'

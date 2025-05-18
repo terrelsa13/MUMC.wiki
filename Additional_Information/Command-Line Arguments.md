@@ -41,7 +41,6 @@ ghcr.io/terrelsa13/mumc:latest
 
 ## Docker Compose Environmental Variable Usage
 ```yaml
-version: '3.9'
 services:
    mumc:
       container_name: 'mumc'
