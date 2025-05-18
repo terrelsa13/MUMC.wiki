@@ -39,7 +39,7 @@
         * `USER_LIBRARY_SELECTION=0` or `1` or `2` or `3`
 
       ```bash
-      docker run -it --name mumc \
+      docker run --rm -it --name mumc \
       -v '/opt/MUMC/config/mumc_config.yaml:/usr/src/app/config/mumc_config.yaml' \
       -v '/opt/MUMC/logs/mumc_DEBUG.log:/usr/src/app/logs/mumc_DEBUG.log' \
       -e TZ='America/New_York' \
@@ -111,14 +111,31 @@
 
    ### Docker CLI:
    * Copy/Paste the docker command below into the terminal.
-        * `CONFIG_UPDATER=false` or `true` when you want to update users and/or libraries in the configuratoin file
+
+      ```bash
+      docker run -it --name mumc \
+      -v '/opt/MUMC/config/mumc_config.yaml:/usr/src/app/config/mumc_config.yaml' \
+      -v '/opt/MUMC/logs/mumc_DEBUG.log:/usr/src/app/logs/mumc_DEBUG.log' \
+      -e TZ='America/New_York' \
+      ghcr.io/terrelsa13/mumc:latest
+      ```
+
+   * The container can now be stopped and started using the commands below:
 
       ```bash
       docker start mumc && docker logs -f mumc
       ```
+      ```bash
+      docker stop mumc
+      ```
 
    * Press ENTER.
    * MUMC will run once and stop.
+
+##
+   * To re-run the `CONFIG_UPDATER` it is easiest to modify the `mumc_config.yaml` by adding `UPDATE_CONFIG: true` as shown [here](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-UPDATE_CONFIG).
+
+##
 
    ### Portainer:
    * Home > Dashboard > Stacks
