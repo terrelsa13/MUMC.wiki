@@ -14,5 +14,21 @@
 * [Make MUMC Run FASTERRRRRR!!!](https://github.com/terrelsa13/MUMC/wiki/Make_MUMC_Run_FASTERRRRRR)
 * [Known Limitations](https://github.com/terrelsa13/MUMC/wiki/Known-Limitations)
 
+##
+
+### Image tags:
+
+   * `ghcr.io/terrelsa13/mumc:latest` - The latest stable release. 
+   * `ghcr.io/terrelsa13/mumc:MUMC-Latest` - The latest stable release. 
+   * `ghcr.io/terrelsa13/mumc:v#.#.#` - A specific stable release. 
+   * `ghcr.io/terrelsa13/mumc:MUMC_beta` - The latest beta release.
+   * `ghcr.io/terrelsa13/mumc:v#.#.#-beta` - A specific beta release.
+      
+   ##### Docker install instructions do not apply to `v5.7.3` and earlier.
+   ##### (INFORMATION ONLY: The earliest stable tagged release version is: `v5.3.3`)
+   ##### (INFORMATION ONLY: The earliest beta tagged release version is: `v5.3.16`)
+
+##
+
 ###
 [Configuration Tree](https://github.com/terrelsa13/MUMC/wiki/Configuration_Tree) - See what each configuration option does and how to use them.

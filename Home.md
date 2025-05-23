@@ -9,8 +9,12 @@ Multi-User Media Cleaner aka MUMC (pronounced Mew-Mick) will find the movies, tv
   * **Behavioral statements** to determine which of those media_items will be deleted or kept.
 
 ## Install MUMC
-* [Linux](https://github.com/terrelsa13/MUMC/wiki/Install#linux)
-* [Windows](https://github.com/terrelsa13/MUMC/wiki/Install#windows)
-* [Docker](https://github.com/terrelsa13/MUMC/wiki/Install#docker)
+* [Linux](https://github.com/terrelsa13/MUMC/wiki/Install_Linux)
+* [Windows](https://github.com/terrelsa13/MUMC/wiki/Install_Windows)
+* [Docker Compose](https://github.com/terrelsa13/MUMC/wiki/Install_Docker_Compose)
+
+##
+
+Docker installations use the host machine's crontab for scheduled runs.
 
 ##
