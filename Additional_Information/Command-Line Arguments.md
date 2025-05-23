@@ -62,8 +62,8 @@ services:
 * `command line arguments` will overwrite `environmental variables`
 
 ## When To Use Command Line Arguments and Environmental Variables
-* Command line arguments and environmental variables are meant to aide the configuration building process.
-* Command line arguments and environmental variables are not meant to be used during "normal" runtime.
+* Command line arguments and environmental variables are meant to aide the configuration file building process.
+* With the exception of `-a`, `-c`, `-u`, and `-h`; command line arguments and environmental variables are not meant to be used during "normal" runtime.
 
 ###
 [Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

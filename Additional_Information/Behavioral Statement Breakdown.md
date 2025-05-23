@@ -122,7 +122,7 @@ BehavioralControl = (user_conditional and played_conditional)
   - **Action taken on True**; Action taken on False
     - Action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
-      - If media_item is not in the delete list; it will remain not in the delete list
+      - If media_item is not in the delete list; it will be added to the delete list
 
 ##
 
@@ -130,7 +130,7 @@ BehavioralControl = (user_conditional and played_conditional)
   - **Action taken on True**; Opposite action taken on False (recommended)
     - Action taken on media_item
       - If media_item is in the delete list; it will remain in the delete list
-      - If media_item is not in the delete list; it will remain not in the delete list
+      - If media_item is not in the delete list; it will be added to the delete list
 
 ##
 
