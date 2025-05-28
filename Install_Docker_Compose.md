@@ -14,29 +14,29 @@
    ```
    * Make changes where necessary if you are not using the path `/opt/MUMC/config` on the host machine.
 
-2. On the host machine create a blank logs directory using the following command:
+2. On the host machine create a blank logs directory:
    ```bash
    sudo mkdir -p /opt/MUMC/logs
    ```
    * Make changes where necessary if you are not using the path `/opt/MUMC/logs` on the host machine.
 
-3. Give the current user permissions to the `/opt/MUMC` directory and everything inside of it, using the following command:
+3. Give the current user permissions to the `/opt/MUMC` directory and everything inside of it:
    ```bash
    sudo chown -R $(id -un):$(id -gn) /opt/MUMC
    ```
 
-4. Create an empty config file using the following command:
+4. Create an empty config file:
    ```
    touch /opt/MUMC/config/mumc_config.yaml
    ```
 
-5. Create an empty DEBUG file using the following command:
+5. Create an empty DEBUG file:
    ```
    touch /opt/MUMC/logs/mumc_DEBUG.log
    ```
 
 ### Give Current User Docker Permissions:
-1. Add current user to docker group using the following command:
+1. Add current user to docker group:
    ```bash
    sudo usermod -aG docker $USER
    ```
@@ -59,7 +59,7 @@
 ##
 
 ### Setup docker-compose.yaml:
-1. Change to the `/opt/MUMC` directory using the following command:
+1. Change to the `/opt/MUMC` directory:
    ```bash
    cd /opt/MUMC
    ```
@@ -104,17 +104,17 @@
     * File Name To Write: `Enter`
 
 ### Create The Configuration File
-1. Download and start MUMC container using the following command:
+1. Download and start MUMC container:
     ```bash
     docker compose up -d
     ```
 
-2. Drop into the command line of the MUMC container using the following command:
+2. Drop into the command line of the MUMC container:
     ```bash
     docker exec -it mumc bash
     ```
 
-3. While inside of the MUMC container; manually execute MUMC using the following command:
+3. While inside of the MUMC container; manually execute MUMC:
     ```bash
     python mumc.py
     ````
@@ -158,7 +158,7 @@
     ----------------------------------------------------------------------------------------
     ```
 
-6. Exit command line of MUMC container using the following command:
+6. Exit command line of MUMC container:
     ```
     exit
     ```
@@ -169,7 +169,7 @@
     ```
 
 ### Edit The Configuration File
-1. Use `nano` (or your favorite text editor) to view and modify the contents of the `mumc_config.yaml` using the follwing command:
+1. Use `nano` (or your favorite text editor) to view and modify the contents of the `mumc_config.yaml`:
     ```bash
     nano config/mumc_config.yaml 
     ```
@@ -179,14 +179,14 @@
     * [Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information)
 
 ### Run MUMC For The First Time
-* MUMC can be run manually using the follwing command:
+* Manually run MUMC:
     ```bash
     docker compose up
     ```
     * The `mumc exited with code 0` at the end, means the script finished successfully
 
 ### Schedule MUMC To Run Automatically
-1. Use the host machines crontab to schedule MUMC to run automatically at a set time and/or intervals using the following command:
+1. Use the host machines crontab to schedule MUMC to run automatically at a set time and/or intervals:
     ```bash
     crontab -e
     ```
@@ -203,7 +203,7 @@
 
 ### Update MUMC
 
-* MUMC can be updated using the follwing command:
+* Updating MUMC:
     ```bash
     docker compose pull
     ```

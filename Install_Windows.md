@@ -34,13 +34,13 @@
    * ```python_dateutil``` - Needed for played and created date comparisons
    * ```six``` - Used by ```python_dateutil```
 2. These can be installed by using the ```requirements.txt``` in the ```C:\Users\[your_user_name]\MUMC``` directory
-3. In a PowerShell window type the following command: 
+3. In a PowerShell window enter:
    ```shell
    cd C:\Users\[your_user_name]\MUMC; pip3 install -r requirements.txt
    ```
 
 ### Run MUMC For The First Time
-1. In a PowerShell window type the following command:
+1. In a PowerShell window enter:
    ```
    C:\Users\Zoomies\AppData\Local\Programs\Python\Python3x C:\Users\[your_user_name]\MUMC\mumc.py
    ```

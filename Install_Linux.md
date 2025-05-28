@@ -53,7 +53,7 @@
 There are numerous pages online, [like this one](https://linuxconfig.org/install-pip-on-linux) and [this one](https://pip.pypa.io/en/stable/installation/), showing how to install pip
 
 ### Upgrade pip
-1. In a terminal window type the following command:
+1. In a terminal window enter:
    ```bash
    /usr/local/bin/python3.10 -m pip install --upgrade pip
    ```
@@ -61,18 +61,18 @@ There are numerous pages online, [like this one](https://linuxconfig.org/install
 ### Install git
 1. You can also select your OS and follow ```git```'s installation [instructions](https://git-scm.com/downloads).
 2. Or perform the step below
-   1. In a terminal window type the following command:
+   1. In a terminal window enter:
       ```bash
       sudo apt update && sudo apt install git -y
       ```
 
 ### Clone MUMC Repo
-1. In a terminal window type the following command to clone the latest MUMC release branch:
+1. Cloing the latest MUMC release branch:
    ```bash
    cd /opt && sudo git clone https://github.com/terrelsa13/MUMC.git
    ```
 2. The MUMC directory should now exist as ```/opt/MUMC``` and its contents will currently belong to the ```root``` user
-3. Change the MUMC directory's ```user:group``` to the current user's by typing the following command in the terminal:
+3. Change the MUMC directory's ```user:group``` to the current user's:
    ```bash
    sudo chown -R $USER:$(id -gn $USER) /opt/MUMC
    ```
@@ -84,26 +84,26 @@ There are numerous pages online, [like this one](https://linuxconfig.org/install
    * ```python_dateutil``` - Needed for played and created date comparisons
    * ```six``` - Used by ```python_dateutil```
 2. These can be installed by using the ```requirements.txt``` in the ```/opt/MUMC``` directory
-3. In a terminal window type the following command: 
+3. In a terminal window enter: 
    ```bash
    cd /opt/MUMC && pip3 install -r requirements.txt
    ```
 
 #### Alternate: Installed MUMC Dependencies Globallly
-1. In a terminal window type the following commands: 
+1. In a terminal window enter: 
    ```bash
    cd /opt/MUMC && apt install python3-dateutil python3-six python3-emoji python3-PyYAML
    ```
 
 ### Run MUMC For The First Time
-1. In a terminal window type the following command:
+1. In a terminal window enter:
    ```
    python3 /opt/MUMC/mumc.py
    ```
 2. First time MUMC is run, it will walk through creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
 
 ### Schedule MUMC To Run Automatically
-1. In the terminal window type the following command:
+1. In the terminal window enter:
    ```
    crontab -e
    ```
