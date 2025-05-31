@@ -34,27 +34,27 @@ advanced_settings:
   REMOVE_FILES: false
 admin_settings:
   server:
-    brand: null
-    url: null
-    auth_key: null
-    admin_id: null
-  users: []
-  #- user_id: null
-    #user_name: null
-    #whitelist:
-    #- lib_id: null
-      #collection_type: null
-      #path: null
-      #network_path: null
-      #subfolder_id: null
-      #lib_enabled: true
-    #blacklist:
-    #- lib_id: null
-      #collection_type: null
-      #path: null
-      #network_path: null
-      #subfolder_id: null
-      #lib_enabled: true
+    brand: ''
+    url: ''
+    auth_key: ''
+    admin_id: ''
+users:
+  - user_id: ''
+    user_name: ''
+    whitelist:
+    - lib_id: ''
+      collection_type: ''
+      path: ''
+      network_path: ''
+      subfolder_id: ''
+      lib_enabled: false
+    blacklist:
+    - lib_id: ''
+      collection_type: ''
+      path: ''
+      network_path: ''
+      subfolder_id: ''
+      lib_enabled: false
 DEBUG: 0
 ...
 ```
