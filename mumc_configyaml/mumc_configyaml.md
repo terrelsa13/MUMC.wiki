@@ -2,7 +2,7 @@
 -------------
 * __Description__
 ```bash
-/path/to/MUMC/mumc_config.yaml
+/path/to/MUMC/config/mumc_config.yaml
 ```
 * MUMC creates this configuration file the first time it runs.
 * The configuration file can be modified anytime afterwards to suit your needs.
