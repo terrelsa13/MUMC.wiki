@@ -183,7 +183,7 @@
     ```bash
     docker compose up
     ```
-    * The `mumc exited with code 0` at the end, means the script finished successfully
+    * The `mumc exited with code 0` at the end, means MUMC finished successfully
 
 ### Schedule MUMC To Run Automatically
 1. Use the host machines crontab to schedule MUMC to run automatically at a set time and/or intervals:
