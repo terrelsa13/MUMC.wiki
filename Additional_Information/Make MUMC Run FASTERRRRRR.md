@@ -17,7 +17,7 @@ DEBUG: 0
 
 ## Disable The Console Output Of All `media_item`s For Each User
 
-Disabling the console output for all `media_item`s can be done by adding `console_contols:` under `advanced_settings:` in the configuration file.
+Disabling the console `delete`/`keep` output for all `media_item`s can be done by adding the following into the configuration file.
 
 ```yaml
 advanced_settings:
@@ -55,13 +55,13 @@ The next time MUMC is run you will notice two things.
 
 ## How Did These Configuration Settings Make MUMC Faster?
 
-Because we are not printing individual `media_item`s to the console, behind the scenes MUMC will enable multiprocessing. This allows MUMC to filter for each media type (_i.e. movies, episodes, audio, and audiobooks_) in parallel for each user. The same happens in the post-processing stage of MUMC.
+We are not printing individual `media_item`s to the console, behind the scenes MUMC will enable multiprocessing. This allows MUMC to filter for each media type (_i.e. movies, episodes, audio, and audiobooks_) in parallel for each user. The same happens in the post-processing stage of MUMC.
 
 ## Why Not Always Use Multiprocessing?
 
 When mulitprocessing is used, there is no easy way to control the order individual media items are printed to the console. There would be a seemingly random output of movies, episodes, audio, and audiobooks displayed. Because of this, certain critera must be met for MUMC to enable multiprocessing.
 
-## But, More Information Is Better
+## But... More Information Is Better
 
 Not always. But, you do you.
 
@@ -71,4 +71,4 @@ In this case less information is considered acceptable because the assumption is
 
 The `Summary Of Deleted Media` is still shown to allow those who log the output of MUMC to keep a history of which `media_item`s were deleted.
 
-If you do not like seeing less information. You can set all of the `show: false` values to `show: true`. Or delete the entire `console_controls` section. This will again show all of the sweet sweet information you crave.
+If you do not like seeing less information. You can set all of the `show: false` values to `show: true`. Or delete the entire `console_controls` section entirely. This will again show all of the sweet sweet information you crave.

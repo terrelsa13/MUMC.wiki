@@ -1,8 +1,8 @@
 ## Library Matching Options During Setup
 - During creation of the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml), MUMC will ask which library matching method to use when determining a ```media_item```'s parent library.
-  - byId
-  - byPath
-  - byNetworkPath
+  - `byId`
+  - `byPath`
+  - `byNetworkPath`
 
 ```yaml
 admin_settings:
@@ -36,7 +36,7 @@ admin_settings:
 ```
 
 - Each library (i.e. Movies, TV Shows, Music, etc...) has an associated identification number.
-  - It is usually represented as a **locally unique** 32-digit hexadecimal value.
+  - It is usually represented as a **locally unique** 8 to 32-character hexadecimal value.
   - The Id will look similiar to this `abcdef0123456789abcdef0123456789`.
 - The library's Id is used to query Emby/Jellyfin for ```media_item```s.
 - Because `media_item`s are retrieved using their library's Id, the ```media_item```s returned can be considered matching to the library.

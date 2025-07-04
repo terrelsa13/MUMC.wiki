@@ -1,4 +1,4 @@
-## The Dangers Of Ill-Thought-Out filter_statements.
+## The Dangers Of Ill-Thought-Out `filter_statements`.
 
 * You are **SOLEY RESPONSIBLE** if you misconfigure your filter_statements and delete large portions of your library.
 
@@ -19,20 +19,40 @@
 ##### Never do this unless you are 1000% confident it is doing exactly what you expect:
 
 * Find movies **created** at least **0** days ago...
-  - ```condition_days: 0```
-  - ...
+  ```
+  basic_settings:
+    filter_statements:
+      media_type:
+        created:
+          condition_days: 0
+  ```
 
 * Find episodes **created** at least **1** day ago...
-  - ```condition_days: 1```
-  - ...
+  ```
+  basic_settings:
+    filter_statements:
+      media_type:
+        created:
+          condition_days: 1
+  ```
 
 * Find audio **created** at least **2** days ago...
-  - ```condition_days: 2```
-  - ...
+  ```
+  basic_settings:
+    filter_statements:
+      media_type:
+        created:
+          condition_days: 2
+  ```
 
 * Find movies **created** at least **3** days ago...
-  - ```condition_days: 3```
-  - ...
+  ```
+  basic_settings:
+    filter_statements:
+      media_type:
+        created:
+          condition_days: 3
+  ```
 
 For _created_ filter_statements, **ALWAYS** use a high value for ```condition_days:```
 

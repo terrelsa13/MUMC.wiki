@@ -7,7 +7,7 @@ advanced_settings:
 ```
 
 ### Use ```minimum_episodes``` when:
-- In general, you want MUMC to keep a minimum number of episodes regardless of played state
+- In general, you want MUMC to keep a minimum number of episodes regardless of played status
 
 ### Use ```minimum_played_episodes``` when:
 - In general, you want MUMC to keep a minimum number of played episodes
@@ -38,8 +38,8 @@ advanced_settings:
    - When this happens one or more of the episodes are removed from the deletion list until the number of remaining episodes is equal to ```minimum_episodes```=#
       - The season number and episode number are used to determine which episodes on the deletion list are removed first (aka kept):
          - Episodes are kept according to the highest sequential season number and episode number
-            - This means; the second episode of season four will be removed from the deletion list (aka kept) before the first episode of season four
-            - This means; the first episode of season four will be removed from the deletion list (aka kept) before the last episode of season three
+            - This means; the first episode of season four will be deleted before the second episode of season four
+            - This means; the last episode of season three will be deleted before the first episode of season four
 
 ### minimum_played_episodes
 * Setting ```minimum_played_episodes=0``` disables this feature
@@ -48,8 +48,8 @@ advanced_settings:
    - When this happens one or more of the episodes are removed from the deletion list until the number of remaining episodes is equal to ```minimum_played_episodes```=#
       - The season number and episode number are used to determine which episodes on the deletion list are removed first (aka kept):
          - Episodes are kept according to the highest sequential season number and episode number
-            - This means; the second episode of season four will be removed from the deletion list (aka kept) before the first episode of season four
-            - This means; the first episode of season four will be removed from the deletion list (aka kept) before the last episode of season three
+            - This means; the first episode of season four will be deleted before the second episode of season four
+            - This means; the last episode of season three will be deleted before the first episode of season four
 
 ## Usage
 

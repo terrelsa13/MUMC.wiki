@@ -3,9 +3,9 @@ The user Emby/Jellyfin runs as; needs to have permissions to delete the media fi
 
 * If Emby/Jellyfin do not have permissions to delete media files from the disk:
    * You will NOT get errors when `REMOVE_FILES: false`.
-      * No delete API calls is sent to Emby/Jellfin.
+      * No delete API calls are sent to Emby/Jellfin.
    * You will get errors errors when `REMOVE_FILES: true`.
-      * A delete API call is sent to Emby/Jellfin for each `media_item` to be deleted.
+      * Delete API calls are sent to Emby/Jellfin.
 
 # This only applies to Linux
 [Original Issue Posting](https://github.com/clara-j/media_cleaner/issues/2#issuecomment-547319398)
@@ -23,7 +23,7 @@ The better option is to specifically give the user ```emby``` rwx permissions us
 ### **Easy more secure way:**
 Create an ACL to specifically give the user ```emby``` permission to delete media without giving every user in the group owning the media folder(s) permission to delete media.
 
-Setup an ACL giving the user ```emby``` permission to delete existing media files:
+Setup an ACL giving the user ```emby``` permission to del for each `media_item` to be deletedete existing media files:
 ```bash
 setfacl -m u:emby:rwx -R /path/to/your/media/folder
 ```

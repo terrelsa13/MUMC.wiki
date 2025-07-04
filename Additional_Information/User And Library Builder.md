@@ -40,9 +40,9 @@
 ```
 * Selected library folders will appear as shown:
 ```bash
-0 - movies - Name: my_movies - Path: /path/to/movie_folder -
-1 - tvshows - Name: my_tv - Path: /path/to/tv_folder -
-2 - audio - Name: my_audio - Path: /path/to/audio_folder -
+0 - movies ----- Name: my_movies - Path: /path/to/movie_folder -
+1 - tvshows ---- Name: my_tv - Path: /path/to/tv_folder -
+2 - audio ------ Name: my_audio - Path: /path/to/audio_folder -
 3 - audiobooks - Name: my_audiobooks - Path: /path/to/audiobook_folder -
 ```
 

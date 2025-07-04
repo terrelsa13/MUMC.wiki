@@ -1,6 +1,5 @@
 ## Description
 - Specify the filter MUMC will use when querying the Emby/Jellyfin server for ```media_item```s played a specified time ago.
-- Specify the filter MUMC will use when querying the Emby/Jellyfin server for ```media_item```s created a specified time ago.
 
 ```yaml
 basic_settings:
@@ -12,6 +11,8 @@ basic_settings:
         count: integer
 ```
 
+- Specify the filter MUMC will use when querying the Emby/Jellyfin server for ```media_item```s created a specified time ago.
+
 ```yaml
 basic_settings:
   filter_statements:
@@ -22,7 +23,6 @@ basic_settings:
         count: integer
         behavioral_control: boolean
 ```
-
 
 ## Notes
 - See [Querying By Date Or Number Of Days Ago](https://github.com/terrelsa13/MUMC/wiki/Known-Limitations#querying-by-date-or-number-of-days-ago)
@@ -60,9 +60,9 @@ basic_settings:
 - false
 
 
-## Implied negative filter_statement ```count```
+## Implied negative `filter_statement` ```count```
 
-#### _Created_ filter_statements implying negative ```count:``` will be evaluted as ```count: 0``` (i.e. unplayed ```media_item```s).
+#### `created` `filter_statements` implying negative ```count:``` will be evaluted as ```count: 0``` (i.e. unplayed ```media_item```s).
 
 * Find episodes with a played count **<** **0**:
   - ...
@@ -79,6 +79,10 @@ basic_settings:
   - ```count_equality: 'not >'```
   - ```count: 0```
 
+* Find movies with a played count **not >=** **0**:
+  - ...
+  - ```count_equality: 'not >='```
+  - ```count: 0```
 
 ## Evaluation
 ```
@@ -153,8 +157,10 @@ else
 - During post-processing:
   - When ```behavioral_control: true```
      - The _created_items_delete_list_ is merged into the _played_items_delete_list_ **before** behavioral_statements are evaluated.
+     - This means items found with `created` `filter_statements` may not be deleted
   - When ```behavioral_control: false```
      - The _created_items_delete_list_ is merged into the _played_items_delete_list_ **after** behavioral_statements are evaluated.
+     - This means items found with `created` `filter_statements` will be deleted
 
 ###
 [Additional Information](https://github.com/terrelsa13/MUMC/wiki/Additional_Information) - MUMC extras.

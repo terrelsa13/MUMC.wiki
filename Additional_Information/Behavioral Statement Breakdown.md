@@ -83,7 +83,7 @@ advance_settings:
 
 ```dynamic_behavior``` can be the follwing:
 - **false** : Every monitored_user is taken into account during the evaluation of `played_conditional`
-- **true** : Only monitored_user with a matching `conditional_behavior` are taken into account during the evaluation of `played_conditional`
+- **true** : Only monitored_users with a matching `conditional_behavior` are taken into account during the evaluation of `played_conditional`
 
 ## Evaluation
 ```

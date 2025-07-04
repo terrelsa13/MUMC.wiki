@@ -3,23 +3,23 @@
   - **blacktags** entered during setup are global and apply to all [```media_type```](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type)s
   - **whitetags** entered during setup are global and apply to all [```media_type```](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type)s
   - The same tag cannot be used for both a **blacktag** and a **whitetag**
-  - Backslash '\\' is not an allowed character
+  - Backslash `\` is not an allowed character
 - [```media_type```](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type) specific tags can be used by adding the [```media_type```](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type) and then adding a list of tags for the specified [```media_type```](https://github.com/terrelsa13/MUMC/wiki/Terminology#media_type)
 
 ```yaml
 advanced_settings:
   whitetags:
-    global: [list,of,string(s)] #yaml lists can be on one line like this
+    global: [list,of,strings] #yaml lists can be on one line like this
     media_type: #yaml lists can also be over multiple lines like this
     - list
     - of
-    - string(s)
+    - strings
   blacktags:
     global: #yaml lists can also be over multiple lines like this
     - list
     - of
-    - string(s)
-    media_type: [list,of,string(s)] #yaml lists can be on one line like this
+    - strings
+    media_type: [list,of,strings] #yaml lists can be on one line like this
 ```
 
 ### Use Blacktagging When

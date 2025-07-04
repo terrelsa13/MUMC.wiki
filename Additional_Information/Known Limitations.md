@@ -12,13 +12,17 @@
 - If someone does know how to do this, please open an issue with examples of the queries used.
 
 - Based on what was said above; this is how MUMC queries for `media_item`s:
-  - `media_item`s are queried per-user based on their played/unplayed status
-  - each `media_item` is evaluated for last played date, created date, and/or played count
+  - `media_item`s are queried per-user based on their:
+     - matching whitetags/blacktags
+     - favorite status
+     - played/unplayed status
+     - blacklisted/whitelisted library
+  - each `media_item` is evaluated for played status, last played date, created date and/or played count
 
 ## Per-User Delete/Keep vs True Delete/Keep
-- During the querying of `media_item`s for each user; a best guess delete or keep state is shown **per-user**.
-- The **true** delete or keep state of a `media_item` cannot be known during the **querying** of `media_item`s for each user.
-- During post-processing is when each `media_item`s goes through [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and the **true** delete or keep state is determined using data from all specified users.
+- During the querying of `media_item`s for each user; a best guess delete or keep status is shown **per-user**.
+   - The **true** delete or keep status of a `media_item` cannot be known during the **querying** of `media_item`s for each user.
+- During post-processing is when each `media_item`s goes through [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and the **true** delete or keep status is determined using data from all specified users.
 
 ## Emby Library Sub-Folder Limitations
 - Series, seasons, and episodes do not all share the same subfolder Id returned from Emby during setup

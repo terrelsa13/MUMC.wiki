@@ -10,7 +10,7 @@
 
 ## Special Conditional Behavior Priorities
 
-* There is a special kind of **tag** called a **behavioral_tag** which has a higher priority than its **normal_tag** siblings.
+* There is a special kind of **tag** called a **behavioral_tag** which has a higher priority than its **normal_tag** cousins.
 
   1. **favorites** is the highest priority
   2. **whitetags**
@@ -27,8 +27,10 @@
 
 * The **behavioral_tags** also have the ability to become a higher priority over **favorites** by setting ```high_priority: true```.
 
-  1. **behavioral_whitetags** is the highest priority
-  2. **behavioral_blacktags**
+  1. **whitetags**
+     1. **behavioral_whitetags** is the highest priority
+  2. **blacktages**
+     1. **behavioral_blacktags**
   3. **favorites**
   4. **whitetags**
      1. **normal_whitetags**
@@ -41,13 +43,15 @@
 
 * Multiple **behavioral_tags** can be defined and individually set to ```high_priority: true``` or ```high_priority: false```.
 
-  1. **behavioral_whitetags** is the highest priority
-  2. **behavioral_blacktags**
+  1. **whitetags**
+     1. **behavioral_whitetags** is the highest priority
+  2. **blacktages**
+     1. **behavioral_blacktags**
   3. **favorites**
   4. **whitetags**
      1. **behavioral_whitetags**
      2. **normal_whitetags**
-  5. **blacktags**
+  5. **blacktags** 
      1. **behavioral_blacktags**
      2. **normal_blacktags**
   6. **whitelists**

@@ -1,8 +1,9 @@
 ## Filter Tags
-- **filter_tags** are a combination of [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown) and [blacktags/whitetags](https://github.com/terrelsa13/MUMC/wiki/Blacktagging-vs-Whitetagging).
-- **filter_tags** use a reserved format to define specific [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown).
-- **filter_tags** can be used as a substitue to setting the [filter_statement](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown) variables.
-- **filter_tags** can be added to any combination of the three locations shown below.
+- **filter_tags**:
+   - Are a combination of [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown) and [blacktags/whitetags](https://github.com/terrelsa13/MUMC/wiki/Blacktagging-vs-Whitetagging).
+   - Use a reserved format to define specific [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown).
+   - Can be used as a substitue to [filter_statements](https://github.com/terrelsa13/MUMC/wiki/Played-And-Created-Filter-Statement-Breakdown).
+   - Can be added to any combination of the three locations shown below.
 
 #### Location 1 \*RECOMMENDED\*
 ```yaml
@@ -13,24 +14,22 @@ basic_settings:
       - string
       - string
       - etc...
-      - string
-      blacktags: [string,string,etc...,string] #yaml lists can also be on one line like this
+      blacktags: [string,string,etc...] #yaml lists can also be on one line like this
 ```
 
-#### Location 2 \*NOT RECOMMENDED\*
+#### Location 2 \*NOT RECOMMENDED - To Be Obsoleted In Future Revision\*
 ```yaml
 advanced_settings:
   whitetags:
-    media_type: [string,string,etc...,string] #yaml lists can also be on one line like this
+    media_type: [string,string,etc...] #yaml lists can also be on one line like this
   blacktags:
     media_type: #yaml lists can be over multiple lines like this
     - string
     - string
     - etc...
-    - string
 ```
 
-#### Location 3 \*NOT RECOMMENDED\*
+#### Location 3 \*NOT RECOMMENDED - To Be Obsoleted In Future Revision\*
 ```yaml
 advanced_settings:
   whitetags:
@@ -38,9 +37,8 @@ advanced_settings:
     - string
     - string
     - etc...
-    - string
   blacktags:
-    global: [string,string,etc...,string] #yaml lists can also be on one line like this
+    global: [string,string,etc...] #yaml lists can also be on one line like this
 ```
 
 ### Played Filter_Tag
@@ -53,7 +51,7 @@ advanced_settings:
     played:condition_days:count_equality:count
     ```
 
-- Example of x4 played **filter_tags**
+- Example of x4 played **filter_tags**:
 
   ```yaml
   basic_settings:
@@ -75,7 +73,7 @@ advanced_settings:
     created:condition_days:count_equality:count:behavioral_control
     ```
 
-- Example of x4 created **filter_tags**
+- Example of x4 created **filter_tags**:
 
   ```yaml
   basic_settings:
@@ -89,26 +87,30 @@ advanced_settings:
 
 ## Behavioral Tags
 
-- **behavioral_tags** are a combination of [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and [blacktags/whitetags](https://github.com/terrelsa13/MUMC/wiki/Blacktagging-vs-Whitetagging).
-- **behavioral_tags** are the optional [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) for each **filter_tag**.
-- **behavioral_tags** are defined using the the **filter_tag**.
-- **behavioral_tags** use the same format as [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown).
-- **behavioral_tags** can be used as a substitute to setting the [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) variables.
-- **behavioral_tags** with matching whitetags have a higher priority than **behavioral_tags** with matching blacktags
-- **behavioral_tags** have a higher priority than their **normal_tag** siblings.
-- **behavioral_tags** can be individually configured to have (or not have [default]) a higher [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities) than favorites, with the `high_priority` variable.
-- **behavioral_tag** [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities) amongst their sibling **behavioral_tags**, is determined by their relative position in the configuration file.
-   - Higher relative position means higher priority.
-- Setting `high_priority: true` for a **behavioral_tag** will give it the highest [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities).
-   - Higher than favorites.
-   - Higher than all other tags.
-- If a **filter_tag** does not have a matching **behavioral_tag**, the configured (or [default]) blacktag/whitetag [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) will be used.
+- **behavioral_tags**:
+   - Are a combination of [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) and [blacktags/whitetags](https://github.com/terrelsa13/MUMC/wiki/Blacktagging-vs-Whitetagging).
+   - Are the optional [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) for each **filter_tag**.
+   - Are defined using the the **filter_tag**.
+   - Use the same format as [behavioral_statements](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown).
+   - Can be used as a substitute to setting the [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) variables.
+   - With matching whitetags have a higher priority than **behavioral_tags** with matching blacktags
+   - Have a higher priority than their **normal_tag** siblings.
+   - Can be individually configured to have (or not have [default]) a higher [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities) than favorites, with the `high_priority` variable.
+   - [Priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities) amongst their sibling **behavioral_tags**, is determined by their relative position in the configuration file.
+      - Higher relative position means higher priority.
+   - Setting `high_priority: true` for a **behavioral_tag** will give it the highest [priority](https://github.com/terrelsa13/MUMC/wiki/Conditional-Behavior-Priorities).
+      - Higher than favorites.
+      - Higher than all other tags.
+   - If a **filter_tag** does not have a matching **behavioral_tag**, the configured (or [default]) blacktag/whitetag [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown) will be used.
+
+
+
 
 ### Played Behavioral Tag
 
 - A **played behavioral_tag** contains the same information as a [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown); plus a `high_priority` variable to control if it has a higher or lower priority than favorites.
 
-- Example of x2 **played behavioral_tags**, looks like this:
+- Example of x2 **played behavioral_tags**:
 
   ```yaml
   advanced_settings:
@@ -134,7 +136,7 @@ advanced_settings:
 
 - A **created behavioral_tag** contains the same information as a [behavioral_statement](https://github.com/terrelsa13/MUMC/wiki/Behavioral-Statement-Breakdown); plus a `high_priority` variable to control if it has a higher or lower priority than favorites.
 
-- Example of x2 **created behavioral_tags**, looks like this:
+- Example of x2 **created behavioral_tags**:
 
   ```yaml
   advanced_settings:
