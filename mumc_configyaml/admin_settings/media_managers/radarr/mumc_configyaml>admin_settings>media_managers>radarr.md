@@ -5,9 +5,10 @@
 ```yaml
 admin_settings:
   media_managers:
-    radarr: dictionary
+    radarr: list
 ```
 * Add media manager URL and API key.
+* Multiple instances allowed.
 
 -------------
 * __Children__:

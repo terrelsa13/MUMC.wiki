@@ -18,11 +18,13 @@ admin_settings:
       * `music`
       * `books`
       * `audiobooks`
+      * `mixed` - Custom `collection_type` used for libraries with a "Mixed Movies & Shows" `Content type`; library queries will return no `CollectionType` key
    * Jellyfin
       * `movies`
       * `tvshows`
       * `music`
       * `books`
+      * `mixed` - Custom `collection_type` used for libraries with a "Mixed Movies & Shows" `Content type`; library queries will return no `CollectionType` key
 * Unsupported Collection Types:
    * `audiobooks` (Jellfyin)
    * `homevideos`
@@ -30,7 +32,6 @@ admin_settings:
    * `games`
    * `playlists`
    * `boxsets`
-   * `null` (used for Mixed Movies & Shows `Content type`)
 
 -------------
 Example:

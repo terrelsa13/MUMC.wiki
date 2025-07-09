@@ -5,9 +5,10 @@
 ```yaml
 advanced_settings:
   sonarr:
-    series: dictionary
+    series: list
 ```
-* Control media manager unmonitor and remove functionality for this media type
+* Control media manager unmonitor and remove functionality for this media type.
+* Multiple instances allowed.
 
 -------------
 * __Children__:
