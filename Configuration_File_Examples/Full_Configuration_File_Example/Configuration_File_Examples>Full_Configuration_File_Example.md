@@ -539,32 +539,32 @@ admin_settings:
     list: blacklist
     users:
       monitor_disabled: true
-users:
-  - user_id: ''
-    user_name: ''
-    whitelist:
-    - lib_id: ''
-      collection_type: ''
-      path: ''
-      network_path: ''
-      subfolder_id: ''
-      lib_enabled: false
-    blacklist:
-    - lib_id: ''
-      collection_type: ''
-      path: ''
-      network_path: ''
-      subfolder_id: ''
-      lib_enabled: false
-media_managers:
-    radarr:
-    - enabled: true
-      url: ''
-      api_key: ''
-    sonarr:
-    - enabled: true
-      url: ''
-      api_key: ''
+  users:
+    - user_id: ''
+      user_name: ''
+      whitelist:
+      - lib_id: ''
+        collection_type: ''
+        path: ''
+        network_path: ''
+        subfolder_id: ''
+        lib_enabled: false
+      blacklist:
+      - lib_id: ''
+        collection_type: ''
+        path: ''
+        network_path: ''
+        subfolder_id: ''
+        lib_enabled: false
+  media_managers:
+      radarr:
+      - enabled: true
+        url: ''
+        api_key: ''
+      sonarr:
+      - enabled: true
+        url: ''
+        api_key: ''
   api_controls:
     attempts: 4
     item_limit: 25
