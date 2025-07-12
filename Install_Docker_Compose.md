@@ -70,12 +70,16 @@
     ```
 
 3. Copy/Paste the following into the `docker-compose.yaml`:
-      * An `.env` file can be use if your Docker version supports it.
+    * An `.env` file can be use if your Docker version supports it.
+    * It is recommended to use all of the optional environmental variables below.
+        * Any omitted optional environmental variable will require manual input during the configuration building process.
+    * Additional information about the [environmental variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments).
+
     ```yaml
     services:
        mumc:
           container_name: 'mumc'
-          image: ghcr.io/terrelsa13/mumc:MUMC_beta
+          image: ghcr.io/terrelsa13/mumc:latest
           environment:
              TZ: 'America/New_York' # change to your timezone; required
              BRAND: 'emby' #or 'jellyfin'; optional

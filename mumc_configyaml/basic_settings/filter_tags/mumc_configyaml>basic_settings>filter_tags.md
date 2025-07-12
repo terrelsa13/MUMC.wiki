@@ -8,9 +8,13 @@ basic_settings:
 ```
 * ```filter_tags``` are a simple way to tell MUMC how to query the media server for media_items.
 * There are two types of ```filter_tags```:
-  * filter blacktags
-  * filter whitetags
-* Each media_type has ```filter_blacktags``` and **created** ```filter whitetags```.
+  * blacktags
+  * whitetags
+* Each media_type has:
+   * **played** `filter` blacktags
+   * **created** `filter` blacktags
+   * **played** `filter` whitetags
+   * **created** `filter` whitetags
 
 -------------
 * __Children__:
