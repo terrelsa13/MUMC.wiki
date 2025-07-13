@@ -4,7 +4,7 @@
 |-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|
 |`-brand`, `-server_brand` | `BRAND`, `SERVER_BRAND` | `string` | Specify server brand | `'emby'`, `'jellyfin'` | No | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-brand)|
 |`-url`, `-server_url ` | `URL`, `SERVER_URL ` | `string` | Specify server IP address or FQDN | `'http://192.168.1.234:8096'`, `'http://localhost.com:8096/emby'` | No | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-url)|
-|`-username`,`-admin_username ` | `USERNAME`, `ADMIN_USERNAME ` | `string` | Specify admin user's username | `'admin_username0'` | No | - |
+|`-admin_username ` | `ADMIN_USERNAME ` | `string` | Specify admin user's username | `'admin_username0'` | No | - |
 |`-password`,`-admin_password ` | `PASSWORD`, `ADMIN_PASSWORD ` | `string` | Specify admin user's password | `'admin_p@s5w0Rd!'` | No | - |
 |`-authkey`,`-server_auth_key ` | `AUTHKEY`, `SERVER_AUTH_KEY ` | `string` | Specify a server authentication key (i.e. API key); if specified `-admin_username` and `-admin_password` are ignored | `'abcdef0123456789abcdef0123456789'` | No | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-auth_key)|
 |`-adminid`, `-server_admin_id ` | `ADMINID`, `SERVER_ADMIN_ID ` | `string` | Specify the admin user's identification number | `'abcdef01234567899876543210fedcba'` | No | [link](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-admin_settings-server-admin_id)|
