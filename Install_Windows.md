@@ -3,9 +3,9 @@
 - It is assumed your user has the ability to install prog.
   - If not, your system administrator will need to perform the install.
 
-### Install Python3.10 Or Later:
-1. Python3.10 is the minimum required version
-2. Download Python3.10 (or later) from the [Python website](https://www.python.org/).
+### Install Python3.10.0 Or Later:
+1. Python3.10.0 is the minimum required version
+2. Download Python3.10.0 (or later) from the [Python website](https://www.python.org/).
 3. Run the installer.
    * **Unselect** 'Add python.exe to PATH'.
 4. Take note of where this version of Python will be installed.
@@ -45,7 +45,7 @@
    C:\Users\Zoomies\AppData\Local\Programs\Python\Python3x C:\Users\[your_user_name]\MUMC\mumc.py
    ```
    * Replace `[your_user_name]` with your username
-   * Replace `Python3x` with the Python3 version installed (i.e. Python3.10 - Python3.12)
+   * Replace `Python3.x` with the Python3.x version installed (i.e. Python3.10 - Python3.x)
 2. First time MUMC is run, it will walk through creating the [mumc_config.yaml](https://github.com/terrelsa13/MUMC/wiki/Files-&-Directories#mumc_configyaml) file.
 
 ### Schedule MUMC To Run Automatically

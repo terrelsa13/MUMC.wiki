@@ -84,8 +84,8 @@
              TZ: 'America/New_York' # change to your timezone; required
              BRAND: 'emby' #or 'jellyfin'; optional
              URL: 'http://localhost:8096' #or 'https://example.domain.com' or 'http://192.168.1.234:8096/emby'; optional
-             USERNAME: 'admin_username' #The setting "Allow this user to manage the server" must be selected for this user in Emby/Jellyfin; optional
-             PASSWORD: 'admin_pa$$word123' #The setting "Allow this user to manage the server" must be selected for this user in Emby/Jellyfin; optional
+             ADMIN_USERNAME: 'admin_username' #The setting "Allow this user to manage the server" must be selected for this user in Emby/Jellyfin; optional
+             ADMIN_PASSWORD: 'admin_pa$$word123' #The setting "Allow this user to manage the server" must be selected for this user in Emby/Jellyfin; optional
              LIST_BEHAVIOR: 'blacklist' #or 'whitelist'; optional
              MATCHING_BEHAVIOR: 'byId' #or 'byPath' or 'byNetworkPath'; optional
              BLACKTAGS: '' #multiple tags, single string, comma separated e.g. 'blacktag1,blacktag 2,blacktag_3,blacktag-4'; optional
