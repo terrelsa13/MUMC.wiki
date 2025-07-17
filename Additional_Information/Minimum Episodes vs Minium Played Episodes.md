@@ -34,6 +34,12 @@ advanced_settings:
 - 0 - Disabled
 - 1 thru 730500 - Number of played episodes
 
+-------------
+
+`delete_episodes` can be:
+- false - Disabled
+- true - Enabled
+
 ## Evaluation
 
 ### `minimum_episodes`
