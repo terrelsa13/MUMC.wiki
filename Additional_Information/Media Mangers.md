@@ -67,3 +67,15 @@ advanced_settings:
     - unmonitor: true
     - unmonitor: true
 ```
+
+#### Configure MUMC to manage parent folders for episodes
+
+- MUMC will not unmonitor or remove a series unless both `season` and `series` are `true`.
+
+```yaml
+advanced_settings:
+  delete_empty_folders:
+    episode:
+      season: true
+      series: true
+```
