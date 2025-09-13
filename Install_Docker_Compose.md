@@ -70,7 +70,8 @@
     ```
 
 3. Copy/Paste the following into the `docker-compose.yaml`:
-    * Please read the full description of each [environmental variable](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments). Each variable in the table is linked to its relavent wiki page.
+    * Please read the full description of each [environmental variable](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments).
+        * Each variable in the table is linked to its relavent wiki page.
     * An `.env` file can be use if your Docker version supports it.
     * It is recommended to use all of the optional environmental variables below.
         * Any omitted optional environmental variable will require manual input during the configuration building process.
