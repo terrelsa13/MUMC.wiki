@@ -73,6 +73,13 @@
     * An `.env` file can be use if your Docker version supports it.
     * It is recommended to use all of the optional environmental variables below.
         * Any omitted optional environmental variable will require manual input during the configuration building process.
+        * i.e. Must have `stdin_open: true`
+        * i.e. Must have `tty: true`
+    * If you do NOT want every user automatically selected as a [monitored_user](https://github.com/terrelsa13/MUMC/wiki/Terminology#monitored_user), you will need to change the value of the `USER_LIBRARY_SELECTION` environmental variable.
+        * The [Configuration Builder Editor](https://github.com/terrelsa13/MUMC/wiki/Configuration-Builder-Editor) wiki describes how the configuration builder will behave depending on the selected value.
+        * Values `0`, `1`, and `2` will require manual input during the configuration building process.
+            * i.e. Must have `stdin_open: true`
+            * i.e. Must have `tty: true`
     * Additional information about the [environmental variables](https://github.com/terrelsa13/MUMC/wiki/Command-line-Arguments).
 
     ```yaml
