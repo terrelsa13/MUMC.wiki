@@ -2,7 +2,7 @@
 
 ### **Radarr**:
 - Unmonitor movies in Radarr
-- Delete movies from Radarr
+- Remove movies from Radarr
 
 #### Point MUMC to one or more instances of Radarr
 
@@ -18,7 +18,7 @@ admin_settings:
         api_key: 1123456789fedcbaabcdef9876543211
 ```
 
-#### Configure MUMC to unmonitor and/or delete for each instance of Radarr
+#### Configure MUMC to unmonitor and/or remove for each instance of Radarr
 
 ```yaml
 advanced_settings:
@@ -34,10 +34,12 @@ advanced_settings:
 
 ### **Sonarr**:
 - Unmonitor series in Sonarr
-- Delete series from Sonarr
+- Remove series from Sonarr
 - Unmonitor episodes in Sonarr
-- ~~Delete episode from Sonarr~~
-   - No API endpoint in Sonarr to delete episodes
+- ~~Remove episode from Sonarr~~
+   - No API endpoint in Sonarr to **remove** an episode
+   - Deleting an episode from Sonarr is possible
+   - Removing a single episode from the parent series is not possible
 
 #### Point MUMC to one or more instances of Sonarr
 
@@ -53,7 +55,7 @@ admin_settings:
         api_key: 8876543210abcdeffedbca0123456788
 ```
 
-#### Configure MUMC to unmonitor and/or delete for each instance of Radarr
+#### Configure MUMC to unmonitor and/or remove for each instance of Radarr
 
 ```yaml
 advanced_settings:
@@ -74,7 +76,7 @@ advanced_settings:
 
 ```yaml
 advanced_settings:
-  delete_empty_folders:
+  remove_empty_folders:
     episode:
       season: true
       series: true
