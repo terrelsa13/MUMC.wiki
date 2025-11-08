@@ -1,6 +1,6 @@
 ## Media Mangers
 
-### **Remove vs Delete**:
+### **Remove vs Delete On This Wiki Page**:
 - **Removing** a media_item only removes the entry from Radarr/Sonarr/etc...
    - The media_item still exists on disk.
 - **Deleting** a media_item completely erases it from the disk.
