@@ -1,5 +1,11 @@
 ## Media Mangers
 
+### **Remove vs Delete**:
+- **Removing** a media_item only removes the entry from Radarr/Sonarr/etc...
+   - The media_item still exists on disk.
+- **Deleting** a media_item completely erases it from the disk.
+   - Deleting media_items is ONLY done using the Emby/Jellyfin API.
+
 ### **Radarr**:
 - Unmonitor movies in Radarr
 - Remove movies from Radarr
