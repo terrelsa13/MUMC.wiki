@@ -13,3 +13,4 @@ advanced_settings:
 -------------
 * __Children__:
   * [unmonitor](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-sonarr-episode-unmonitor)
+  * [remove](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-sonarr-episode-remove)
