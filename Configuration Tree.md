@@ -10,6 +10,8 @@
   * ## [blacktags](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-blacktags)
   * ## [delete_empty_folders](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-delete_empty_folders)
   * ## [episode_control](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-episode_control)
+  * ## [radarr](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-radarr)
+  * ## [sonarr](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-sonarr)
   * ## [trakt_fix](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-trakt_fix)
   * ## [console_controls](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-console_controls)
   * ## [UPDATE_CONFIG](https://github.com/terrelsa13/MUMC/wiki/mumc_configyaml-advanced_settings-UPDATE_CONFIG)
